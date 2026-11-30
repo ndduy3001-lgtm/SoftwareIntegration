@@ -1,7 +1,12 @@
+using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations.Schema;
+
 namespace EquipmentManagement.API.Models
 {
     public class BorrowDetail
     {
+        [Key]
+        [DatabaseGenerated(DatabaseGeneratedOption.Identity)]
         public int BorrowDetailId { get; set; }
         public int BorrowRecordId { get; set; }
         public int EquipmentId { get; set; }

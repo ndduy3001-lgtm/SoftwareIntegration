@@ -1,7 +1,8 @@
 ﻿using EquipmentManagement.API.DTOs;
 using EquipmentManagement.API.Models;
 using Microsoft.AspNetCore.Mvc;
-using Microsoft.EntityFrameworkCore; 
+using Microsoft.EntityFrameworkCore;
+using Microsoft.IdentityModel.Tokens;
 
 namespace EquipmentManagement.API.Controllers
 {
@@ -21,6 +22,56 @@ namespace EquipmentManagement.API.Controllers
         {
             var categories = await _context.Categories.ToListAsync();
             return Ok(categories);
+        }
+
+        [HttpGet("{id:int}")]
+        public async Task<IActionResult> GetCategoryById(int id) {
+            var category = await _context.Categories.FindAsync(id);
+            if (category == null) 
+                return NotFound();
+            return Ok(category);
+        }
+
+        [HttpPost]
+        public async Task<IActionResult> CreateCategory(CategoryDTO categoryDTO)
+        {
+            Category newCategory = new Category
+            {
+                CategoryName = categoryDTO.CategoryName.Trim(),
+                Description = categoryDTO.Description?.Trim()
+            };
+            await _context.Categories.AddAsync(newCategory);
+
+            await _context.SaveChangesAsync();
+
+            return CreatedAtAction(
+                actionName: nameof(CreateCategory),
+                routeValues: new { id = newCategory.CategoryId },
+                value: newCategory
+            );
+        }
+
+        [HttpPut("{id:int}")]
+        public async Task<IActionResult> EditCategory(int id, CategoryDTO categoryDTO)
+        {
+            if (categoryDTO.CategoryName.IsNullOrEmpty())
+            {
+                return BadRequest("Category name is required and cannot be empty.");
+            }
+            var currentCategory = await _context.Categories.FindAsync(id);
+            if (currentCategory == null) { 
+                return NotFound();
+            }
+            currentCategory.CategoryName=categoryDTO.CategoryName.Trim();
+            currentCategory.Description=categoryDTO.Description?.Trim();
+            await _context.SaveChangesAsync();
+            return NoContent();
+        }
+
+        [HttpDelete]
+        public async Task<IActionResult> DeleteCategory([FromBody] List<int> ids) {
+            int deleted = await _context.Categories.Where(c => ids.Contains(c.CategoryId)).ExecuteDeleteAsync();
+            return Ok(deleted);
         }
     }
 }

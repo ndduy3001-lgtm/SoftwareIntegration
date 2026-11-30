@@ -5,8 +5,75 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:EquipmentManagement.WPF"
         mc:Ignorable="d"
-        Title="MainWindow" Height="450" Width="800">
+        Title="MainWindow" Height="1440" Width="2560">
     <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="120"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        
+        <!-- HEADER -->
+        <Border Grid.Row="0" Background="AliceBlue">
+            <Grid Margin="20">
+                <TextBlock Text="EQUIPMENT MANAGEMENT SYSTEM" 
+                           Foreground="Black" 
+                           FontSize="36" 
+                           FontWeight="Bold" 
+                           VerticalAlignment="Center"/>
+            </Grid>
+        </Border>
 
+        <!-- MAIN CONTENT -->
+        <Grid Grid.Row="1">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="460" />
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+            
+            <Border Grid.Column="0" Background="#0047AB">
+                <StackPanel Margin="10,20,10,20">
+                    <TextBlock Text="MAIN MENU"
+                               Foreground="#FFFFFF"
+                               FontSize="36"
+                               Margin="12,0,0,12"/>
+                    <Button Content="Dashboard"
+                            Height="45"
+                            Margin="0,0,0,5"
+                            Foreground="#FFF"
+                            Background="Transparent"
+                            Click="Dashboard_Click"/>
+                    <Button Content="Category"
+                            Height="45"
+                            Foreground="#FFF"
+                            Background="Transparent"
+                            Margin="0,0,0,5"
+                            Click="Category_Click"/>
+                    <Button Content="Category"
+                            Height="45"
+                            Foreground="#FFF"
+                            Background="Transparent"
+                            Margin="0,0,0,5"
+                            Click="Equipment_Click"/>
+                    <Button Content="Borrower"
+                            Foreground="#FFF"
+                            Background="Transparent"
+                            Height="45"
+                            Margin="0,0,0,5"
+                            Click="Borrower_Click"/>
+                    <Button Content="Borrowing"
+                            Height="45"
+                            Foreground="#FFF"
+                            Background="Transparent"
+                            Margin="0,0,0,5"
+                            Click="Borrowing_Click"/>
+
+                </StackPanel>
+            </Border>
+
+            <Grid Grid.Column="1" Margin="22">
+                <ContentControl x:Name="MainContent"/>
+            </Grid>
+        </Grid>
+        
     </Grid>
 </Window>

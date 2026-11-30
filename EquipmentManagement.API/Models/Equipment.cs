@@ -1,7 +1,12 @@
-﻿namespace EquipmentManagement.API.Models
+﻿using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations.Schema;
+
+namespace EquipmentManagement.API.Models
 {
     public class Equipment
     {
+        [Key]
+        [DatabaseGenerated(DatabaseGeneratedOption.Identity)]
         public int EquipmentId { get; set; }
         public string EquipmentCode { get; set; } = string.Empty;
         public string EquipmentName { get; set; } = string.Empty;
