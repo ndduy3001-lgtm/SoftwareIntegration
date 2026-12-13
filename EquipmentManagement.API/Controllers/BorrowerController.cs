@@ -1,4 +1,4 @@
-﻿using EquipmentManagement.API.DTOs;
+using EquipmentManagement.API.DTOs;
 using EquipmentManagement.API.Models;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
@@ -32,24 +32,30 @@ namespace EquipmentManagement.API.Controllers
         [HttpPost]
         public async Task<IActionResult> CreateBorrower(BorrowerDTO borrowerDTO)
         {
-            Borrower borrower = new();
-            borrower.FullName = borrowerDTO.FullName;
-            borrower.Phone = borrowerDTO.Phone;
-            borrower.Email= borrowerDTO.Email;
-            borrower.Department= borrowerDTO.Department;
+            if (string.IsNullOrWhiteSpace(borrowerDTO.FullName))
+            {
+                return BadRequest("Full name is required.");
+            }
+            Borrower borrower = new()
+            {
+                FullName = borrowerDTO.FullName.Trim(),
+                Phone = borrowerDTO.Phone.Trim(),
+                Email = borrowerDTO.Email.Trim(),
+                Department = borrowerDTO.Department.Trim()
+            };
             await _context.Borrowers.AddAsync(borrower);
             await _context.SaveChangesAsync();
-            return Created();
+            return CreatedAtAction(nameof(GetBorrowerById), new { id = borrower.BorrowerId }, borrower);
         }
 
         [HttpPut("{id:int}")]
         public async Task<IActionResult> EditBorrower(int id, BorrowerDTO borrowerDTO) {
             var borrower = await _context.Borrowers.FindAsync(id);
             if (borrower == null) return NotFound();
-            borrower.FullName= borrowerDTO.FullName;
-            borrower.Email = borrowerDTO.Email;
-            borrower.Phone= borrowerDTO.Phone;
-            borrower.Department = borrowerDTO.Department;
+            borrower.FullName = borrowerDTO.FullName.Trim();
+            borrower.Email = borrowerDTO.Email.Trim();
+            borrower.Phone = borrowerDTO.Phone.Trim();
+            borrower.Department = borrowerDTO.Department.Trim();
             await _context.SaveChangesAsync();
             return Ok(borrower);
         }
@@ -57,6 +63,15 @@ namespace EquipmentManagement.API.Controllers
         [HttpDelete]
         public async Task<IActionResult> DeleteBorrower([FromBody] List<int> ids)
         {
+            if (ids == null || ids.Count == 0)
+            {
+                return BadRequest("No borrower IDs provided.");
+            }
+            bool hasRecords = await _context.BorrowRecords.AnyAsync(r => ids.Contains(r.BorrowerId));
+            if (hasRecords)
+            {
+                return BadRequest("Cannot delete borrowers who have existing borrow records.");
+            }
             await _context.Borrowers.Where(b => ids.Contains(b.BorrowerId)).ExecuteDeleteAsync();
             return Ok();
         }

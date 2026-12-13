@@ -1,60 +1,61 @@
-﻿using System.Text;
 using System.Windows;
-using System.Windows.Controls;
-using System.Windows.Data;
-using System.Windows.Documents;
-using System.Windows.Input;
-using System.Windows.Media;
-using System.Windows.Media.Imaging;
-using System.Windows.Navigation;
-using System.Windows.Shapes;
+using EquipmentManagement.WPF.Views;
 
 namespace EquipmentManagement.WPF
 {
-    /// <summary>
-    /// Interaction logic for MainWindow.xaml
-    /// </summary>
     public partial class MainWindow : Window
     {
         public MainWindow()
         {
             InitializeComponent();
-            ShowDashboard();
+            NavDashboard.IsChecked = true;
         }
 
-        private void ShowDashboard()
-        {
-            MainContent.Content = new TextBlock
-            {
-                Text = "Welcome to the Dashboard of Equipment Management System!",
-                FontSize = 30,
-                FontWeight = FontWeights.Bold,
-                Margin = new Thickness(20)
-            };
-        }
         private void Dashboard_Click(object sender, RoutedEventArgs e)
         {
-            
+            if (MainContent != null)
+                MainContent.Content = new DashboardView();
         }
 
         private void Category_Click(object sender, RoutedEventArgs e)
         {
-
-        }
-
-        private void Borrower_Click(object sender, RoutedEventArgs e)
-        {
-
-        }
-
-        private void Borrowing_Click(object sender, RoutedEventArgs e)
-        {
-
+            if (MainContent != null)
+                MainContent.Content = new CategoriesView();
         }
 
         private void Equipment_Click(object sender, RoutedEventArgs e)
         {
+            if (MainContent != null)
+                MainContent.Content = new EquipmentView();
+        }
 
+        private void Borrower_Click(object sender, RoutedEventArgs e)
+        {
+            if (MainContent != null)
+                MainContent.Content = new BorrowersView();
+        }
+
+        private void Borrowing_Click(object sender, RoutedEventArgs e)
+        {
+            if (MainContent != null)
+                MainContent.Content = new BorrowingView();
+        }
+
+        private void Minimize_Click(object sender, RoutedEventArgs e)
+        {
+            WindowState = WindowState.Minimized;
+        }
+
+        private void Maximize_Click(object sender, RoutedEventArgs e)
+        {
+            WindowState = WindowState == WindowState.Maximized
+                ? WindowState.Normal
+                : WindowState.Maximized;
+        }
+
+        private void Close_Click(object sender, RoutedEventArgs e)
+        {
+            Close();
         }
     }
 }

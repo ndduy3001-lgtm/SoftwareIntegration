@@ -1,4 +1,4 @@
-﻿using EquipmentManagement.API.DTOs;
+using EquipmentManagement.API.DTOs;
 using EquipmentManagement.API.Models;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
@@ -33,12 +33,20 @@ namespace EquipmentManagement.API.Controllers
         [HttpPost]
         public async Task<IActionResult> CreateBorrowRecord(BorrowRecordDTO borrowRecordDTO)
         {
+            if (!await _context.Borrowers.AnyAsync(b => b.BorrowerId == borrowRecordDTO.BorrowerId))
+            {
+                return BadRequest("Borrower does not exist.");
+            }
+            if (borrowRecordDTO.ExpectedReturnDate.Date < borrowRecordDTO.BorrowDate.Date)
+            {
+                return BadRequest("Expected return date must be on or after borrow date.");
+            }
             BorrowRecord newBorrowRecord = new BorrowRecord
             {
-                BorrowDate = borrowRecordDTO.BorrowDate,
+                BorrowDate = borrowRecordDTO.BorrowDate.Date,
                 BorrowerId = borrowRecordDTO.BorrowerId,
-                ExpectedReturnDate = borrowRecordDTO.ExpectedReturnDate,
-                Notes = borrowRecordDTO.Notes
+                ExpectedReturnDate = borrowRecordDTO.ExpectedReturnDate.Date,
+                Notes = borrowRecordDTO.Notes?.Trim()
             };
 
             await _context.BorrowRecords.AddAsync(newBorrowRecord);
@@ -46,7 +54,7 @@ namespace EquipmentManagement.API.Controllers
             await _context.SaveChangesAsync();
 
             return CreatedAtAction(
-                actionName: nameof(CreateBorrowRecord),
+                actionName: nameof(GetBorrowRecordById),
                 routeValues: new { id = newBorrowRecord.BorrowRecordId },
                 value: newBorrowRecord
             );
@@ -57,15 +65,33 @@ namespace EquipmentManagement.API.Controllers
         {
             var borrowRecord = await _context.BorrowRecords.FindAsync(id);
             if (borrowRecord == null) return NotFound();
-            borrowRecord.BorrowDate = borrowRecordDTO.BorrowDate;
+            if (!await _context.Borrowers.AnyAsync(b => b.BorrowerId == borrowRecordDTO.BorrowerId))
+            {
+                return BadRequest("Borrower does not exist.");
+            }
+            if (borrowRecordDTO.ExpectedReturnDate.Date < borrowRecordDTO.BorrowDate.Date)
+            {
+                return BadRequest("Expected return date must be on or after borrow date.");
+            }
+            borrowRecord.BorrowDate = borrowRecordDTO.BorrowDate.Date;
             borrowRecord.BorrowerId = borrowRecordDTO.BorrowerId;
-            borrowRecord.ExpectedReturnDate = borrowRecordDTO.ExpectedReturnDate;
-            borrowRecord.Notes = borrowRecordDTO.Notes;
+            borrowRecord.ExpectedReturnDate = borrowRecordDTO.ExpectedReturnDate.Date;
+            borrowRecord.Notes = borrowRecordDTO.Notes?.Trim();
+            await _context.SaveChangesAsync();
             return NoContent();
         }
         [HttpDelete]
         public async Task<IActionResult> DeleteBorrowRecord([FromBody] List<int> ids)
         {
+            if (ids == null || ids.Count == 0)
+            {
+                return BadRequest("No borrow record IDs provided.");
+            }
+            bool hasDetails = await _context.BorrowDetails.AnyAsync(d => ids.Contains(d.BorrowRecordId));
+            if (hasDetails)
+            {
+                return BadRequest("Cannot delete borrow records that still have borrow details.");
+            }
             int deleted = await _context.BorrowRecords.Where(b => ids.Contains(b.BorrowRecordId)).ExecuteDeleteAsync();
             return Ok(deleted);
         }

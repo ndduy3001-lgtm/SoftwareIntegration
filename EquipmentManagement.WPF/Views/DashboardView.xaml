@@ -1,0 +1,120 @@
+<UserControl x:Class="EquipmentManagement.WPF.Views.DashboardView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             Loaded="UserControl_Loaded">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Header -->
+        <Grid Grid.Row="0" Margin="0,0,0,20">
+            <StackPanel>
+                <TextBlock Text="Dashboard" Style="{StaticResource PageTitleStyle}"/>
+                <TextBlock Text="Overview of equipment inventory, borrowers, and active loans"
+                           Style="{StaticResource PageSubtitleStyle}" Margin="0,4,0,0"/>
+            </StackPanel>
+            <Button x:Name="BtnRefresh"
+                    Content="Refresh"
+                    Style="{StaticResource SecondaryButtonStyle}"
+                    HorizontalAlignment="Right"
+                    VerticalAlignment="Center"
+                    Click="Refresh_Click"/>
+        </Grid>
+
+        <!-- KPI Stat Cards -->
+        <Grid Grid.Row="1" Margin="0,0,0,24">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="16"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="16"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="16"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <!-- Total Equipment -->
+            <Border Grid.Column="0" Background="#F8FAFC" BorderBrush="#E2E8F0" BorderThickness="1" CornerRadius="10" Padding="18,16">
+                <StackPanel>
+                    <TextBlock Text="Total Equipment" FontSize="13" Foreground="#64748B" FontWeight="Medium"/>
+                    <TextBlock x:Name="LblTotalEquipment" Text="0" FontSize="28" FontWeight="Bold" Foreground="#111827" Margin="0,6,0,2"/>
+                    <TextBlock x:Name="LblAvailableEquipment" Text="0 available" FontSize="12" Foreground="#16A34A"/>
+                </StackPanel>
+            </Border>
+
+            <!-- Currently Borrowed -->
+            <Border Grid.Column="2" Background="#F8FAFC" BorderBrush="#E2E8F0" BorderThickness="1" CornerRadius="10" Padding="18,16">
+                <StackPanel>
+                    <TextBlock Text="Currently Borrowed" FontSize="13" Foreground="#64748B" FontWeight="Medium"/>
+                    <TextBlock x:Name="LblBorrowedEquipment" Text="0" FontSize="28" FontWeight="Bold" Foreground="#2D67B2" Margin="0,6,0,2"/>
+                    <TextBlock x:Name="LblMaintenanceEquipment" Text="0 in maintenance" FontSize="12" Foreground="#D97706"/>
+                </StackPanel>
+            </Border>
+
+            <!-- Total Categories -->
+            <Border Grid.Column="4" Background="#F8FAFC" BorderBrush="#E2E8F0" BorderThickness="1" CornerRadius="10" Padding="18,16">
+                <StackPanel>
+                    <TextBlock Text="Categories" FontSize="13" Foreground="#64748B" FontWeight="Medium"/>
+                    <TextBlock x:Name="LblTotalCategories" Text="0" FontSize="28" FontWeight="Bold" Foreground="#111827" Margin="0,6,0,2"/>
+                    <TextBlock Text="Equipment groups" FontSize="12" Foreground="#64748B"/>
+                </StackPanel>
+            </Border>
+
+            <!-- Borrowers & Overdue -->
+            <Border Grid.Column="6" Background="#F8FAFC" BorderBrush="#E2E8F0" BorderThickness="1" CornerRadius="10" Padding="18,16">
+                <StackPanel>
+                    <TextBlock Text="Borrowers" FontSize="13" Foreground="#64748B" FontWeight="Medium"/>
+                    <TextBlock x:Name="LblTotalBorrowers" Text="0" FontSize="28" FontWeight="Bold" Foreground="#111827" Margin="0,6,0,2"/>
+                    <TextBlock x:Name="LblOverdueLoans" Text="0 overdue items" FontSize="12" Foreground="#64748B"/>
+                </StackPanel>
+            </Border>
+        </Grid>
+
+        <!-- Bottom Tables -->
+        <Grid Grid.Row="2">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="1.5*"/>
+                <ColumnDefinition Width="20"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <!-- Active Borrowed Items -->
+            <Grid Grid.Column="0">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+                <TextBlock Grid.Row="0" Text="Active Borrowed Items" FontSize="16" FontWeight="SemiBold" Foreground="#111827" Margin="0,0,0,10"/>
+                <DataGrid x:Name="DgActiveLoans" Grid.Row="1" Style="{StaticResource ModernDataGridStyle}">
+                    <DataGrid.Columns>
+                        <DataGridTextColumn Header="Record" Binding="{Binding BorrowRecordId}" Width="70"/>
+                        <DataGridTextColumn Header="Borrower" Binding="{Binding BorrowerName}" Width="140"/>
+                        <DataGridTextColumn Header="Equipment" Binding="{Binding EquipmentName}" Width="*"/>
+                        <DataGridTextColumn Header="Expected Return" Binding="{Binding ExpectedReturnDate, StringFormat=yyyy-MM-dd}" Width="125"/>
+                        <DataGridTextColumn Header="Status" Binding="{Binding LoanStatus}" Width="90"/>
+                    </DataGrid.Columns>
+                </DataGrid>
+            </Grid>
+
+            <!-- Category Summary -->
+            <Grid Grid.Column="2">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+                <TextBlock Grid.Row="0" Text="Inventory by Category" FontSize="16" FontWeight="SemiBold" Foreground="#111827" Margin="0,0,0,10"/>
+                <DataGrid x:Name="DgCategorySummary" Grid.Row="1" Style="{StaticResource ModernDataGridStyle}">
+                    <DataGrid.Columns>
+                        <DataGridTextColumn Header="Category" Binding="{Binding CategoryName}" Width="*"/>
+                        <DataGridTextColumn Header="Total" Binding="{Binding Total}" Width="65"/>
+                        <DataGridTextColumn Header="Avail." Binding="{Binding Available}" Width="65"/>
+                    </DataGrid.Columns>
+                </DataGrid>
+            </Grid>
+        </Grid>
+    </Grid>
+</UserControl>
+

@@ -1,4 +1,5 @@
-﻿using EquipmentManagement.API.Models;
+using System.Text.Json.Serialization;
+using EquipmentManagement.API.Models;
 
 namespace EquipmentManagement.API.DTOs
 {
@@ -9,7 +10,9 @@ namespace EquipmentManagement.API.DTOs
         public DateTime? ActualReturnDate { get; set; }
         public string ReturnCondition { get; set; } = string.Empty;
 
-        public BorrowRecord BorrowRecord { get; set; } = null!;
-        public Equipment Equipment { get; set; } = null!;
+        [JsonIgnore]
+        public BorrowRecord? BorrowRecord { get; set; }
+        [JsonIgnore]
+        public Equipment? Equipment { get; set; }
     }
 }

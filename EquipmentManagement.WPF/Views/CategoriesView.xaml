@@ -1,0 +1,59 @@
+<UserControl x:Class="EquipmentManagement.WPF.Views.CategoriesView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             Loaded="UserControl_Loaded">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Header -->
+        <StackPanel Grid.Row="0">
+            <TextBlock Text="Category Management" Style="{StaticResource PageTitleStyle}"/>
+            <TextBlock Text="Manage equipment categories" Style="{StaticResource PageSubtitleStyle}"/>
+        </StackPanel>
+
+        <!-- Form Fields -->
+        <Grid Grid.Row="1" Margin="0,0,0,18">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="16"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <StackPanel Grid.Column="0">
+                <TextBlock Text="Category Name" Style="{StaticResource FieldLabelStyle}"/>
+                <TextBox x:Name="TxtCategoryName" Style="{StaticResource ModernTextBoxStyle}"/>
+            </StackPanel>
+
+            <StackPanel Grid.Column="2">
+                <TextBlock Text="Description" Style="{StaticResource FieldLabelStyle}"/>
+                <TextBox x:Name="TxtDescription" Style="{StaticResource ModernTextBoxStyle}"/>
+            </StackPanel>
+        </Grid>
+
+        <!-- Action Buttons -->
+        <StackPanel Grid.Row="2" Orientation="Horizontal" Margin="0,0,0,20">
+            <Button x:Name="BtnAdd" Content="Add" Style="{StaticResource PrimaryButtonStyle}" Click="Add_Click" Margin="0,0,10,0"/>
+            <Button x:Name="BtnUpdate" Content="Update" Style="{StaticResource SecondaryButtonStyle}" Click="Update_Click" Margin="0,0,10,0"/>
+            <Button x:Name="BtnDelete" Content="Delete" Style="{StaticResource DeleteButtonStyle}" Click="Delete_Click" Margin="0,0,10,0"/>
+            <Button x:Name="BtnClear" Content="Clear" Style="{StaticResource SecondaryButtonStyle}" Click="Clear_Click"/>
+        </StackPanel>
+
+        <!-- Categories Table -->
+        <DataGrid x:Name="DgCategories"
+                  Grid.Row="3"
+                  Style="{StaticResource ModernDataGridStyle}"
+                  SelectionChanged="DgCategories_SelectionChanged">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="ID" Binding="{Binding CategoryId}" Width="90"/>
+                <DataGridTextColumn Header="Category Name" Binding="{Binding CategoryName}" Width="240"/>
+                <DataGridTextColumn Header="Description" Binding="{Binding Description}" Width="*"/>
+            </DataGrid.Columns>
+        </DataGrid>
+    </Grid>
+</UserControl>
+

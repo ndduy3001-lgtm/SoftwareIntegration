@@ -1,4 +1,4 @@
-﻿using EquipmentManagement.API.DTOs;
+using EquipmentManagement.API.DTOs;
 using EquipmentManagement.API.Models;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
@@ -35,6 +35,10 @@ namespace EquipmentManagement.API.Controllers
         [HttpPost]
         public async Task<IActionResult> CreateCategory(CategoryDTO categoryDTO)
         {
+            if (string.IsNullOrWhiteSpace(categoryDTO.CategoryName))
+            {
+                return BadRequest("Category name is required and cannot be empty.");
+            }
             Category newCategory = new Category
             {
                 CategoryName = categoryDTO.CategoryName.Trim(),
@@ -45,7 +49,7 @@ namespace EquipmentManagement.API.Controllers
             await _context.SaveChangesAsync();
 
             return CreatedAtAction(
-                actionName: nameof(CreateCategory),
+                actionName: nameof(GetCategoryById),
                 routeValues: new { id = newCategory.CategoryId },
                 value: newCategory
             );
@@ -70,6 +74,15 @@ namespace EquipmentManagement.API.Controllers
 
         [HttpDelete]
         public async Task<IActionResult> DeleteCategory([FromBody] List<int> ids) {
+            if (ids == null || ids.Count == 0)
+            {
+                return BadRequest("No category IDs provided.");
+            }
+            bool hasEquipment = await _context.Equipment.AnyAsync(e => ids.Contains(e.CategoryId));
+            if (hasEquipment)
+            {
+                return BadRequest("Cannot delete categories that still have equipment assigned.");
+            }
             int deleted = await _context.Categories.Where(c => ids.Contains(c.CategoryId)).ExecuteDeleteAsync();
             return Ok(deleted);
         }

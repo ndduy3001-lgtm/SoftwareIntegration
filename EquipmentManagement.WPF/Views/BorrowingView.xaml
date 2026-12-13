@@ -1,0 +1,151 @@
+<UserControl x:Class="EquipmentManagement.WPF.Views.BorrowingView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             Loaded="UserControl_Loaded">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="18"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Header -->
+        <StackPanel Grid.Row="0">
+            <TextBlock Text="Borrowing Management" Style="{StaticResource PageTitleStyle}"/>
+            <TextBlock Text="Create borrow records and track borrowed or returned equipment" Style="{StaticResource PageSubtitleStyle}"/>
+        </StackPanel>
+
+        <!-- Borrow Record Form & Buttons -->
+        <StackPanel Grid.Row="1" Margin="0,0,0,12">
+            <Grid Margin="0,0,0,12">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="1.2*"/>
+                    <ColumnDefinition Width="12"/>
+                    <ColumnDefinition Width="0.9*"/>
+                    <ColumnDefinition Width="12"/>
+                    <ColumnDefinition Width="0.9*"/>
+                    <ColumnDefinition Width="12"/>
+                    <ColumnDefinition Width="1.2*"/>
+                </Grid.ColumnDefinitions>
+
+                <StackPanel Grid.Column="0">
+                    <TextBlock Text="Borrower" Style="{StaticResource FieldLabelStyle}"/>
+                    <ComboBox x:Name="CboBorrower"
+                              Style="{StaticResource ModernComboBoxStyle}"
+                              DisplayMemberPath="FullName"
+                              SelectedValuePath="BorrowerId"/>
+                </StackPanel>
+
+                <StackPanel Grid.Column="2">
+                    <TextBlock Text="Borrow Date" Style="{StaticResource FieldLabelStyle}"/>
+                    <DatePicker x:Name="DpBorrowDate" Height="42" VerticalContentAlignment="Center" BorderBrush="#E2E8F0"/>
+                </StackPanel>
+
+                <StackPanel Grid.Column="4">
+                    <TextBlock Text="Expected Return" Style="{StaticResource FieldLabelStyle}"/>
+                    <DatePicker x:Name="DpExpectedReturnDate" Height="42" VerticalContentAlignment="Center" BorderBrush="#E2E8F0"/>
+                </StackPanel>
+
+                <StackPanel Grid.Column="6">
+                    <TextBlock Text="Notes" Style="{StaticResource FieldLabelStyle}"/>
+                    <TextBox x:Name="TxtNotes" Style="{StaticResource ModernTextBoxStyle}"/>
+                </StackPanel>
+            </Grid>
+
+            <StackPanel Orientation="Horizontal">
+                <Button x:Name="BtnAddRecord" Content="Add Record" Style="{StaticResource PrimaryButtonStyle}" Click="AddRecord_Click" Margin="0,0,10,0"/>
+                <Button x:Name="BtnUpdateRecord" Content="Update" Style="{StaticResource SecondaryButtonStyle}" Click="UpdateRecord_Click" Margin="0,0,10,0"/>
+                <Button x:Name="BtnDeleteRecord" Content="Delete" Style="{StaticResource DeleteButtonStyle}" Click="DeleteRecord_Click" Margin="0,0,10,0"/>
+                <Button x:Name="BtnClearRecord" Content="Clear" Style="{StaticResource SecondaryButtonStyle}" Click="ClearRecord_Click"/>
+            </StackPanel>
+        </StackPanel>
+
+        <!-- Borrow Records Table -->
+        <DataGrid x:Name="DgBorrowRecords"
+                  Grid.Row="2"
+                  Style="{StaticResource ModernDataGridStyle}"
+                  RowHeight="40"
+                  SelectionChanged="DgBorrowRecords_SelectionChanged">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="ID" Binding="{Binding BorrowRecordId}" Width="65"/>
+                <DataGridTextColumn Header="Borrower" Binding="{Binding BorrowerName}" Width="190"/>
+                <DataGridTextColumn Header="Borrow Date" Binding="{Binding BorrowDate, StringFormat=yyyy-MM-dd}" Width="130"/>
+                <DataGridTextColumn Header="Expected Return" Binding="{Binding ExpectedReturnDate, StringFormat=yyyy-MM-dd}" Width="140"/>
+                <DataGridTextColumn Header="Notes" Binding="{Binding Notes}" Width="*"/>
+            </DataGrid.Columns>
+        </DataGrid>
+
+        <!-- Divider -->
+        <Border Grid.Row="3" Height="1" Background="#E2E8F0" VerticalAlignment="Center"/>
+
+        <!-- Borrow Detail Form & Buttons -->
+        <StackPanel Grid.Row="4" Margin="0,0,0,12">
+            <TextBlock x:Name="TxtDetailsHeader"
+                       Text="Borrowed Equipment Items (Select a record above)"
+                       FontSize="15"
+                       FontWeight="SemiBold"
+                       Foreground="#111827"
+                       Margin="0,0,0,10"/>
+
+            <Grid Margin="0,0,0,12">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="1.5*"/>
+                    <ColumnDefinition Width="12"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="12"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <StackPanel Grid.Column="0">
+                    <TextBlock Text="Equipment" Style="{StaticResource FieldLabelStyle}"/>
+                    <ComboBox x:Name="CboEquipment"
+                              Style="{StaticResource ModernComboBoxStyle}"
+                              SelectedValuePath="EquipmentId">
+                        <ComboBox.ItemTemplate>
+                            <DataTemplate>
+                                <TextBlock Text="{Binding DisplayLabel}"/>
+                            </DataTemplate>
+                        </ComboBox.ItemTemplate>
+                    </ComboBox>
+                </StackPanel>
+
+                <StackPanel Grid.Column="2">
+                    <TextBlock Text="Actual Return Date" Style="{StaticResource FieldLabelStyle}"/>
+                    <DatePicker x:Name="DpActualReturnDate" Height="42" VerticalContentAlignment="Center" BorderBrush="#E2E8F0"/>
+                </StackPanel>
+
+                <StackPanel Grid.Column="4">
+                    <TextBlock Text="Return Condition" Style="{StaticResource FieldLabelStyle}"/>
+                    <TextBox x:Name="TxtReturnCondition" Style="{StaticResource ModernTextBoxStyle}"/>
+                </StackPanel>
+            </Grid>
+
+            <StackPanel Orientation="Horizontal">
+                <Button x:Name="BtnAddDetail" Content="Add Item" Style="{StaticResource PrimaryButtonStyle}" Click="AddDetail_Click" Margin="0,0,10,0"/>
+                <Button x:Name="BtnMarkReturned" Content="Mark Returned" Style="{StaticResource SecondaryButtonStyle}" Click="MarkReturned_Click" Margin="0,0,10,0"/>
+                <Button x:Name="BtnUpdateDetail" Content="Update Item" Style="{StaticResource SecondaryButtonStyle}" Click="UpdateDetail_Click" Margin="0,0,10,0"/>
+                <Button x:Name="BtnDeleteDetail" Content="Delete Item" Style="{StaticResource DeleteButtonStyle}" Click="DeleteDetail_Click"/>
+            </StackPanel>
+        </StackPanel>
+
+        <!-- Borrow Details Table -->
+        <DataGrid x:Name="DgBorrowDetails"
+                  Grid.Row="5"
+                  Style="{StaticResource ModernDataGridStyle}"
+                  RowHeight="40"
+                  SelectionChanged="DgBorrowDetails_SelectionChanged">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="ID" Binding="{Binding BorrowDetailId}" Width="65"/>
+                <DataGridTextColumn Header="Code" Binding="{Binding EquipmentCode}" Width="110"/>
+                <DataGridTextColumn Header="Equipment Name" Binding="{Binding EquipmentName}" Width="200"/>
+                <DataGridTextColumn Header="Status" Binding="{Binding StatusLabel}" Width="110"/>
+                <DataGridTextColumn Header="Actual Return" Binding="{Binding ActualReturnDate, StringFormat=yyyy-MM-dd}" Width="130"/>
+                <DataGridTextColumn Header="Return Condition" Binding="{Binding ReturnCondition}" Width="*"/>
+            </DataGrid.Columns>
+        </DataGrid>
+    </Grid>
+</UserControl>
+

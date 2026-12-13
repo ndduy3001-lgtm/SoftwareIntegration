@@ -1,4 +1,4 @@
-﻿using EquipmentManagement.API.DTOs;
+using EquipmentManagement.API.DTOs;
 using EquipmentManagement.API.Models;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
@@ -31,21 +31,45 @@ namespace EquipmentManagement.API.Controllers
         [HttpPost]
         public async Task<IActionResult> CreateBorrowDetail(BorrowDetailDTO borrowDetailDTO)
         {
+            var borrowRecord = await _context.BorrowRecords.FindAsync(borrowDetailDTO.BorrowRecordId);
+            if (borrowRecord == null)
+            {
+                return BadRequest("Borrow record does not exist.");
+            }
+            var equipment = await _context.Equipment.FindAsync(borrowDetailDTO.EquipmentId);
+            if (equipment == null)
+            {
+                return BadRequest("Equipment does not exist.");
+            }
+            bool alreadyBorrowed = await _context.BorrowDetails
+                .AnyAsync(d => d.EquipmentId == borrowDetailDTO.EquipmentId && d.ActualReturnDate == null);
+            if (alreadyBorrowed || equipment.Status == "Borrowed")
+            {
+                return BadRequest("This equipment is currently borrowed and has not been returned.");
+            }
+            if (equipment.Status == "Maintenance" && borrowDetailDTO.ActualReturnDate == null)
+            {
+                return BadRequest("This equipment is currently under maintenance.");
+            }
+
             BorrowDetail newBorrowDetail = new BorrowDetail
             {
                 BorrowRecordId = borrowDetailDTO.BorrowRecordId,
                 EquipmentId = borrowDetailDTO.EquipmentId,
-                ActualReturnDate = borrowDetailDTO.ActualReturnDate,
-                Equipment = borrowDetailDTO.Equipment,
-                ReturnCondition = borrowDetailDTO.ReturnCondition,
+                ActualReturnDate = borrowDetailDTO.ActualReturnDate?.Date,
+                ReturnCondition = borrowDetailDTO.ReturnCondition?.Trim() ?? string.Empty
             };
 
-            await _context.BorrowDetails.AddAsync(newBorrowDetail);
+            if (newBorrowDetail.ActualReturnDate == null)
+            {
+                equipment.Status = "Borrowed";
+            }
 
+            await _context.BorrowDetails.AddAsync(newBorrowDetail);
             await _context.SaveChangesAsync();
 
             return CreatedAtAction(
-                actionName: nameof(CreateBorrowDetail),
+                actionName: nameof(GetBorrowDetailById),
                 routeValues: new { id = newBorrowDetail.BorrowDetailId },
                 value: newBorrowDetail
             );
@@ -54,16 +78,38 @@ namespace EquipmentManagement.API.Controllers
         public async Task<IActionResult> EditBorrowDetail(int id, BorrowDetailDTO borrowDetailDTO) {
             var borrowDetail = await _context.BorrowDetails.FindAsync(id);
             if (borrowDetail == null) return NotFound();
-            borrowDetail.Equipment = borrowDetailDTO.Equipment;
-            borrowDetail.BorrowRecord = borrowDetailDTO.BorrowRecord;
-            borrowDetail.ActualReturnDate = borrowDetailDTO.ActualReturnDate;
-            borrowDetail.ReturnCondition = borrowDetailDTO.ReturnCondition;
+
+            var equipment = await _context.Equipment.FindAsync(borrowDetail.EquipmentId);
+            borrowDetail.ActualReturnDate = borrowDetailDTO.ActualReturnDate?.Date;
+            borrowDetail.ReturnCondition = borrowDetailDTO.ReturnCondition?.Trim() ?? string.Empty;
+
+            if (equipment != null)
+            {
+                equipment.Status = borrowDetail.ActualReturnDate.HasValue ? "Available" : "Borrowed";
+            }
+
+            await _context.SaveChangesAsync();
             return NoContent();
         }
         [HttpDelete]
         public async Task<IActionResult> DeleteBorrowDetail([FromBody] List<int> ids)
         {
-            int deleted = await _context.BorrowDetails.Where(b => ids.Contains(b.BorrowDetailId)).ExecuteDeleteAsync();
+            if (ids == null || ids.Count == 0)
+            {
+                return BadRequest("No borrow detail IDs provided.");
+            }
+            var details = await _context.BorrowDetails.Where(b => ids.Contains(b.BorrowDetailId)).ToListAsync();
+            var activeEquipmentIds = details.Where(d => d.ActualReturnDate == null).Select(d => d.EquipmentId).ToList();
+            if (activeEquipmentIds.Count > 0)
+            {
+                var equipments = await _context.Equipment.Where(e => activeEquipmentIds.Contains(e.EquipmentId)).ToListAsync();
+                foreach (var eq in equipments)
+                {
+                    eq.Status = "Available";
+                }
+            }
+            _context.BorrowDetails.RemoveRange(details);
+            int deleted = await _context.SaveChangesAsync();
             return Ok(deleted);
         }
     }
