@@ -37,6 +37,10 @@ namespace EquipmentManagement.API.Controllers
             {
                 return BadRequest("Borrower does not exist.");
             }
+            if (borrowRecordDTO.BorrowDate.Date != DateTime.Now.Date)
+            {
+                return BadRequest("Borrow date cannot be earlier or later than today.");
+            }
             if (borrowRecordDTO.ExpectedReturnDate.Date < borrowRecordDTO.BorrowDate.Date)
             {
                 return BadRequest("Expected return date must be on or after borrow date.");

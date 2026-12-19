@@ -49,6 +49,36 @@ namespace EquipmentManagement.WPF.Views
                     b.Phone.ToLowerInvariant().Contains(q) ||
                     b.Department.ToLowerInvariant().Contains(q)).ToList();
             }
+
+            UpdateSelectAllBorrowersCheckBox();
+        }
+
+        private void UpdateSelectAllBorrowersCheckBox()
+        {
+            if (DgBorrowers.ItemsSource is IEnumerable<BorrowerDTO> currentItems)
+            {
+                var list = currentItems.ToList();
+                ChkSelectAllBorrowers.IsChecked = list.Count > 0 && list.All(b => b.IsSelected);
+            }
+            else
+            {
+                ChkSelectAllBorrowers.IsChecked = false;
+            }
+        }
+
+        private void SelectAllBorrowers_Click(object sender, RoutedEventArgs e)
+        {
+            bool isChecked = ChkSelectAllBorrowers.IsChecked == true;
+            if (DgBorrowers.ItemsSource is IEnumerable<BorrowerDTO> currentItems)
+            {
+                foreach (var item in currentItems)
+                    item.IsSelected = isChecked;
+            }
+        }
+
+        private void BorrowerCheckBox_Click(object sender, RoutedEventArgs e)
+        {
+            UpdateSelectAllBorrowersCheckBox();
         }
 
         private void TxtSearch_TextChanged(object sender, TextChangedEventArgs e)
@@ -142,14 +172,23 @@ namespace EquipmentManagement.WPF.Views
 
         private async void Delete_Click(object sender, RoutedEventArgs e)
         {
-            var selectedIds = DgBorrowers.SelectedItems
-                .OfType<BorrowerDTO>()
+            var currentItems = DgBorrowers.ItemsSource as IEnumerable<BorrowerDTO> ?? Enumerable.Empty<BorrowerDTO>();
+            var selectedIds = currentItems
+                .Where(b => b.IsSelected)
                 .Select(b => b.BorrowerId)
                 .ToList();
 
             if (selectedIds.Count == 0)
             {
-                MessageBox.Show("Please select at least one borrower to delete.", "Notice", MessageBoxButton.OK, MessageBoxImage.Information);
+                selectedIds = DgBorrowers.SelectedItems
+                    .OfType<BorrowerDTO>()
+                    .Select(b => b.BorrowerId)
+                    .ToList();
+            }
+
+            if (selectedIds.Count == 0)
+            {
+                MessageBox.Show("Please check or select at least one borrower to delete.", "Notice", MessageBoxButton.OK, MessageBoxImage.Information);
                 return;
             }
 

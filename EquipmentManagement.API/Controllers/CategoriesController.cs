@@ -39,6 +39,10 @@ namespace EquipmentManagement.API.Controllers
             {
                 return BadRequest("Category name is required and cannot be empty.");
             }
+            if (await _context.Categories.AnyAsync(c => c.CategoryName.Trim().ToLower().Equals(categoryDTO.CategoryName.Trim().ToLower())))
+            {
+                return BadRequest($"{categoryDTO.CategoryName} is already existed.");
+            }
             Category newCategory = new Category
             {
                 CategoryName = categoryDTO.CategoryName.Trim(),
@@ -61,6 +65,10 @@ namespace EquipmentManagement.API.Controllers
             if (categoryDTO.CategoryName.IsNullOrEmpty())
             {
                 return BadRequest("Category name is required and cannot be empty.");
+            }
+            if (await _context.Categories.AnyAsync(c=>c.CategoryName.Trim().ToLower().Equals(categoryDTO.CategoryName.Trim().ToLower())))
+            {
+                return BadRequest($"{categoryDTO.CategoryName} is already existed.");
             }
             var currentCategory = await _context.Categories.FindAsync(id);
             if (currentCategory == null) { 

@@ -26,10 +26,34 @@ namespace EquipmentManagement.WPF.Views
             {
                 var categories = await _categoryService.GetAllCategories();
                 DgCategories.ItemsSource = categories;
+                ChkSelectAllCategories.IsChecked = false;
             }
             catch (Exception ex)
             {
                 MessageBox.Show($"Failed to load categories:\n{ex.Message}", "Error", MessageBoxButton.OK, MessageBoxImage.Error);
+            }
+        }
+
+        private void SelectAllCategories_Click(object sender, RoutedEventArgs e)
+        {
+            bool isChecked = ChkSelectAllCategories.IsChecked == true;
+            if (DgCategories.ItemsSource is IEnumerable<CategoryDTO> currentItems)
+            {
+                foreach (var item in currentItems)
+                    item.IsSelected = isChecked;
+            }
+        }
+
+        private void CategoryCheckBox_Click(object sender, RoutedEventArgs e)
+        {
+            if (DgCategories.ItemsSource is IEnumerable<CategoryDTO> currentItems)
+            {
+                var list = currentItems.ToList();
+                ChkSelectAllCategories.IsChecked = list.Count > 0 && list.All(c => c.IsSelected);
+            }
+            else
+            {
+                ChkSelectAllCategories.IsChecked = false;
             }
         }
 
@@ -113,14 +137,23 @@ namespace EquipmentManagement.WPF.Views
 
         private async void Delete_Click(object sender, RoutedEventArgs e)
         {
-            var selectedIds = DgCategories.SelectedItems
-                .OfType<CategoryDTO>()
+            var currentItems = DgCategories.ItemsSource as IEnumerable<CategoryDTO> ?? Enumerable.Empty<CategoryDTO>();
+            var selectedIds = currentItems
+                .Where(c => c.IsSelected)
                 .Select(c => c.CategoryId)
                 .ToList();
 
             if (selectedIds.Count == 0)
             {
-                MessageBox.Show("Please select at least one category to delete.", "Notice", MessageBoxButton.OK, MessageBoxImage.Information);
+                selectedIds = DgCategories.SelectedItems
+                    .OfType<CategoryDTO>()
+                    .Select(c => c.CategoryId)
+                    .ToList();
+            }
+
+            if (selectedIds.Count == 0)
+            {
+                MessageBox.Show("Please check or select at least one category to delete.", "Notice", MessageBoxButton.OK, MessageBoxImage.Information);
                 return;
             }
 

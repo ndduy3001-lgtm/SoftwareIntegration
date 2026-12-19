@@ -70,10 +70,27 @@
                   RowHeight="40"
                   SelectionChanged="DgBorrowRecords_SelectionChanged">
             <DataGrid.Columns>
+                <DataGridTemplateColumn Width="44" CanUserResize="False" CanUserSort="False">
+                    <DataGridTemplateColumn.Header>
+                        <CheckBox x:Name="ChkSelectAllRecords"
+                                  Click="SelectAllRecords_Click"
+                                  HorizontalAlignment="Center"
+                                  VerticalAlignment="Center"/>
+                    </DataGridTemplateColumn.Header>
+                    <DataGridTemplateColumn.CellTemplate>
+                        <DataTemplate>
+                            <CheckBox IsChecked="{Binding IsSelected, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                                      Click="RecordCheckBox_Click"
+                                      HorizontalAlignment="Center"
+                                      VerticalAlignment="Center"/>
+                        </DataTemplate>
+                    </DataGridTemplateColumn.CellTemplate>
+                </DataGridTemplateColumn>
                 <DataGridTextColumn Header="ID" Binding="{Binding BorrowRecordId}" Width="65"/>
-                <DataGridTextColumn Header="Borrower" Binding="{Binding BorrowerName}" Width="190"/>
-                <DataGridTextColumn Header="Borrow Date" Binding="{Binding BorrowDate, StringFormat=yyyy-MM-dd}" Width="130"/>
-                <DataGridTextColumn Header="Expected Return" Binding="{Binding ExpectedReturnDate, StringFormat=yyyy-MM-dd}" Width="140"/>
+                <DataGridTextColumn Header="Borrower" Binding="{Binding BorrowerName}" Width="170"/>
+                <DataGridTextColumn Header="Borrowed Equipment" Binding="{Binding BorrowedEquipments}" Width="1.5*"/>
+                <DataGridTextColumn Header="Borrow Date" Binding="{Binding BorrowDate, StringFormat=yyyy-MM-dd}" Width="115"/>
+                <DataGridTextColumn Header="Expected Return" Binding="{Binding ExpectedReturnDate, StringFormat=yyyy-MM-dd}" Width="125"/>
                 <DataGridTextColumn Header="Notes" Binding="{Binding Notes}" Width="*"/>
             </DataGrid.Columns>
         </DataGrid>
@@ -119,7 +136,11 @@
 
                 <StackPanel Grid.Column="4">
                     <TextBlock Text="Return Condition" Style="{StaticResource FieldLabelStyle}"/>
-                    <TextBox x:Name="TxtReturnCondition" Style="{StaticResource ModernTextBoxStyle}"/>
+                    <ComboBox x:Name="CboReturnCondition" Style="{StaticResource ModernComboBoxStyle}">
+                        <ComboBoxItem Content="Available"/>
+                        <ComboBoxItem Content="Borrowed"/>
+                        <ComboBoxItem Content="Maintenance"/>
+                    </ComboBox>
                 </StackPanel>
             </Grid>
 
@@ -138,6 +159,22 @@
                   RowHeight="40"
                   SelectionChanged="DgBorrowDetails_SelectionChanged">
             <DataGrid.Columns>
+                <DataGridTemplateColumn Width="44" CanUserResize="False" CanUserSort="False">
+                    <DataGridTemplateColumn.Header>
+                        <CheckBox x:Name="ChkSelectAllDetails"
+                                  Click="SelectAllDetails_Click"
+                                  HorizontalAlignment="Center"
+                                  VerticalAlignment="Center"/>
+                    </DataGridTemplateColumn.Header>
+                    <DataGridTemplateColumn.CellTemplate>
+                        <DataTemplate>
+                            <CheckBox IsChecked="{Binding IsSelected, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                                      Click="DetailCheckBox_Click"
+                                      HorizontalAlignment="Center"
+                                      VerticalAlignment="Center"/>
+                        </DataTemplate>
+                    </DataGridTemplateColumn.CellTemplate>
+                </DataGridTemplateColumn>
                 <DataGridTextColumn Header="ID" Binding="{Binding BorrowDetailId}" Width="65"/>
                 <DataGridTextColumn Header="Code" Binding="{Binding EquipmentCode}" Width="110"/>
                 <DataGridTextColumn Header="Equipment Name" Binding="{Binding EquipmentName}" Width="200"/>

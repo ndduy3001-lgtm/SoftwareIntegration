@@ -49,6 +49,22 @@
                   Style="{StaticResource ModernDataGridStyle}"
                   SelectionChanged="DgCategories_SelectionChanged">
             <DataGrid.Columns>
+                <DataGridTemplateColumn Width="44" CanUserResize="False" CanUserSort="False">
+                    <DataGridTemplateColumn.Header>
+                        <CheckBox x:Name="ChkSelectAllCategories"
+                                  Click="SelectAllCategories_Click"
+                                  HorizontalAlignment="Center"
+                                  VerticalAlignment="Center"/>
+                    </DataGridTemplateColumn.Header>
+                    <DataGridTemplateColumn.CellTemplate>
+                        <DataTemplate>
+                            <CheckBox IsChecked="{Binding IsSelected, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                                      Click="CategoryCheckBox_Click"
+                                      HorizontalAlignment="Center"
+                                      VerticalAlignment="Center"/>
+                        </DataTemplate>
+                    </DataGridTemplateColumn.CellTemplate>
+                </DataGridTemplateColumn>
                 <DataGridTextColumn Header="ID" Binding="{Binding CategoryId}" Width="90"/>
                 <DataGridTextColumn Header="Category Name" Binding="{Binding CategoryName}" Width="240"/>
                 <DataGridTextColumn Header="Description" Binding="{Binding Description}" Width="*"/>

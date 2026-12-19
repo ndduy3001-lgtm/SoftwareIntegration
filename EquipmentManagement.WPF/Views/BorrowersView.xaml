@@ -85,6 +85,22 @@
                   Style="{StaticResource ModernDataGridStyle}"
                   SelectionChanged="DgBorrowers_SelectionChanged">
             <DataGrid.Columns>
+                <DataGridTemplateColumn Width="44" CanUserResize="False" CanUserSort="False">
+                    <DataGridTemplateColumn.Header>
+                        <CheckBox x:Name="ChkSelectAllBorrowers"
+                                  Click="SelectAllBorrowers_Click"
+                                  HorizontalAlignment="Center"
+                                  VerticalAlignment="Center"/>
+                    </DataGridTemplateColumn.Header>
+                    <DataGridTemplateColumn.CellTemplate>
+                        <DataTemplate>
+                            <CheckBox IsChecked="{Binding IsSelected, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                                      Click="BorrowerCheckBox_Click"
+                                      HorizontalAlignment="Center"
+                                      VerticalAlignment="Center"/>
+                        </DataTemplate>
+                    </DataGridTemplateColumn.CellTemplate>
+                </DataGridTemplateColumn>
                 <DataGridTextColumn Header="ID" Binding="{Binding BorrowerId}" Width="75"/>
                 <DataGridTextColumn Header="Full Name" Binding="{Binding FullName}" Width="200"/>
                 <DataGridTextColumn Header="Email" Binding="{Binding Email}" Width="220"/>

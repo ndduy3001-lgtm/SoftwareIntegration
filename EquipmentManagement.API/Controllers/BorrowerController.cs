@@ -36,6 +36,10 @@ namespace EquipmentManagement.API.Controllers
             {
                 return BadRequest("Full name is required.");
             }
+            if (await _context.Borrowers.AnyAsync(b=>b.FullName.Trim().ToLower() == borrowerDTO.FullName.Trim().ToLower())) 
+            { 
+                return BadRequest($"{borrowerDTO.FullName} is already existed!");
+            }
             Borrower borrower = new()
             {
                 FullName = borrowerDTO.FullName.Trim(),

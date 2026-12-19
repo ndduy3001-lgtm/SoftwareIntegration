@@ -70,6 +70,17 @@ namespace EquipmentManagement.WPF.Views
                     }
                 }
 
+                foreach (var rec in _records)
+                {
+                    var activeEquipmentNames = _details
+                        .Where(d => d.BorrowRecordId == rec.BorrowRecordId
+                                    && !d.ActualReturnDate.HasValue
+                                    && !string.IsNullOrWhiteSpace(d.EquipmentName))
+                        .Select(d => d.EquipmentName)
+                        .ToList();
+                    rec.BorrowedEquipments = string.Join(", ", activeEquipmentNames);
+                }
+
                 CboBorrower.ItemsSource = _borrowers;
                 if (_borrowers.Count > 0 && CboBorrower.SelectedValue == null)
                     CboBorrower.SelectedIndex = 0;
@@ -81,6 +92,7 @@ namespace EquipmentManagement.WPF.Views
                 }).ToList();
 
                 DgBorrowRecords.ItemsSource = _records;
+                ChkSelectAllRecords.IsChecked = false;
 
                 if (reselectRecordId.HasValue)
                 {
@@ -107,13 +119,18 @@ namespace EquipmentManagement.WPF.Views
             {
                 TxtDetailsHeader.Text = "Borrowed Equipment Items (Select a record above)";
                 DgBorrowDetails.ItemsSource = null;
+                ChkSelectAllDetails.IsChecked = false;
                 return;
             }
 
             TxtDetailsHeader.Text = $"Borrowed Equipment Items — Record #{_selectedRecord.BorrowRecordId} ({_selectedRecord.BorrowerName})";
-            DgBorrowDetails.ItemsSource = _details
+            var recordDetails = _details
                 .Where(d => d.BorrowRecordId == _selectedRecord.BorrowRecordId)
                 .ToList();
+            foreach (var det in recordDetails)
+                det.IsSelected = false;
+            DgBorrowDetails.ItemsSource = recordDetails;
+            ChkSelectAllDetails.IsChecked = false;
         }
 
         private void DgBorrowRecords_SelectionChanged(object sender, SelectionChangedEventArgs e)
@@ -137,8 +154,33 @@ namespace EquipmentManagement.WPF.Views
                 _selectedDetail = det;
                 CboEquipment.SelectedValue = det.EquipmentId;
                 DpActualReturnDate.SelectedDate = det.ActualReturnDate;
-                TxtReturnCondition.Text = det.ReturnCondition;
+                SetSelectedReturnCondition(det.ReturnCondition);
             }
+        }
+
+        private string GetSelectedReturnCondition()
+        {
+            return (CboReturnCondition.SelectedItem as ComboBoxItem)?.Content?.ToString() ?? string.Empty;
+        }
+
+        private void SetSelectedReturnCondition(string? condition)
+        {
+            if (string.IsNullOrWhiteSpace(condition))
+            {
+                CboReturnCondition.SelectedItem = null;
+                return;
+            }
+
+            foreach (var item in CboReturnCondition.Items.OfType<ComboBoxItem>())
+            {
+                if (string.Equals(item.Content?.ToString(), condition.Trim(), StringComparison.OrdinalIgnoreCase))
+                {
+                    CboReturnCondition.SelectedItem = item;
+                    return;
+                }
+            }
+
+            CboReturnCondition.SelectedItem = null;
         }
 
         private async void AddRecord_Click(object sender, RoutedEventArgs e)
@@ -222,16 +264,59 @@ namespace EquipmentManagement.WPF.Views
             }
         }
 
+        private void SelectAllRecords_Click(object sender, RoutedEventArgs e)
+        {
+            bool isChecked = ChkSelectAllRecords.IsChecked == true;
+            foreach (var rec in _records)
+                rec.IsSelected = isChecked;
+        }
+
+        private void RecordCheckBox_Click(object sender, RoutedEventArgs e)
+        {
+            ChkSelectAllRecords.IsChecked = _records.Count > 0 && _records.All(r => r.IsSelected);
+        }
+
+        private void SelectAllDetails_Click(object sender, RoutedEventArgs e)
+        {
+            bool isChecked = ChkSelectAllDetails.IsChecked == true;
+            if (DgBorrowDetails.ItemsSource is IEnumerable<BorrowDetailDTO> currentDetails)
+            {
+                foreach (var det in currentDetails)
+                    det.IsSelected = isChecked;
+            }
+        }
+
+        private void DetailCheckBox_Click(object sender, RoutedEventArgs e)
+        {
+            if (DgBorrowDetails.ItemsSource is IEnumerable<BorrowDetailDTO> currentDetails)
+            {
+                var list = currentDetails.ToList();
+                ChkSelectAllDetails.IsChecked = list.Count > 0 && list.All(d => d.IsSelected);
+            }
+            else
+            {
+                ChkSelectAllDetails.IsChecked = false;
+            }
+        }
+
         private async void DeleteRecord_Click(object sender, RoutedEventArgs e)
         {
-            var selectedIds = DgBorrowRecords.SelectedItems
-                .OfType<BorrowRecordDTO>()
+            var selectedIds = _records
+                .Where(r => r.IsSelected)
                 .Select(r => r.BorrowRecordId)
                 .ToList();
 
             if (selectedIds.Count == 0)
             {
-                MessageBox.Show("Please select at least one borrow record to delete.", "Notice", MessageBoxButton.OK, MessageBoxImage.Information);
+                selectedIds = DgBorrowRecords.SelectedItems
+                    .OfType<BorrowRecordDTO>()
+                    .Select(r => r.BorrowRecordId)
+                    .ToList();
+            }
+
+            if (selectedIds.Count == 0)
+            {
+                MessageBox.Show("Please check or select at least one borrow record to delete.", "Notice", MessageBoxButton.OK, MessageBoxImage.Information);
                 return;
             }
 
@@ -276,7 +361,7 @@ namespace EquipmentManagement.WPF.Views
             _selectedDetail = null;
             CboEquipment.SelectedItem = null;
             DpActualReturnDate.SelectedDate = null;
-            TxtReturnCondition.Clear();
+            CboReturnCondition.SelectedItem = null;
             DgBorrowDetails.SelectedItem = null;
         }
 
@@ -297,12 +382,13 @@ namespace EquipmentManagement.WPF.Views
             {
                 BtnAddDetail.IsEnabled = false;
                 var recId = _selectedRecord.BorrowRecordId;
+                var selectedCondition = GetSelectedReturnCondition();
                 await _detailService.CreateBorrowDetail(new BorrowDetailCreateDTO
                 {
                     BorrowRecordId = recId,
                     EquipmentId = equipmentId,
                     ActualReturnDate = DpActualReturnDate.SelectedDate,
-                    ReturnCondition = string.IsNullOrWhiteSpace(TxtReturnCondition.Text) ? "Borrowed" : TxtReturnCondition.Text.Trim()
+                    ReturnCondition = string.IsNullOrWhiteSpace(selectedCondition) ? "Borrowed" : selectedCondition
                 });
                 ClearDetailForm();
                 await LoadAllAsync(recId);
@@ -329,9 +415,10 @@ namespace EquipmentManagement.WPF.Views
             {
                 BtnMarkReturned.IsEnabled = false;
                 var recId = _selectedRecord.BorrowRecordId;
-                var condition = string.IsNullOrWhiteSpace(TxtReturnCondition.Text) || TxtReturnCondition.Text.Trim() == "Borrowed"
-                    ? "Good"
-                    : TxtReturnCondition.Text.Trim();
+                var selectedCondition = GetSelectedReturnCondition();
+                var condition = string.IsNullOrWhiteSpace(selectedCondition) || selectedCondition == "Borrowed"
+                    ? "Available"
+                    : selectedCondition;
 
                 await _detailService.UpdateBorrowDetail(_selectedDetail.BorrowDetailId, new BorrowDetailCreateDTO
                 {
@@ -370,7 +457,7 @@ namespace EquipmentManagement.WPF.Views
                     BorrowRecordId = _selectedDetail.BorrowRecordId,
                     EquipmentId = _selectedDetail.EquipmentId,
                     ActualReturnDate = DpActualReturnDate.SelectedDate,
-                    ReturnCondition = TxtReturnCondition.Text.Trim()
+                    ReturnCondition = GetSelectedReturnCondition()
                 });
                 ClearDetailForm();
                 await LoadAllAsync(recId);
@@ -388,14 +475,23 @@ namespace EquipmentManagement.WPF.Views
         private async void DeleteDetail_Click(object sender, RoutedEventArgs e)
         {
             if (_selectedRecord == null) return;
-            var selectedIds = DgBorrowDetails.SelectedItems
-                .OfType<BorrowDetailDTO>()
+            var currentDetails = DgBorrowDetails.ItemsSource as IEnumerable<BorrowDetailDTO> ?? Enumerable.Empty<BorrowDetailDTO>();
+            var selectedIds = currentDetails
+                .Where(d => d.IsSelected)
                 .Select(d => d.BorrowDetailId)
                 .ToList();
 
             if (selectedIds.Count == 0)
             {
-                MessageBox.Show("Please select at least one item to delete.", "Notice", MessageBoxButton.OK, MessageBoxImage.Information);
+                selectedIds = DgBorrowDetails.SelectedItems
+                    .OfType<BorrowDetailDTO>()
+                    .Select(d => d.BorrowDetailId)
+                    .ToList();
+            }
+
+            if (selectedIds.Count == 0)
+            {
+                MessageBox.Show("Please check or select at least one item to delete.", "Notice", MessageBoxButton.OK, MessageBoxImage.Information);
                 return;
             }
 

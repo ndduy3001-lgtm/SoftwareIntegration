@@ -65,6 +65,36 @@ namespace EquipmentManagement.WPF.Views
                     e.CategoryName.ToLowerInvariant().Contains(q) ||
                     e.Status.ToLowerInvariant().Contains(q)).ToList();
             }
+
+            UpdateSelectAllEquipmentCheckBox();
+        }
+
+        private void UpdateSelectAllEquipmentCheckBox()
+        {
+            if (DgEquipment.ItemsSource is IEnumerable<EquipmentDTO> currentItems)
+            {
+                var list = currentItems.ToList();
+                ChkSelectAllEquipment.IsChecked = list.Count > 0 && list.All(x => x.IsSelected);
+            }
+            else
+            {
+                ChkSelectAllEquipment.IsChecked = false;
+            }
+        }
+
+        private void SelectAllEquipment_Click(object sender, RoutedEventArgs e)
+        {
+            bool isChecked = ChkSelectAllEquipment.IsChecked == true;
+            if (DgEquipment.ItemsSource is IEnumerable<EquipmentDTO> currentItems)
+            {
+                foreach (var item in currentItems)
+                    item.IsSelected = isChecked;
+            }
+        }
+
+        private void EquipmentCheckBox_Click(object sender, RoutedEventArgs e)
+        {
+            UpdateSelectAllEquipmentCheckBox();
         }
 
         private void TxtSearch_TextChanged(object sender, TextChangedEventArgs e)
@@ -179,14 +209,23 @@ namespace EquipmentManagement.WPF.Views
 
         private async void Delete_Click(object sender, RoutedEventArgs e)
         {
-            var selectedIds = DgEquipment.SelectedItems
-                .OfType<EquipmentDTO>()
+            var currentItems = DgEquipment.ItemsSource as IEnumerable<EquipmentDTO> ?? Enumerable.Empty<EquipmentDTO>();
+            var selectedIds = currentItems
+                .Where(x => x.IsSelected)
                 .Select(x => x.EquipmentId)
                 .ToList();
 
             if (selectedIds.Count == 0)
             {
-                MessageBox.Show("Please select at least one equipment item to delete.", "Notice", MessageBoxButton.OK, MessageBoxImage.Information);
+                selectedIds = DgEquipment.SelectedItems
+                    .OfType<EquipmentDTO>()
+                    .Select(x => x.EquipmentId)
+                    .ToList();
+            }
+
+            if (selectedIds.Count == 0)
+            {
+                MessageBox.Show("Please check or select at least one equipment item to delete.", "Notice", MessageBoxButton.OK, MessageBoxImage.Information);
                 return;
             }
 
