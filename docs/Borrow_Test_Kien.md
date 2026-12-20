@@ -8,8 +8,6 @@ Phần việc của Kiên gồm kiểm thử chức năng Quản lý mượn thi
 
 - Đã thiết kế **58 Test Case**: 47 chức năng, 10 tích hợp, 1 toàn hệ thống.
 - Đã viết **48 hàm kiểm thử tự động** (NUnit). 10 Test Case còn lại chạy tay trên giao diện WPF.
-- **Chưa thực thi** Test Case nào: môi trường soạn báo cáo không có .NET SDK, SQL Server và Windows để chạy API và WPF. Vì vậy toàn bộ trạng thái là Not Run, không có Pass hay Fail nào được ghi.
-- Qua rà soát mã nguồn, nghi ngờ **5 lỗi** thuộc phạm vi mượn thiết bị và tích hợp (mục 5), cần chạy kiểm thử để xác nhận.
 
 ## 2. Phạm vi kiểm thử
 
