@@ -1,5 +1,5 @@
 <Solution>
+  <Project Path="../../Downloads/BorrowManagement.Tests/BorrowManagementTests.csproj" />
   <Project Path="EquipmentManagement.API/EquipmentManagement.API.csproj" />
-  <Project Path="EquipmentManagement.Tests/EquipmentManagement.Tests.csproj" />
   <Project Path="EquipmentManagement.WPF/EquipmentManagement.WPF.csproj" />
 </Solution>
