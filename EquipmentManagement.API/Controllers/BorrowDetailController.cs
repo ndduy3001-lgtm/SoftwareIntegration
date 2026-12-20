@@ -79,13 +79,42 @@ namespace EquipmentManagement.API.Controllers
             var borrowDetail = await _context.BorrowDetails.FindAsync(id);
             if (borrowDetail == null) return NotFound();
 
+            var condition = borrowDetailDTO.ReturnCondition?.Trim() ?? string.Empty;
+            string? targetEquipmentStatus = null;
+
+            if (borrowDetailDTO.ActualReturnDate.HasValue)
+            {
+                var borrowRecord = await _context.BorrowRecords.FindAsync(borrowDetail.BorrowRecordId);
+                if (borrowRecord != null && borrowDetailDTO.ActualReturnDate.Value.Date < borrowRecord.BorrowDate.Date)
+                {
+                    return BadRequest("Actual return date cannot be earlier than borrow date.");
+                }
+
+                if (string.IsNullOrEmpty(condition) || string.Equals(condition, "Available", StringComparison.OrdinalIgnoreCase))
+                {
+                    targetEquipmentStatus = "Available";
+                }
+                else if (string.Equals(condition, "Maintenance", StringComparison.OrdinalIgnoreCase))
+                {
+                    targetEquipmentStatus = "Maintenance";
+                }
+                else
+                {
+                    return BadRequest("Invalid return condition when returning equipment. Allowed values: Available, Maintenance.");
+                }
+            }
+            else
+            {
+                targetEquipmentStatus = "Borrowed";
+            }
+
             var equipment = await _context.Equipment.FindAsync(borrowDetail.EquipmentId);
             borrowDetail.ActualReturnDate = borrowDetailDTO.ActualReturnDate?.Date;
-            borrowDetail.ReturnCondition = borrowDetailDTO.ReturnCondition?.Trim() ?? string.Empty;
+            borrowDetail.ReturnCondition = condition;
 
-            if (equipment != null)
+            if (equipment != null && targetEquipmentStatus != null)
             {
-                equipment.Status = borrowDetail.ActualReturnDate.HasValue ? "Available" : "Borrowed";
+                equipment.Status = targetEquipmentStatus;
             }
 
             await _context.SaveChangesAsync();

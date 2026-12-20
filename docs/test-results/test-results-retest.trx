@@ -1,0 +1,1659 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="a471f8da-0e3c-43ca-8141-f8a123efde08" name="Admin@ADMIN-PC 2026-12-20 10:48:57" runUser="ADMIN-PC\Admin" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-12-20T10:48:57.0539812+07:00" queuing="2026-12-20T10:48:57.0539814+07:00" start="2026-12-20T10:48:53.4200464+07:00" finish="2026-12-20T10:48:58.2378497+07:00" />
+  <TestSettings name="default" id="e0b7e88c-424a-4fa1-adac-833e92003702">
+    <Deployment runDeploymentRoot="Admin_ADMIN-PC_2026-12-20_10_48_57" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="e8629bfb-f74f-479a-9755-c8333b6a6ba2" testId="9ea1dc9b-7a06-8991-d75a-c5f1bc32d409" testName="CreateEquipment_DuplicateName_Rejected(&quot;Digital Oscilloscope&quot;)" computerName="ADMIN-PC" duration="00:00:00.0063470" startTime="2026-12-20T10:48:57.1578915+07:00" endTime="2026-12-20T10:48:57.1642380+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e8629bfb-f74f-479a-9755-c8333b6a6ba2" />
+    <UnitTestResult executionId="2baf6c20-c9fb-4faf-8ce4-1b628d99a1ac" testId="8982f242-4ac0-801e-9ac3-3b67d6b4befa" testName="DeleteEquipment_WithBorrowHistory_BlockedAndPreserved" computerName="ADMIN-PC" duration="00:00:00.0067590" startTime="2026-12-20T10:48:57.2506639+07:00" endTime="2026-12-20T10:48:57.2574227+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2baf6c20-c9fb-4faf-8ce4-1b628d99a1ac" />
+    <UnitTestResult executionId="ba24cf7c-25de-44bc-a2af-6a6cbe7a1fe5" testId="c4e26775-b1e0-5cc1-e077-cc58e68fa3f4" testName="DeleteEquipment_WithoutBorrowHistory_DeletesRecord" computerName="ADMIN-PC" duration="00:00:00.0063680" startTime="2026-12-20T10:48:57.2574403+07:00" endTime="2026-12-20T10:48:57.2638084+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ba24cf7c-25de-44bc-a2af-6a6cbe7a1fe5" />
+    <UnitTestResult executionId="f922c7a8-dcc0-485a-b30c-66116e0a0b62" testId="95922393-bc54-610c-f315-18e1f9b224fe" testName="CreateCategory_DuplicateName_Rejected(&quot;Sensors&quot;)" computerName="ADMIN-PC" duration="00:00:00.0075350" startTime="2026-12-20T10:48:57.0431651+07:00" endTime="2026-12-20T10:48:57.0506998+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f922c7a8-dcc0-485a-b30c-66116e0a0b62" />
+    <UnitTestResult executionId="8b1f96f8-ca65-4b01-a1b4-e6c714d11e77" testId="334897ad-6943-6921-30fa-82b450fa2c69" testName="CreateEquipment_MissingCodeOrName_ReturnsBadRequest(&quot;&quot;,&quot;Valid Name&quot;)" computerName="ADMIN-PC" duration="00:00:00.0038780" startTime="2026-12-20T10:48:57.1970675+07:00" endTime="2026-12-20T10:48:57.2009456+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="8b1f96f8-ca65-4b01-a1b4-e6c714d11e77" />
+    <UnitTestResult executionId="30b2ce83-5b47-44f1-b59d-adf3577f3992" testId="584c2421-ea15-37ab-353f-797481788081" testName="EditEquipment_DuplicateCodeOfAnother_Rejected(&quot;  EQ-001  &quot;)" computerName="ADMIN-PC" duration="00:00:00.0044740" startTime="2026-12-20T10:48:57.3003553+07:00" endTime="2026-12-20T10:48:57.3048295+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="30b2ce83-5b47-44f1-b59d-adf3577f3992" />
+    <UnitTestResult executionId="6856c930-a986-49a0-9c8a-65b37c3e44ff" testId="768deb55-ba55-1cd7-9772-31e45eb0e91c" testName="CreateEquipment_MissingCodeOrName_ReturnsBadRequest(&quot;   &quot;,&quot;Valid Name&quot;)" computerName="ADMIN-PC" duration="00:00:00.0031550" startTime="2026-12-20T10:48:57.2009588+07:00" endTime="2026-12-20T10:48:57.2041132+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6856c930-a986-49a0-9c8a-65b37c3e44ff" />
+    <UnitTestResult executionId="2758f5f6-7fd6-407a-8ce1-2bb369eb8e92" testId="3401f315-7875-e86e-c268-03deec6d24d4" testName="CreateEquipment_InvalidStatus_ReturnsBadRequest(&quot;Retired&quot;)" computerName="ADMIN-PC" duration="00:00:00.0041020" startTime="2026-12-20T10:48:57.1766515+07:00" endTime="2026-12-20T10:48:57.1807537+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2758f5f6-7fd6-407a-8ce1-2bb369eb8e92" />
+    <UnitTestResult executionId="c8af005e-1077-4e8e-8fa4-4bac406dd570" testId="c9b1f5ce-dd68-355e-a0ba-1dbba2eeee42" testName="EditCategory_DuplicateNameOfAnother_Rejected(&quot;Sensors&quot;)" computerName="ADMIN-PC" duration="00:00:00.0102790" startTime="2026-12-20T10:48:57.0968119+07:00" endTime="2026-12-20T10:48:57.1070900+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c8af005e-1077-4e8e-8fa4-4bac406dd570" />
+    <UnitTestResult executionId="92485502-4a76-4dfe-8b80-02338f6f2133" testId="17aaddb5-2359-306e-eb33-ee2391ef2642" testName="EditEquipment_KeepingSameName_ShouldSucceed" computerName="ADMIN-PC" duration="00:00:00.0068620" startTime="2026-12-20T10:48:57.3142447+07:00" endTime="2026-12-20T10:48:57.3211063+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="92485502-4a76-4dfe-8b80-02338f6f2133" />
+    <UnitTestResult executionId="dc4866ca-9cae-4b3a-ba86-fe8043124c65" testId="ed5f03b3-a1a8-6993-546b-ebaf40cac386" testName="EditBorrowDetail_ReturnAsMaintenance_ShouldSetEquipmentMaintenance" computerName="ADMIN-PC" duration="00:00:00.0067570" startTime="2026-12-20T10:48:56.9931782+07:00" endTime="2026-12-20T10:48:56.9999347+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="dc4866ca-9cae-4b3a-ba86-fe8043124c65" />
+    <UnitTestResult executionId="12783e95-5e69-45c5-9038-4c79bb639380" testId="937871cf-4f5e-baac-d497-03b547a31cbd" testName="GetEquipmentById_ExistingAndNotFound_ReturnsExpected" computerName="ADMIN-PC" duration="00:00:00.0066840" startTime="2026-12-20T10:48:57.3407768+07:00" endTime="2026-12-20T10:48:57.3474602+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="12783e95-5e69-45c5-9038-4c79bb639380" />
+    <UnitTestResult executionId="b123a20a-8a78-43c9-9fff-8a6e92c60e0c" testId="cd659b6f-7571-8e02-b3ad-21a9a6393d3a" testName="SearchEquipment_ByPartialCodeCaseInsensitive_ReturnsMatches" computerName="ADMIN-PC" duration="00:00:00.0252020" startTime="2026-12-20T10:48:58.0986545+07:00" endTime="2026-12-20T10:48:58.1238565+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b123a20a-8a78-43c9-9fff-8a6e92c60e0c">
+      <Output>
+        <StdOut>info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT COUNT(*) FROM "sqlite_master" WHERE "type" = 'table' AND "rootpage" IS NOT NULL;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE "Borrowers" (&#xD;
+          "BorrowerId" INTEGER NOT NULL CONSTRAINT "PK_Borrowers" PRIMARY KEY AUTOINCREMENT,&#xD;
+          "FullName" TEXT NOT NULL,&#xD;
+          "Email" TEXT NOT NULL,&#xD;
+          "Phone" TEXT NOT NULL,&#xD;
+          "Department" TEXT NOT NULL&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE "Categories" (&#xD;
+          "CategoryId" INTEGER NOT NULL CONSTRAINT "PK_Categories" PRIMARY KEY AUTOINCREMENT,&#xD;
+          "CategoryName" TEXT NOT NULL,&#xD;
+          "Description" TEXT NULL&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE "BorrowRecords" (&#xD;
+          "BorrowRecordId" INTEGER NOT NULL CONSTRAINT "PK_BorrowRecords" PRIMARY KEY AUTOINCREMENT,&#xD;
+          "BorrowerId" INTEGER NOT NULL,&#xD;
+          "BorrowDate" date NOT NULL,&#xD;
+          "ExpectedReturnDate" date NOT NULL,&#xD;
+          "Notes" TEXT NULL,&#xD;
+          CONSTRAINT "CK_BorrowRecords_ReturnDate" CHECK ([ExpectedReturnDate] &gt;= [BorrowDate]),&#xD;
+          CONSTRAINT "FK_BorrowRecords_Borrowers_BorrowerId" FOREIGN KEY ("BorrowerId") REFERENCES "Borrowers" ("BorrowerId") ON DELETE RESTRICT&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE "Equipment" (&#xD;
+          "EquipmentId" INTEGER NOT NULL CONSTRAINT "PK_Equipment" PRIMARY KEY AUTOINCREMENT,&#xD;
+          "EquipmentCode" TEXT NOT NULL,&#xD;
+          "EquipmentName" TEXT NOT NULL,&#xD;
+          "CategoryId" INTEGER NOT NULL,&#xD;
+          "Status" TEXT NOT NULL,&#xD;
+          "Note" TEXT NULL,&#xD;
+          CONSTRAINT "CK_Equipment_Status" CHECK ([Status] IN ('Available', 'Borrowed', 'Maintenance')),&#xD;
+          CONSTRAINT "FK_Equipment_Categories_CategoryId" FOREIGN KEY ("CategoryId") REFERENCES "Categories" ("CategoryId") ON DELETE RESTRICT&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE "BorrowDetails" (&#xD;
+          "BorrowDetailId" INTEGER NOT NULL CONSTRAINT "PK_BorrowDetails" PRIMARY KEY AUTOINCREMENT,&#xD;
+          "BorrowRecordId" INTEGER NOT NULL,&#xD;
+          "EquipmentId" INTEGER NOT NULL,&#xD;
+          "ActualReturnDate" date NULL,&#xD;
+          "ReturnCondition" TEXT NOT NULL,&#xD;
+          CONSTRAINT "FK_BorrowDetails_BorrowRecords_BorrowRecordId" FOREIGN KEY ("BorrowRecordId") REFERENCES "BorrowRecords" ("BorrowRecordId") ON DELETE RESTRICT,&#xD;
+          CONSTRAINT "FK_BorrowDetails_Equipment_EquipmentId" FOREIGN KEY ("EquipmentId") REFERENCES "Equipment" ("EquipmentId") ON DELETE RESTRICT&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE INDEX "IX_BorrowDetails_BorrowRecordId" ON "BorrowDetails" ("BorrowRecordId");&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE UNIQUE INDEX "IX_BorrowDetails_EquipmentId_Active" ON "BorrowDetails" ("EquipmentId") WHERE [ActualReturnDate] IS NULL;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE INDEX "IX_BorrowRecords_BorrowerId" ON "BorrowRecords" ("BorrowerId");&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE INDEX "IX_Equipment_CategoryId" ON "Equipment" ("CategoryId");&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE UNIQUE INDEX "IX_Equipment_EquipmentCode" ON "Equipment" ("EquipmentCode");&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Testing&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.API&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 6), @p1='?' (Size = 17)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Categories" ("CategoryName", "Description")&#xD;
+      VALUES (@p0, @p1)&#xD;
+      RETURNING "CategoryId";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 11), @p1='?' (Size = 16)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Categories" ("CategoryName", "Description")&#xD;
+      VALUES (@p0, @p1)&#xD;
+      RETURNING "CategoryId";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 9), @p2='?' (Size = 18), @p3='?', @p4='?' (Size = 9)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Equipment" ("CategoryId", "EquipmentCode", "EquipmentName", "Note", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4)&#xD;
+      RETURNING "EquipmentId";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 9), @p2='?' (Size = 18), @p3='?', @p4='?' (Size = 11)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Equipment" ("CategoryId", "EquipmentCode", "EquipmentName", "Note", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4)&#xD;
+      RETURNING "EquipmentId";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 9), @p2='?' (Size = 20), @p3='?', @p4='?' (Size = 9)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Equipment" ("CategoryId", "EquipmentCode", "EquipmentName", "Note", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4)&#xD;
+      RETURNING "EquipmentId";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 9), @p2='?' (Size = 17), @p3='?', @p4='?' (Size = 8)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Equipment" ("CategoryId", "EquipmentCode", "EquipmentName", "Note", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4)&#xD;
+      RETURNING "EquipmentId";&#xD;
+warn: Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware[3]&#xD;
+      Failed to determine the https port for redirect.&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@term='?' (Size = 3)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT "e"."EquipmentId", "e"."CategoryId", "e"."EquipmentCode", "e"."EquipmentName", "e"."Note", "e"."Status"&#xD;
+      FROM "Equipment" AS "e"&#xD;
+      WHERE instr(lower("e"."EquipmentCode"), @term) &gt; 0 OR instr(lower("e"."EquipmentName"), @term) &gt; 0&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="b88b577d-7922-4da2-8e0c-c14509a999e4" testId="a98c596a-bf21-9c87-1c30-f4b3dbf5bb60" testName="EditCategory_KeepingSameName_ShouldSucceed" computerName="ADMIN-PC" duration="00:00:00.0045210" startTime="2026-12-20T10:48:57.1112200+07:00" endTime="2026-12-20T10:48:57.1157405+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b88b577d-7922-4da2-8e0c-c14509a999e4" />
+    <UnitTestResult executionId="5f78ec33-13c9-4bfd-8470-b63414a66402" testId="70243650-f6b8-1c11-25d1-82df683e6c25" testName="CreateCategory_DuplicateName_Rejected(&quot;  SENSORS  &quot;)" computerName="ADMIN-PC" duration="00:00:00.0036560" startTime="2026-12-20T10:48:57.0548774+07:00" endTime="2026-12-20T10:48:57.0585325+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="5f78ec33-13c9-4bfd-8470-b63414a66402" />
+    <UnitTestResult executionId="4725e9b5-5a16-4357-9ada-bf6b63463475" testId="9234dd01-d07e-8207-4021-65786854ee67" testName="EditCategory_ValidNewNameAndDescription_UpdatesDatabase" computerName="ADMIN-PC" duration="00:00:00.0045500" startTime="2026-12-20T10:48:57.1191519+07:00" endTime="2026-12-20T10:48:57.1237021+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4725e9b5-5a16-4357-9ada-bf6b63463475" />
+    <UnitTestResult executionId="f1ed2509-2d70-4e20-af79-1db12e8c304c" testId="74184c5e-a176-5693-7904-e0460f29e416" testName="SearchEquipment_NoMatches_ReturnsEmptyList" computerName="ADMIN-PC" duration="00:00:00.0298230" startTime="2026-12-20T10:48:58.1449854+07:00" endTime="2026-12-20T10:48:58.1748081+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f1ed2509-2d70-4e20-af79-1db12e8c304c">
+      <Output>
+        <StdOut>info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT COUNT(*) FROM "sqlite_master" WHERE "type" = 'table' AND "rootpage" IS NOT NULL;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE "Borrowers" (&#xD;
+          "BorrowerId" INTEGER NOT NULL CONSTRAINT "PK_Borrowers" PRIMARY KEY AUTOINCREMENT,&#xD;
+          "FullName" TEXT NOT NULL,&#xD;
+          "Email" TEXT NOT NULL,&#xD;
+          "Phone" TEXT NOT NULL,&#xD;
+          "Department" TEXT NOT NULL&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE "Categories" (&#xD;
+          "CategoryId" INTEGER NOT NULL CONSTRAINT "PK_Categories" PRIMARY KEY AUTOINCREMENT,&#xD;
+          "CategoryName" TEXT NOT NULL,&#xD;
+          "Description" TEXT NULL&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE "BorrowRecords" (&#xD;
+          "BorrowRecordId" INTEGER NOT NULL CONSTRAINT "PK_BorrowRecords" PRIMARY KEY AUTOINCREMENT,&#xD;
+          "BorrowerId" INTEGER NOT NULL,&#xD;
+          "BorrowDate" date NOT NULL,&#xD;
+          "ExpectedReturnDate" date NOT NULL,&#xD;
+          "Notes" TEXT NULL,&#xD;
+          CONSTRAINT "CK_BorrowRecords_ReturnDate" CHECK ([ExpectedReturnDate] &gt;= [BorrowDate]),&#xD;
+          CONSTRAINT "FK_BorrowRecords_Borrowers_BorrowerId" FOREIGN KEY ("BorrowerId") REFERENCES "Borrowers" ("BorrowerId") ON DELETE RESTRICT&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE "Equipment" (&#xD;
+          "EquipmentId" INTEGER NOT NULL CONSTRAINT "PK_Equipment" PRIMARY KEY AUTOINCREMENT,&#xD;
+          "EquipmentCode" TEXT NOT NULL,&#xD;
+          "EquipmentName" TEXT NOT NULL,&#xD;
+          "CategoryId" INTEGER NOT NULL,&#xD;
+          "Status" TEXT NOT NULL,&#xD;
+          "Note" TEXT NULL,&#xD;
+          CONSTRAINT "CK_Equipment_Status" CHECK ([Status] IN ('Available', 'Borrowed', 'Maintenance')),&#xD;
+          CONSTRAINT "FK_Equipment_Categories_CategoryId" FOREIGN KEY ("CategoryId") REFERENCES "Categories" ("CategoryId") ON DELETE RESTRICT&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE "BorrowDetails" (&#xD;
+          "BorrowDetailId" INTEGER NOT NULL CONSTRAINT "PK_BorrowDetails" PRIMARY KEY AUTOINCREMENT,&#xD;
+          "BorrowRecordId" INTEGER NOT NULL,&#xD;
+          "EquipmentId" INTEGER NOT NULL,&#xD;
+          "ActualReturnDate" date NULL,&#xD;
+          "ReturnCondition" TEXT NOT NULL,&#xD;
+          CONSTRAINT "FK_BorrowDetails_BorrowRecords_BorrowRecordId" FOREIGN KEY ("BorrowRecordId") REFERENCES "BorrowRecords" ("BorrowRecordId") ON DELETE RESTRICT,&#xD;
+          CONSTRAINT "FK_BorrowDetails_Equipment_EquipmentId" FOREIGN KEY ("EquipmentId") REFERENCES "Equipment" ("EquipmentId") ON DELETE RESTRICT&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE INDEX "IX_BorrowDetails_BorrowRecordId" ON "BorrowDetails" ("BorrowRecordId");&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE UNIQUE INDEX "IX_BorrowDetails_EquipmentId_Active" ON "BorrowDetails" ("EquipmentId") WHERE [ActualReturnDate] IS NULL;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE INDEX "IX_BorrowRecords_BorrowerId" ON "BorrowRecords" ("BorrowerId");&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE INDEX "IX_Equipment_CategoryId" ON "Equipment" ("CategoryId");&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE UNIQUE INDEX "IX_Equipment_EquipmentCode" ON "Equipment" ("EquipmentCode");&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Testing&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.API&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 6), @p1='?' (Size = 17)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Categories" ("CategoryName", "Description")&#xD;
+      VALUES (@p0, @p1)&#xD;
+      RETURNING "CategoryId";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 11), @p1='?' (Size = 16)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Categories" ("CategoryName", "Description")&#xD;
+      VALUES (@p0, @p1)&#xD;
+      RETURNING "CategoryId";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 9), @p2='?' (Size = 18), @p3='?', @p4='?' (Size = 9)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Equipment" ("CategoryId", "EquipmentCode", "EquipmentName", "Note", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4)&#xD;
+      RETURNING "EquipmentId";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 9), @p2='?' (Size = 18), @p3='?', @p4='?' (Size = 11)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Equipment" ("CategoryId", "EquipmentCode", "EquipmentName", "Note", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4)&#xD;
+      RETURNING "EquipmentId";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 9), @p2='?' (Size = 20), @p3='?', @p4='?' (Size = 9)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Equipment" ("CategoryId", "EquipmentCode", "EquipmentName", "Note", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4)&#xD;
+      RETURNING "EquipmentId";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 9), @p2='?' (Size = 17), @p3='?', @p4='?' (Size = 8)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Equipment" ("CategoryId", "EquipmentCode", "EquipmentName", "Note", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4)&#xD;
+      RETURNING "EquipmentId";&#xD;
+warn: Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware[3]&#xD;
+      Failed to determine the https port for redirect.&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@term='?' (Size = 13)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT "e"."EquipmentId", "e"."CategoryId", "e"."EquipmentCode", "e"."EquipmentName", "e"."Note", "e"."Status"&#xD;
+      FROM "Equipment" AS "e"&#xD;
+      WHERE instr(lower("e"."EquipmentCode"), @term) &gt; 0 OR instr(lower("e"."EquipmentName"), @term) &gt; 0&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="7246aa33-657c-4790-b00c-ff7185383abf" testId="c71aaaa9-0648-5608-12be-ce041d6a36d0" testName="FilterEquipment_ByCategoryId_ReturnsOnlyMatchingCategory" computerName="ADMIN-PC" duration="00:00:00.5065120" startTime="2026-12-20T10:48:57.3478042+07:00" endTime="2026-12-20T10:48:57.8543156+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7246aa33-657c-4790-b00c-ff7185383abf">
+      <Output>
+        <StdOut>info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT COUNT(*) FROM "sqlite_master" WHERE "type" = 'table' AND "rootpage" IS NOT NULL;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE "Borrowers" (&#xD;
+          "BorrowerId" INTEGER NOT NULL CONSTRAINT "PK_Borrowers" PRIMARY KEY AUTOINCREMENT,&#xD;
+          "FullName" TEXT NOT NULL,&#xD;
+          "Email" TEXT NOT NULL,&#xD;
+          "Phone" TEXT NOT NULL,&#xD;
+          "Department" TEXT NOT NULL&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE "Categories" (&#xD;
+          "CategoryId" INTEGER NOT NULL CONSTRAINT "PK_Categories" PRIMARY KEY AUTOINCREMENT,&#xD;
+          "CategoryName" TEXT NOT NULL,&#xD;
+          "Description" TEXT NULL&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE "BorrowRecords" (&#xD;
+          "BorrowRecordId" INTEGER NOT NULL CONSTRAINT "PK_BorrowRecords" PRIMARY KEY AUTOINCREMENT,&#xD;
+          "BorrowerId" INTEGER NOT NULL,&#xD;
+          "BorrowDate" date NOT NULL,&#xD;
+          "ExpectedReturnDate" date NOT NULL,&#xD;
+          "Notes" TEXT NULL,&#xD;
+          CONSTRAINT "CK_BorrowRecords_ReturnDate" CHECK ([ExpectedReturnDate] &gt;= [BorrowDate]),&#xD;
+          CONSTRAINT "FK_BorrowRecords_Borrowers_BorrowerId" FOREIGN KEY ("BorrowerId") REFERENCES "Borrowers" ("BorrowerId") ON DELETE RESTRICT&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE "Equipment" (&#xD;
+          "EquipmentId" INTEGER NOT NULL CONSTRAINT "PK_Equipment" PRIMARY KEY AUTOINCREMENT,&#xD;
+          "EquipmentCode" TEXT NOT NULL,&#xD;
+          "EquipmentName" TEXT NOT NULL,&#xD;
+          "CategoryId" INTEGER NOT NULL,&#xD;
+          "Status" TEXT NOT NULL,&#xD;
+          "Note" TEXT NULL,&#xD;
+          CONSTRAINT "CK_Equipment_Status" CHECK ([Status] IN ('Available', 'Borrowed', 'Maintenance')),&#xD;
+          CONSTRAINT "FK_Equipment_Categories_CategoryId" FOREIGN KEY ("CategoryId") REFERENCES "Categories" ("CategoryId") ON DELETE RESTRICT&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE "BorrowDetails" (&#xD;
+          "BorrowDetailId" INTEGER NOT NULL CONSTRAINT "PK_BorrowDetails" PRIMARY KEY AUTOINCREMENT,&#xD;
+          "BorrowRecordId" INTEGER NOT NULL,&#xD;
+          "EquipmentId" INTEGER NOT NULL,&#xD;
+          "ActualReturnDate" date NULL,&#xD;
+          "ReturnCondition" TEXT NOT NULL,&#xD;
+          CONSTRAINT "FK_BorrowDetails_BorrowRecords_BorrowRecordId" FOREIGN KEY ("BorrowRecordId") REFERENCES "BorrowRecords" ("BorrowRecordId") ON DELETE RESTRICT,&#xD;
+          CONSTRAINT "FK_BorrowDetails_Equipment_EquipmentId" FOREIGN KEY ("EquipmentId") REFERENCES "Equipment" ("EquipmentId") ON DELETE RESTRICT&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE INDEX "IX_BorrowDetails_BorrowRecordId" ON "BorrowDetails" ("BorrowRecordId");&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE UNIQUE INDEX "IX_BorrowDetails_EquipmentId_Active" ON "BorrowDetails" ("EquipmentId") WHERE [ActualReturnDate] IS NULL;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE INDEX "IX_BorrowRecords_BorrowerId" ON "BorrowRecords" ("BorrowerId");&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE INDEX "IX_Equipment_CategoryId" ON "Equipment" ("CategoryId");&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE UNIQUE INDEX "IX_Equipment_EquipmentCode" ON "Equipment" ("EquipmentCode");&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Testing&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.API&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 6), @p1='?' (Size = 17)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Categories" ("CategoryName", "Description")&#xD;
+      VALUES (@p0, @p1)&#xD;
+      RETURNING "CategoryId";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 11), @p1='?' (Size = 16)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Categories" ("CategoryName", "Description")&#xD;
+      VALUES (@p0, @p1)&#xD;
+      RETURNING "CategoryId";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 9), @p2='?' (Size = 18), @p3='?', @p4='?' (Size = 9)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Equipment" ("CategoryId", "EquipmentCode", "EquipmentName", "Note", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4)&#xD;
+      RETURNING "EquipmentId";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 9), @p2='?' (Size = 18), @p3='?', @p4='?' (Size = 11)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Equipment" ("CategoryId", "EquipmentCode", "EquipmentName", "Note", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4)&#xD;
+      RETURNING "EquipmentId";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 9), @p2='?' (Size = 20), @p3='?', @p4='?' (Size = 9)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Equipment" ("CategoryId", "EquipmentCode", "EquipmentName", "Note", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4)&#xD;
+      RETURNING "EquipmentId";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 9), @p2='?' (Size = 17), @p3='?', @p4='?' (Size = 8)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Equipment" ("CategoryId", "EquipmentCode", "EquipmentName", "Note", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4)&#xD;
+      RETURNING "EquipmentId";&#xD;
+warn: Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware[3]&#xD;
+      Failed to determine the https port for redirect.&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@categoryId_Value='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT "e"."EquipmentId", "e"."CategoryId", "e"."EquipmentCode", "e"."EquipmentName", "e"."Note", "e"."Status"&#xD;
+      FROM "Equipment" AS "e"&#xD;
+      WHERE "e"."CategoryId" = @categoryId_Value&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="7e2fa1fa-8cd5-4326-84b9-ad87ae310dc7" testId="53d4a81c-d509-84fe-d558-8474ca7f2dc3" testName="EditBorrower_DuplicateFullNameOfAnother_ShouldBeRejected" computerName="ADMIN-PC" duration="00:00:00.0105250" startTime="2026-12-20T10:48:57.2638238+07:00" endTime="2026-12-20T10:48:57.2743480+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7e2fa1fa-8cd5-4326-84b9-ad87ae310dc7" />
+    <UnitTestResult executionId="bf961cbc-9220-42d4-8b2b-6d68f3286ef3" testId="5f13e4cc-b3e7-faea-49c2-a2cde1fb4c4a" testName="CreateBorrower_DuplicateFullName_Rejected" computerName="ADMIN-PC" duration="00:00:00.0088860" startTime="2026-12-20T10:48:57.1275020+07:00" endTime="2026-12-20T10:48:57.1363880+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="bf961cbc-9220-42d4-8b2b-6d68f3286ef3" />
+    <UnitTestResult executionId="0a9ea811-f910-4358-a63f-de4e6086880d" testId="93aab957-eab0-9274-5d77-20487d37db76" testName="CreateEquipment_MissingCodeOrName_ReturnsBadRequest(&quot;EQ-BLANK-2&quot;,&quot;   &quot;)" computerName="ADMIN-PC" duration="00:00:00.0030050" startTime="2026-12-20T10:48:57.2086173+07:00" endTime="2026-12-20T10:48:57.2116222+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0a9ea811-f910-4358-a63f-de4e6086880d" />
+    <UnitTestResult executionId="066bbcdb-d6d9-485b-abea-6e2438ce843b" testId="5c7a5b35-28ac-27e9-209e-5b761e665698" testName="DeleteEquipment_MultipleWithoutHistory_DeletesOnlySelected" computerName="ADMIN-PC" duration="00:00:00.0110260" startTime="2026-12-20T10:48:57.2355519+07:00" endTime="2026-12-20T10:48:57.2465771+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="066bbcdb-d6d9-485b-abea-6e2438ce843b" />
+    <UnitTestResult executionId="845246be-73e0-495b-976b-2ccb0c4bf303" testId="574208dd-92be-0acd-5a06-1e9eb0a7bb06" testName="EditEquipment_InvalidStatus_ReturnsBadRequest" computerName="ADMIN-PC" duration="00:00:00.0043070" startTime="2026-12-20T10:48:57.3099228+07:00" endTime="2026-12-20T10:48:57.3142297+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="845246be-73e0-495b-976b-2ccb0c4bf303" />
+    <UnitTestResult executionId="96a90cd8-2f24-451e-8a8f-ce3df0ecdd75" testId="0b39002a-09b6-39b0-79e2-7d89264aaab9" testName="HttpValidation_CategoryExceedingMaxLength_Returns400ProblemDetails" computerName="ADMIN-PC" duration="00:00:00.0312750" startTime="2026-12-20T10:48:58.0242174+07:00" endTime="2026-12-20T10:48:58.0554920+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="96a90cd8-2f24-451e-8a8f-ce3df0ecdd75">
+      <Output>
+        <StdOut>info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT COUNT(*) FROM "sqlite_master" WHERE "type" = 'table' AND "rootpage" IS NOT NULL;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE "Borrowers" (&#xD;
+          "BorrowerId" INTEGER NOT NULL CONSTRAINT "PK_Borrowers" PRIMARY KEY AUTOINCREMENT,&#xD;
+          "FullName" TEXT NOT NULL,&#xD;
+          "Email" TEXT NOT NULL,&#xD;
+          "Phone" TEXT NOT NULL,&#xD;
+          "Department" TEXT NOT NULL&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE "Categories" (&#xD;
+          "CategoryId" INTEGER NOT NULL CONSTRAINT "PK_Categories" PRIMARY KEY AUTOINCREMENT,&#xD;
+          "CategoryName" TEXT NOT NULL,&#xD;
+          "Description" TEXT NULL&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE "BorrowRecords" (&#xD;
+          "BorrowRecordId" INTEGER NOT NULL CONSTRAINT "PK_BorrowRecords" PRIMARY KEY AUTOINCREMENT,&#xD;
+          "BorrowerId" INTEGER NOT NULL,&#xD;
+          "BorrowDate" date NOT NULL,&#xD;
+          "ExpectedReturnDate" date NOT NULL,&#xD;
+          "Notes" TEXT NULL,&#xD;
+          CONSTRAINT "CK_BorrowRecords_ReturnDate" CHECK ([ExpectedReturnDate] &gt;= [BorrowDate]),&#xD;
+          CONSTRAINT "FK_BorrowRecords_Borrowers_BorrowerId" FOREIGN KEY ("BorrowerId") REFERENCES "Borrowers" ("BorrowerId") ON DELETE RESTRICT&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE "Equipment" (&#xD;
+          "EquipmentId" INTEGER NOT NULL CONSTRAINT "PK_Equipment" PRIMARY KEY AUTOINCREMENT,&#xD;
+          "EquipmentCode" TEXT NOT NULL,&#xD;
+          "EquipmentName" TEXT NOT NULL,&#xD;
+          "CategoryId" INTEGER NOT NULL,&#xD;
+          "Status" TEXT NOT NULL,&#xD;
+          "Note" TEXT NULL,&#xD;
+          CONSTRAINT "CK_Equipment_Status" CHECK ([Status] IN ('Available', 'Borrowed', 'Maintenance')),&#xD;
+          CONSTRAINT "FK_Equipment_Categories_CategoryId" FOREIGN KEY ("CategoryId") REFERENCES "Categories" ("CategoryId") ON DELETE RESTRICT&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE "BorrowDetails" (&#xD;
+          "BorrowDetailId" INTEGER NOT NULL CONSTRAINT "PK_BorrowDetails" PRIMARY KEY AUTOINCREMENT,&#xD;
+          "BorrowRecordId" INTEGER NOT NULL,&#xD;
+          "EquipmentId" INTEGER NOT NULL,&#xD;
+          "ActualReturnDate" date NULL,&#xD;
+          "ReturnCondition" TEXT NOT NULL,&#xD;
+          CONSTRAINT "FK_BorrowDetails_BorrowRecords_BorrowRecordId" FOREIGN KEY ("BorrowRecordId") REFERENCES "BorrowRecords" ("BorrowRecordId") ON DELETE RESTRICT,&#xD;
+          CONSTRAINT "FK_BorrowDetails_Equipment_EquipmentId" FOREIGN KEY ("EquipmentId") REFERENCES "Equipment" ("EquipmentId") ON DELETE RESTRICT&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE INDEX "IX_BorrowDetails_BorrowRecordId" ON "BorrowDetails" ("BorrowRecordId");&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE UNIQUE INDEX "IX_BorrowDetails_EquipmentId_Active" ON "BorrowDetails" ("EquipmentId") WHERE [ActualReturnDate] IS NULL;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE INDEX "IX_BorrowRecords_BorrowerId" ON "BorrowRecords" ("BorrowerId");&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE INDEX "IX_Equipment_CategoryId" ON "Equipment" ("CategoryId");&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE UNIQUE INDEX "IX_Equipment_EquipmentCode" ON "Equipment" ("EquipmentCode");&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Testing&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.API&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 6), @p1='?' (Size = 17)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Categories" ("CategoryName", "Description")&#xD;
+      VALUES (@p0, @p1)&#xD;
+      RETURNING "CategoryId";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 11), @p1='?' (Size = 16)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Categories" ("CategoryName", "Description")&#xD;
+      VALUES (@p0, @p1)&#xD;
+      RETURNING "CategoryId";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 9), @p2='?' (Size = 18), @p3='?', @p4='?' (Size = 9)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Equipment" ("CategoryId", "EquipmentCode", "EquipmentName", "Note", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4)&#xD;
+      RETURNING "EquipmentId";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 9), @p2='?' (Size = 18), @p3='?', @p4='?' (Size = 11)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Equipment" ("CategoryId", "EquipmentCode", "EquipmentName", "Note", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4)&#xD;
+      RETURNING "EquipmentId";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 9), @p2='?' (Size = 20), @p3='?', @p4='?' (Size = 9)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Equipment" ("CategoryId", "EquipmentCode", "EquipmentName", "Note", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4)&#xD;
+      RETURNING "EquipmentId";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 9), @p2='?' (Size = 17), @p3='?', @p4='?' (Size = 8)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Equipment" ("CategoryId", "EquipmentCode", "EquipmentName", "Note", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4)&#xD;
+      RETURNING "EquipmentId";&#xD;
+warn: Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware[3]&#xD;
+      Failed to determine the https port for redirect.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="f82b64bb-a91c-4d05-afa8-cefea7f3415f" testId="82e2a469-114e-cc4b-1da7-964a5b852ded" testName="CreateEquipment_DuplicateCode_DifferentCase_ShouldBeRejected" computerName="ADMIN-PC" duration="00:00:00.0040029" startTime="2026-12-20T10:48:57.1442464+07:00" endTime="2026-12-20T10:48:57.1482492+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f82b64bb-a91c-4d05-afa8-cefea7f3415f" />
+    <UnitTestResult executionId="c6ff55e9-d6b7-4c8e-ac10-c2cbcf33e0e9" testId="f851c7a9-7b28-530e-5d14-eb0ddec287b3" testName="DeleteEquipment_EmptyList_ReturnsBadRequest" computerName="ADMIN-PC" duration="00:00:00.0041000" startTime="2026-12-20T10:48:57.2314340+07:00" endTime="2026-12-20T10:48:57.2355336+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c6ff55e9-d6b7-4c8e-ac10-c2cbcf33e0e9" />
+    <UnitTestResult executionId="1eb8efbf-2ec2-496d-b677-c56bfe4fd14d" testId="c9da0afb-31d7-b773-cdc0-16d4a51c3247" testName="CreateCategory_BlankName_ReturnsBadRequest(&quot;   &quot;)" computerName="ADMIN-PC" duration="00:00:00.0032760" startTime="2026-12-20T10:48:57.0398494+07:00" endTime="2026-12-20T10:48:57.0431249+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1eb8efbf-2ec2-496d-b677-c56bfe4fd14d" />
+    <UnitTestResult executionId="0ae61798-3e5d-44fb-a2db-1cb4822c96c5" testId="780a74ec-37ae-0c66-9906-b7fdf8ecec0e" testName="GetEquipment_WhenEmpty_ReturnsEmptyList" computerName="ADMIN-PC" duration="00:00:00.0056920" startTime="2026-12-20T10:48:57.3247178+07:00" endTime="2026-12-20T10:48:57.3304085+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0ae61798-3e5d-44fb-a2db-1cb4822c96c5" />
+    <UnitTestResult executionId="94de8aac-9765-4f47-a358-4217d88a4dcc" testId="8bf1af57-8814-5e6c-b3f7-9e40edf38ab4" testName="CreateEquipment_InvalidStatus_ReturnsBadRequest(&quot;Broken&quot;)" computerName="ADMIN-PC" duration="00:00:00.0036810" startTime="2026-12-20T10:48:57.1807679+07:00" endTime="2026-12-20T10:48:57.1844482+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="94de8aac-9765-4f47-a358-4217d88a4dcc" />
+    <UnitTestResult executionId="3f07ac36-dba4-40e3-b0f0-7b9e6b414ddf" testId="5495a4fc-bc62-9c72-d912-1469f1d6ea5b" testName="SearchAndFilterEquipment_Combined_ReturnsExactMatches" computerName="ADMIN-PC" duration="00:00:00.0431140" startTime="2026-12-20T10:48:58.0555160+07:00" endTime="2026-12-20T10:48:58.0986302+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3f07ac36-dba4-40e3-b0f0-7b9e6b414ddf">
+      <Output>
+        <StdOut>info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT COUNT(*) FROM "sqlite_master" WHERE "type" = 'table' AND "rootpage" IS NOT NULL;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE "Borrowers" (&#xD;
+          "BorrowerId" INTEGER NOT NULL CONSTRAINT "PK_Borrowers" PRIMARY KEY AUTOINCREMENT,&#xD;
+          "FullName" TEXT NOT NULL,&#xD;
+          "Email" TEXT NOT NULL,&#xD;
+          "Phone" TEXT NOT NULL,&#xD;
+          "Department" TEXT NOT NULL&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE "Categories" (&#xD;
+          "CategoryId" INTEGER NOT NULL CONSTRAINT "PK_Categories" PRIMARY KEY AUTOINCREMENT,&#xD;
+          "CategoryName" TEXT NOT NULL,&#xD;
+          "Description" TEXT NULL&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE "BorrowRecords" (&#xD;
+          "BorrowRecordId" INTEGER NOT NULL CONSTRAINT "PK_BorrowRecords" PRIMARY KEY AUTOINCREMENT,&#xD;
+          "BorrowerId" INTEGER NOT NULL,&#xD;
+          "BorrowDate" date NOT NULL,&#xD;
+          "ExpectedReturnDate" date NOT NULL,&#xD;
+          "Notes" TEXT NULL,&#xD;
+          CONSTRAINT "CK_BorrowRecords_ReturnDate" CHECK ([ExpectedReturnDate] &gt;= [BorrowDate]),&#xD;
+          CONSTRAINT "FK_BorrowRecords_Borrowers_BorrowerId" FOREIGN KEY ("BorrowerId") REFERENCES "Borrowers" ("BorrowerId") ON DELETE RESTRICT&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE "Equipment" (&#xD;
+          "EquipmentId" INTEGER NOT NULL CONSTRAINT "PK_Equipment" PRIMARY KEY AUTOINCREMENT,&#xD;
+          "EquipmentCode" TEXT NOT NULL,&#xD;
+          "EquipmentName" TEXT NOT NULL,&#xD;
+          "CategoryId" INTEGER NOT NULL,&#xD;
+          "Status" TEXT NOT NULL,&#xD;
+          "Note" TEXT NULL,&#xD;
+          CONSTRAINT "CK_Equipment_Status" CHECK ([Status] IN ('Available', 'Borrowed', 'Maintenance')),&#xD;
+          CONSTRAINT "FK_Equipment_Categories_CategoryId" FOREIGN KEY ("CategoryId") REFERENCES "Categories" ("CategoryId") ON DELETE RESTRICT&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE "BorrowDetails" (&#xD;
+          "BorrowDetailId" INTEGER NOT NULL CONSTRAINT "PK_BorrowDetails" PRIMARY KEY AUTOINCREMENT,&#xD;
+          "BorrowRecordId" INTEGER NOT NULL,&#xD;
+          "EquipmentId" INTEGER NOT NULL,&#xD;
+          "ActualReturnDate" date NULL,&#xD;
+          "ReturnCondition" TEXT NOT NULL,&#xD;
+          CONSTRAINT "FK_BorrowDetails_BorrowRecords_BorrowRecordId" FOREIGN KEY ("BorrowRecordId") REFERENCES "BorrowRecords" ("BorrowRecordId") ON DELETE RESTRICT,&#xD;
+          CONSTRAINT "FK_BorrowDetails_Equipment_EquipmentId" FOREIGN KEY ("EquipmentId") REFERENCES "Equipment" ("EquipmentId") ON DELETE RESTRICT&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE INDEX "IX_BorrowDetails_BorrowRecordId" ON "BorrowDetails" ("BorrowRecordId");&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE UNIQUE INDEX "IX_BorrowDetails_EquipmentId_Active" ON "BorrowDetails" ("EquipmentId") WHERE [ActualReturnDate] IS NULL;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE INDEX "IX_BorrowRecords_BorrowerId" ON "BorrowRecords" ("BorrowerId");&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE INDEX "IX_Equipment_CategoryId" ON "Equipment" ("CategoryId");&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE UNIQUE INDEX "IX_Equipment_EquipmentCode" ON "Equipment" ("EquipmentCode");&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Testing&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.API&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 6), @p1='?' (Size = 17)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Categories" ("CategoryName", "Description")&#xD;
+      VALUES (@p0, @p1)&#xD;
+      RETURNING "CategoryId";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 11), @p1='?' (Size = 16)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Categories" ("CategoryName", "Description")&#xD;
+      VALUES (@p0, @p1)&#xD;
+      RETURNING "CategoryId";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 9), @p2='?' (Size = 18), @p3='?', @p4='?' (Size = 9)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Equipment" ("CategoryId", "EquipmentCode", "EquipmentName", "Note", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4)&#xD;
+      RETURNING "EquipmentId";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 9), @p2='?' (Size = 18), @p3='?', @p4='?' (Size = 11)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Equipment" ("CategoryId", "EquipmentCode", "EquipmentName", "Note", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4)&#xD;
+      RETURNING "EquipmentId";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 9), @p2='?' (Size = 20), @p3='?', @p4='?' (Size = 9)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Equipment" ("CategoryId", "EquipmentCode", "EquipmentName", "Note", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4)&#xD;
+      RETURNING "EquipmentId";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 9), @p2='?' (Size = 17), @p3='?', @p4='?' (Size = 8)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Equipment" ("CategoryId", "EquipmentCode", "EquipmentName", "Note", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4)&#xD;
+      RETURNING "EquipmentId";&#xD;
+warn: Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware[3]&#xD;
+      Failed to determine the https port for redirect.&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@term='?' (Size = 5), @categoryId_Value='?' (DbType = Int32), @normalizedStatus='?' (Size = 9)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT "e"."EquipmentId", "e"."CategoryId", "e"."EquipmentCode", "e"."EquipmentName", "e"."Note", "e"."Status"&#xD;
+      FROM "Equipment" AS "e"&#xD;
+      WHERE (instr(lower("e"."EquipmentCode"), @term) &gt; 0 OR instr(lower("e"."EquipmentName"), @term) &gt; 0) AND "e"."CategoryId" = @categoryId_Value AND lower("e"."Status") = @normalizedStatus&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="0964b202-2c8f-4cc2-8e19-33e4d2cd4a97" testId="51bec0fa-965f-ac50-c917-d88f2e3bf498" testName="EditEquipment_BlankCodeOrName_ShouldReturnBadRequest(&quot;   &quot;,&quot;Valid Renamed&quot;)" computerName="ADMIN-PC" duration="00:00:00.0040060" startTime="2026-12-20T10:48:57.2831008+07:00" endTime="2026-12-20T10:48:57.2871068+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0964b202-2c8f-4cc2-8e19-33e4d2cd4a97" />
+    <UnitTestResult executionId="055c3725-3d9d-43c1-8563-3e984e439fdc" testId="c6af82b3-e0ab-34e9-ccb2-cbb03f8d6dae" testName="CreateEquipment_InvalidStatus_ReturnsBadRequest(&quot;Unknown&quot;)" computerName="ADMIN-PC" duration="00:00:00.0035080" startTime="2026-12-20T10:48:57.1844618+07:00" endTime="2026-12-20T10:48:57.1879694+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="055c3725-3d9d-43c1-8563-3e984e439fdc" />
+    <UnitTestResult executionId="8d1e58df-cd02-4b19-9054-281e276bfe5f" testId="d7f47340-ccdc-e808-0b4b-a1ab02136f6c" testName="EditEquipment_AllFieldsValid_UpdatesDatabase" computerName="ADMIN-PC" duration="00:00:00.0086700" startTime="2026-12-20T10:48:57.2743749+07:00" endTime="2026-12-20T10:48:57.2830443+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="8d1e58df-cd02-4b19-9054-281e276bfe5f" />
+    <UnitTestResult executionId="ab36085c-0101-4e84-ae76-5c6363842b2e" testId="0c69d89c-4b23-a338-2512-949b8a75005a" testName="CreateEquipment_DuplicateName_Rejected(&quot;digital oscilloscope&quot;)" computerName="ADMIN-PC" duration="00:00:00.0039850" startTime="2026-12-20T10:48:57.1642517+07:00" endTime="2026-12-20T10:48:57.1682365+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ab36085c-0101-4e84-ae76-5c6363842b2e" />
+    <UnitTestResult executionId="e50997fb-fdff-4dbd-9eb3-a4e9d6577ab2" testId="4214fc8a-eeac-d0ed-035e-e9bc49c77178" testName="EditEquipment_NonExistentId_ReturnsNotFound" computerName="ADMIN-PC" duration="00:00:00.0035820" startTime="2026-12-20T10:48:57.3211221+07:00" endTime="2026-12-20T10:48:57.3247039+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e50997fb-fdff-4dbd-9eb3-a4e9d6577ab2" />
+    <UnitTestResult executionId="926935fc-79e2-43a7-87e2-526aa7e78976" testId="0a034dfb-9b90-edde-dbfd-4114abac8f5d" testName="EditCategory_NonExistentId_ReturnsNotFound" computerName="ADMIN-PC" duration="00:00:00.0033780" startTime="2026-12-20T10:48:57.1157583+07:00" endTime="2026-12-20T10:48:57.1191363+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="926935fc-79e2-43a7-87e2-526aa7e78976" />
+    <UnitTestResult executionId="b80665d8-6a00-4226-84b4-c342775aaf7d" testId="aa1a75cd-cd04-74ce-0010-c9921eb6e560" testName="FilterEquipment_ByStatus_ReturnsOnlyMatchingStatus(&quot;Borrowed&quot;,[&quot;EQ-ELC-02&quot;])" computerName="ADMIN-PC" duration="00:00:00.0267230" startTime="2026-12-20T10:48:57.9290488+07:00" endTime="2026-12-20T10:48:57.9557715+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b80665d8-6a00-4226-84b4-c342775aaf7d">
+      <Output>
+        <StdOut>info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT COUNT(*) FROM "sqlite_master" WHERE "type" = 'table' AND "rootpage" IS NOT NULL;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE "Borrowers" (&#xD;
+          "BorrowerId" INTEGER NOT NULL CONSTRAINT "PK_Borrowers" PRIMARY KEY AUTOINCREMENT,&#xD;
+          "FullName" TEXT NOT NULL,&#xD;
+          "Email" TEXT NOT NULL,&#xD;
+          "Phone" TEXT NOT NULL,&#xD;
+          "Department" TEXT NOT NULL&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE "Categories" (&#xD;
+          "CategoryId" INTEGER NOT NULL CONSTRAINT "PK_Categories" PRIMARY KEY AUTOINCREMENT,&#xD;
+          "CategoryName" TEXT NOT NULL,&#xD;
+          "Description" TEXT NULL&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE "BorrowRecords" (&#xD;
+          "BorrowRecordId" INTEGER NOT NULL CONSTRAINT "PK_BorrowRecords" PRIMARY KEY AUTOINCREMENT,&#xD;
+          "BorrowerId" INTEGER NOT NULL,&#xD;
+          "BorrowDate" date NOT NULL,&#xD;
+          "ExpectedReturnDate" date NOT NULL,&#xD;
+          "Notes" TEXT NULL,&#xD;
+          CONSTRAINT "CK_BorrowRecords_ReturnDate" CHECK ([ExpectedReturnDate] &gt;= [BorrowDate]),&#xD;
+          CONSTRAINT "FK_BorrowRecords_Borrowers_BorrowerId" FOREIGN KEY ("BorrowerId") REFERENCES "Borrowers" ("BorrowerId") ON DELETE RESTRICT&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE "Equipment" (&#xD;
+          "EquipmentId" INTEGER NOT NULL CONSTRAINT "PK_Equipment" PRIMARY KEY AUTOINCREMENT,&#xD;
+          "EquipmentCode" TEXT NOT NULL,&#xD;
+          "EquipmentName" TEXT NOT NULL,&#xD;
+          "CategoryId" INTEGER NOT NULL,&#xD;
+          "Status" TEXT NOT NULL,&#xD;
+          "Note" TEXT NULL,&#xD;
+          CONSTRAINT "CK_Equipment_Status" CHECK ([Status] IN ('Available', 'Borrowed', 'Maintenance')),&#xD;
+          CONSTRAINT "FK_Equipment_Categories_CategoryId" FOREIGN KEY ("CategoryId") REFERENCES "Categories" ("CategoryId") ON DELETE RESTRICT&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE "BorrowDetails" (&#xD;
+          "BorrowDetailId" INTEGER NOT NULL CONSTRAINT "PK_BorrowDetails" PRIMARY KEY AUTOINCREMENT,&#xD;
+          "BorrowRecordId" INTEGER NOT NULL,&#xD;
+          "EquipmentId" INTEGER NOT NULL,&#xD;
+          "ActualReturnDate" date NULL,&#xD;
+          "ReturnCondition" TEXT NOT NULL,&#xD;
+          CONSTRAINT "FK_BorrowDetails_BorrowRecords_BorrowRecordId" FOREIGN KEY ("BorrowRecordId") REFERENCES "BorrowRecords" ("BorrowRecordId") ON DELETE RESTRICT,&#xD;
+          CONSTRAINT "FK_BorrowDetails_Equipment_EquipmentId" FOREIGN KEY ("EquipmentId") REFERENCES "Equipment" ("EquipmentId") ON DELETE RESTRICT&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE INDEX "IX_BorrowDetails_BorrowRecordId" ON "BorrowDetails" ("BorrowRecordId");&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE UNIQUE INDEX "IX_BorrowDetails_EquipmentId_Active" ON "BorrowDetails" ("EquipmentId") WHERE [ActualReturnDate] IS NULL;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE INDEX "IX_BorrowRecords_BorrowerId" ON "BorrowRecords" ("BorrowerId");&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE INDEX "IX_Equipment_CategoryId" ON "Equipment" ("CategoryId");&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE UNIQUE INDEX "IX_Equipment_EquipmentCode" ON "Equipment" ("EquipmentCode");&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Testing&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.API&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 6), @p1='?' (Size = 17)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Categories" ("CategoryName", "Description")&#xD;
+      VALUES (@p0, @p1)&#xD;
+      RETURNING "CategoryId";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 11), @p1='?' (Size = 16)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Categories" ("CategoryName", "Description")&#xD;
+      VALUES (@p0, @p1)&#xD;
+      RETURNING "CategoryId";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 9), @p2='?' (Size = 18), @p3='?', @p4='?' (Size = 9)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Equipment" ("CategoryId", "EquipmentCode", "EquipmentName", "Note", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4)&#xD;
+      RETURNING "EquipmentId";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 9), @p2='?' (Size = 18), @p3='?', @p4='?' (Size = 11)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Equipment" ("CategoryId", "EquipmentCode", "EquipmentName", "Note", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4)&#xD;
+      RETURNING "EquipmentId";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 9), @p2='?' (Size = 20), @p3='?', @p4='?' (Size = 9)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Equipment" ("CategoryId", "EquipmentCode", "EquipmentName", "Note", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4)&#xD;
+      RETURNING "EquipmentId";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 9), @p2='?' (Size = 17), @p3='?', @p4='?' (Size = 8)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Equipment" ("CategoryId", "EquipmentCode", "EquipmentName", "Note", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4)&#xD;
+      RETURNING "EquipmentId";&#xD;
+warn: Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware[3]&#xD;
+      Failed to determine the https port for redirect.&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@normalizedStatus='?' (Size = 8)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT "e"."EquipmentId", "e"."CategoryId", "e"."EquipmentCode", "e"."EquipmentName", "e"."Note", "e"."Status"&#xD;
+      FROM "Equipment" AS "e"&#xD;
+      WHERE lower("e"."Status") = @normalizedStatus&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="0f441f4a-3065-4396-8ee5-9dceaee078a2" testId="59b9541f-2b62-0d34-704a-3363dee5e883" testName="EditEquipment_DuplicateCodeOfAnother_Rejected(&quot;EQ-001&quot;)" computerName="ADMIN-PC" duration="00:00:00.0049150" startTime="2026-12-20T10:48:57.2954233+07:00" endTime="2026-12-20T10:48:57.3003378+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0f441f4a-3065-4396-8ee5-9dceaee078a2" />
+    <UnitTestResult executionId="235c8a14-7ed5-4951-a6e1-0b346470a4ce" testId="e9cfdf07-925c-505c-4f14-bdc1db3a01ee" testName="CreateCategory_DuplicateName_Rejected(&quot;sensors&quot;)" computerName="ADMIN-PC" duration="00:00:00.0041310" startTime="2026-12-20T10:48:57.0507240+07:00" endTime="2026-12-20T10:48:57.0548538+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="235c8a14-7ed5-4951-a6e1-0b346470a4ce" />
+    <UnitTestResult executionId="20f33f4c-ae67-426c-9844-73ff9ce70218" testId="37f1402c-6247-2bc8-d1e6-4ced421bcc01" testName="CreateCategory_BlankName_ReturnsBadRequest(&quot;&quot;)" computerName="ADMIN-PC" duration="00:00:00.0065790" startTime="2026-12-20T10:48:57.0332500+07:00" endTime="2026-12-20T10:48:57.0398284+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="20f33f4c-ae67-426c-9844-73ff9ce70218" />
+    <UnitTestResult executionId="5f4d5f14-35e8-4425-916b-21980fe2253e" testId="3dc58fa6-29a9-5f61-9fc3-afd67b5fcb54" testName="CreateEquipment_TrimsWhitespace_BeforePersisting" computerName="ADMIN-PC" duration="00:00:00.0039280" startTime="2026-12-20T10:48:57.2151452+07:00" endTime="2026-12-20T10:48:57.2190726+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="5f4d5f14-35e8-4425-916b-21980fe2253e" />
+    <UnitTestResult executionId="a9809628-7d69-48ec-a6c1-54229f081320" testId="b9b2f68f-a2e9-08ea-f5db-2370cc37e086" testName="EditBorrowDetail_ReturnAsAvailable_SetsEquipmentAvailable" computerName="ADMIN-PC" duration="00:00:00.0131730" startTime="2026-12-20T10:48:56.9799719+07:00" endTime="2026-12-20T10:48:56.9931443+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a9809628-7d69-48ec-a6c1-54229f081320" />
+    <UnitTestResult executionId="18afbb1c-f71a-4042-a5da-98127d96c4cf" testId="3d14b7b8-636a-1587-60f8-6b9e88e94434" testName="EditCategory_DuplicateNameOfAnother_Rejected(&quot;  sensors  &quot;)" computerName="ADMIN-PC" duration="00:00:00.0040810" startTime="2026-12-20T10:48:57.1071117+07:00" endTime="2026-12-20T10:48:57.1111923+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="18afbb1c-f71a-4042-a5da-98127d96c4cf" />
+    <UnitTestResult executionId="85c2458d-1ed4-480c-b7fc-572e797795cd" testId="219c4473-7da8-eb8d-0d15-d942b39cbb60" testName="SearchEquipment_ByPartialNameCaseInsensitive_ReturnsMatches" computerName="ADMIN-PC" duration="00:00:00.0210810" startTime="2026-12-20T10:48:58.1238821+07:00" endTime="2026-12-20T10:48:58.1449631+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="85c2458d-1ed4-480c-b7fc-572e797795cd">
+      <Output>
+        <StdOut>info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT COUNT(*) FROM "sqlite_master" WHERE "type" = 'table' AND "rootpage" IS NOT NULL;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE "Borrowers" (&#xD;
+          "BorrowerId" INTEGER NOT NULL CONSTRAINT "PK_Borrowers" PRIMARY KEY AUTOINCREMENT,&#xD;
+          "FullName" TEXT NOT NULL,&#xD;
+          "Email" TEXT NOT NULL,&#xD;
+          "Phone" TEXT NOT NULL,&#xD;
+          "Department" TEXT NOT NULL&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE "Categories" (&#xD;
+          "CategoryId" INTEGER NOT NULL CONSTRAINT "PK_Categories" PRIMARY KEY AUTOINCREMENT,&#xD;
+          "CategoryName" TEXT NOT NULL,&#xD;
+          "Description" TEXT NULL&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE "BorrowRecords" (&#xD;
+          "BorrowRecordId" INTEGER NOT NULL CONSTRAINT "PK_BorrowRecords" PRIMARY KEY AUTOINCREMENT,&#xD;
+          "BorrowerId" INTEGER NOT NULL,&#xD;
+          "BorrowDate" date NOT NULL,&#xD;
+          "ExpectedReturnDate" date NOT NULL,&#xD;
+          "Notes" TEXT NULL,&#xD;
+          CONSTRAINT "CK_BorrowRecords_ReturnDate" CHECK ([ExpectedReturnDate] &gt;= [BorrowDate]),&#xD;
+          CONSTRAINT "FK_BorrowRecords_Borrowers_BorrowerId" FOREIGN KEY ("BorrowerId") REFERENCES "Borrowers" ("BorrowerId") ON DELETE RESTRICT&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE "Equipment" (&#xD;
+          "EquipmentId" INTEGER NOT NULL CONSTRAINT "PK_Equipment" PRIMARY KEY AUTOINCREMENT,&#xD;
+          "EquipmentCode" TEXT NOT NULL,&#xD;
+          "EquipmentName" TEXT NOT NULL,&#xD;
+          "CategoryId" INTEGER NOT NULL,&#xD;
+          "Status" TEXT NOT NULL,&#xD;
+          "Note" TEXT NULL,&#xD;
+          CONSTRAINT "CK_Equipment_Status" CHECK ([Status] IN ('Available', 'Borrowed', 'Maintenance')),&#xD;
+          CONSTRAINT "FK_Equipment_Categories_CategoryId" FOREIGN KEY ("CategoryId") REFERENCES "Categories" ("CategoryId") ON DELETE RESTRICT&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE "BorrowDetails" (&#xD;
+          "BorrowDetailId" INTEGER NOT NULL CONSTRAINT "PK_BorrowDetails" PRIMARY KEY AUTOINCREMENT,&#xD;
+          "BorrowRecordId" INTEGER NOT NULL,&#xD;
+          "EquipmentId" INTEGER NOT NULL,&#xD;
+          "ActualReturnDate" date NULL,&#xD;
+          "ReturnCondition" TEXT NOT NULL,&#xD;
+          CONSTRAINT "FK_BorrowDetails_BorrowRecords_BorrowRecordId" FOREIGN KEY ("BorrowRecordId") REFERENCES "BorrowRecords" ("BorrowRecordId") ON DELETE RESTRICT,&#xD;
+          CONSTRAINT "FK_BorrowDetails_Equipment_EquipmentId" FOREIGN KEY ("EquipmentId") REFERENCES "Equipment" ("EquipmentId") ON DELETE RESTRICT&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE INDEX "IX_BorrowDetails_BorrowRecordId" ON "BorrowDetails" ("BorrowRecordId");&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE UNIQUE INDEX "IX_BorrowDetails_EquipmentId_Active" ON "BorrowDetails" ("EquipmentId") WHERE [ActualReturnDate] IS NULL;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE INDEX "IX_BorrowRecords_BorrowerId" ON "BorrowRecords" ("BorrowerId");&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE INDEX "IX_Equipment_CategoryId" ON "Equipment" ("CategoryId");&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE UNIQUE INDEX "IX_Equipment_EquipmentCode" ON "Equipment" ("EquipmentCode");&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Testing&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.API&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 6), @p1='?' (Size = 17)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Categories" ("CategoryName", "Description")&#xD;
+      VALUES (@p0, @p1)&#xD;
+      RETURNING "CategoryId";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 11), @p1='?' (Size = 16)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Categories" ("CategoryName", "Description")&#xD;
+      VALUES (@p0, @p1)&#xD;
+      RETURNING "CategoryId";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 9), @p2='?' (Size = 18), @p3='?', @p4='?' (Size = 9)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Equipment" ("CategoryId", "EquipmentCode", "EquipmentName", "Note", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4)&#xD;
+      RETURNING "EquipmentId";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 9), @p2='?' (Size = 18), @p3='?', @p4='?' (Size = 11)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Equipment" ("CategoryId", "EquipmentCode", "EquipmentName", "Note", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4)&#xD;
+      RETURNING "EquipmentId";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 9), @p2='?' (Size = 20), @p3='?', @p4='?' (Size = 9)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Equipment" ("CategoryId", "EquipmentCode", "EquipmentName", "Note", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4)&#xD;
+      RETURNING "EquipmentId";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 9), @p2='?' (Size = 17), @p3='?', @p4='?' (Size = 8)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Equipment" ("CategoryId", "EquipmentCode", "EquipmentName", "Note", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4)&#xD;
+      RETURNING "EquipmentId";&#xD;
+warn: Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware[3]&#xD;
+      Failed to determine the https port for redirect.&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@term='?' (Size = 7)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT "e"."EquipmentId", "e"."CategoryId", "e"."EquipmentCode", "e"."EquipmentName", "e"."Note", "e"."Status"&#xD;
+      FROM "Equipment" AS "e"&#xD;
+      WHERE instr(lower("e"."EquipmentCode"), @term) &gt; 0 OR instr(lower("e"."EquipmentName"), @term) &gt; 0&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="fb2884e0-fd77-4c9e-93df-c780f1c0769c" testId="25d96239-d157-94f9-6a96-c363f026bc21" testName="FilterEquipment_ByStatus_ReturnsOnlyMatchingStatus(&quot;Available&quot;,[&quot;EQ-OPT-01&quot;, &quot;EQ-ELC-01&quot;])" computerName="ADMIN-PC" duration="00:00:00.0458140" startTime="2026-12-20T10:48:57.8543689+07:00" endTime="2026-12-20T10:48:57.9001820+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="fb2884e0-fd77-4c9e-93df-c780f1c0769c">
+      <Output>
+        <StdOut>info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT COUNT(*) FROM "sqlite_master" WHERE "type" = 'table' AND "rootpage" IS NOT NULL;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE "Borrowers" (&#xD;
+          "BorrowerId" INTEGER NOT NULL CONSTRAINT "PK_Borrowers" PRIMARY KEY AUTOINCREMENT,&#xD;
+          "FullName" TEXT NOT NULL,&#xD;
+          "Email" TEXT NOT NULL,&#xD;
+          "Phone" TEXT NOT NULL,&#xD;
+          "Department" TEXT NOT NULL&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE "Categories" (&#xD;
+          "CategoryId" INTEGER NOT NULL CONSTRAINT "PK_Categories" PRIMARY KEY AUTOINCREMENT,&#xD;
+          "CategoryName" TEXT NOT NULL,&#xD;
+          "Description" TEXT NULL&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE "BorrowRecords" (&#xD;
+          "BorrowRecordId" INTEGER NOT NULL CONSTRAINT "PK_BorrowRecords" PRIMARY KEY AUTOINCREMENT,&#xD;
+          "BorrowerId" INTEGER NOT NULL,&#xD;
+          "BorrowDate" date NOT NULL,&#xD;
+          "ExpectedReturnDate" date NOT NULL,&#xD;
+          "Notes" TEXT NULL,&#xD;
+          CONSTRAINT "CK_BorrowRecords_ReturnDate" CHECK ([ExpectedReturnDate] &gt;= [BorrowDate]),&#xD;
+          CONSTRAINT "FK_BorrowRecords_Borrowers_BorrowerId" FOREIGN KEY ("BorrowerId") REFERENCES "Borrowers" ("BorrowerId") ON DELETE RESTRICT&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE "Equipment" (&#xD;
+          "EquipmentId" INTEGER NOT NULL CONSTRAINT "PK_Equipment" PRIMARY KEY AUTOINCREMENT,&#xD;
+          "EquipmentCode" TEXT NOT NULL,&#xD;
+          "EquipmentName" TEXT NOT NULL,&#xD;
+          "CategoryId" INTEGER NOT NULL,&#xD;
+          "Status" TEXT NOT NULL,&#xD;
+          "Note" TEXT NULL,&#xD;
+          CONSTRAINT "CK_Equipment_Status" CHECK ([Status] IN ('Available', 'Borrowed', 'Maintenance')),&#xD;
+          CONSTRAINT "FK_Equipment_Categories_CategoryId" FOREIGN KEY ("CategoryId") REFERENCES "Categories" ("CategoryId") ON DELETE RESTRICT&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE "BorrowDetails" (&#xD;
+          "BorrowDetailId" INTEGER NOT NULL CONSTRAINT "PK_BorrowDetails" PRIMARY KEY AUTOINCREMENT,&#xD;
+          "BorrowRecordId" INTEGER NOT NULL,&#xD;
+          "EquipmentId" INTEGER NOT NULL,&#xD;
+          "ActualReturnDate" date NULL,&#xD;
+          "ReturnCondition" TEXT NOT NULL,&#xD;
+          CONSTRAINT "FK_BorrowDetails_BorrowRecords_BorrowRecordId" FOREIGN KEY ("BorrowRecordId") REFERENCES "BorrowRecords" ("BorrowRecordId") ON DELETE RESTRICT,&#xD;
+          CONSTRAINT "FK_BorrowDetails_Equipment_EquipmentId" FOREIGN KEY ("EquipmentId") REFERENCES "Equipment" ("EquipmentId") ON DELETE RESTRICT&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE INDEX "IX_BorrowDetails_BorrowRecordId" ON "BorrowDetails" ("BorrowRecordId");&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE UNIQUE INDEX "IX_BorrowDetails_EquipmentId_Active" ON "BorrowDetails" ("EquipmentId") WHERE [ActualReturnDate] IS NULL;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE INDEX "IX_BorrowRecords_BorrowerId" ON "BorrowRecords" ("BorrowerId");&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE INDEX "IX_Equipment_CategoryId" ON "Equipment" ("CategoryId");&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE UNIQUE INDEX "IX_Equipment_EquipmentCode" ON "Equipment" ("EquipmentCode");&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Testing&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.API&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 6), @p1='?' (Size = 17)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Categories" ("CategoryName", "Description")&#xD;
+      VALUES (@p0, @p1)&#xD;
+      RETURNING "CategoryId";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 11), @p1='?' (Size = 16)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Categories" ("CategoryName", "Description")&#xD;
+      VALUES (@p0, @p1)&#xD;
+      RETURNING "CategoryId";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 9), @p2='?' (Size = 18), @p3='?', @p4='?' (Size = 9)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Equipment" ("CategoryId", "EquipmentCode", "EquipmentName", "Note", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4)&#xD;
+      RETURNING "EquipmentId";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 9), @p2='?' (Size = 18), @p3='?', @p4='?' (Size = 11)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Equipment" ("CategoryId", "EquipmentCode", "EquipmentName", "Note", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4)&#xD;
+      RETURNING "EquipmentId";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 9), @p2='?' (Size = 20), @p3='?', @p4='?' (Size = 9)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Equipment" ("CategoryId", "EquipmentCode", "EquipmentName", "Note", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4)&#xD;
+      RETURNING "EquipmentId";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 9), @p2='?' (Size = 17), @p3='?', @p4='?' (Size = 8)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Equipment" ("CategoryId", "EquipmentCode", "EquipmentName", "Note", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4)&#xD;
+      RETURNING "EquipmentId";&#xD;
+warn: Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware[3]&#xD;
+      Failed to determine the https port for redirect.&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@normalizedStatus='?' (Size = 9)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT "e"."EquipmentId", "e"."CategoryId", "e"."EquipmentCode", "e"."EquipmentName", "e"."Note", "e"."Status"&#xD;
+      FROM "Equipment" AS "e"&#xD;
+      WHERE lower("e"."Status") = @normalizedStatus&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="1e2ac41f-763e-4f92-9818-4a7f71d3ac35" testId="f254b100-9ee8-cf74-1f98-1a0a39e8c105" testName="CreateBorrowDetail_NonAvailableEquipment_ReturnsBadRequest(&quot;Maintenance&quot;)" computerName="ADMIN-PC" duration="00:00:00.0144000" startTime="2026-12-20T10:48:56.9052656+07:00" endTime="2026-12-20T10:48:56.9196651+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1e2ac41f-763e-4f92-9818-4a7f71d3ac35" />
+    <UnitTestResult executionId="835555e2-f724-4bd6-85c4-394b822e6f52" testId="82fbb0a1-14f1-cc50-faef-3dfc6f53ccef" testName="EditEquipment_DuplicateCodeDifferentCase_ShouldBeRejected" computerName="ADMIN-PC" duration="00:00:00.0044510" startTime="2026-12-20T10:48:57.2909250+07:00" endTime="2026-12-20T10:48:57.2953762+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="835555e2-f724-4bd6-85c4-394b822e6f52" />
+    <UnitTestResult executionId="f1e12ca9-5c20-4ee4-a4db-5e9e7b59e739" testId="5edda85b-28bc-1bf1-efa1-a8ef5d301ecc" testName="CreateEquipment_DirectlyAsBorrowed_ShouldBeRejectedOrFlagged" computerName="ADMIN-PC" duration="00:00:00.0078160" startTime="2026-12-20T10:48:57.1364093+07:00" endTime="2026-12-20T10:48:57.1442262+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f1e12ca9-5c20-4ee4-a4db-5e9e7b59e739" />
+    <UnitTestResult executionId="2dae931c-fc14-4eab-950d-60bf952b1d0d" testId="a3842a6f-e9f4-89bf-a868-4f4dac4e2b64" testName="CreateEquipment_DuplicateCode_ExactOrTrimmed_Rejected(&quot;EQ-001&quot;)" computerName="ADMIN-PC" duration="00:00:00.0056110" startTime="2026-12-20T10:48:57.1482821+07:00" endTime="2026-12-20T10:48:57.1538931+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2dae931c-fc14-4eab-950d-60bf952b1d0d" />
+    <UnitTestResult executionId="40d561eb-859b-4aec-93a5-38480d64fe2e" testId="639b81cb-3d51-19dc-220d-0af827fa0d00" testName="EditEquipment_BlankCodeOrName_ShouldReturnBadRequest(&quot;EQ-001&quot;,&quot;   &quot;)" computerName="ADMIN-PC" duration="00:00:00.0037730" startTime="2026-12-20T10:48:57.2871239+07:00" endTime="2026-12-20T10:48:57.2908969+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="40d561eb-859b-4aec-93a5-38480d64fe2e" />
+    <UnitTestResult executionId="a9694e91-7310-4abd-ac44-a585783706bc" testId="b844ba87-ff79-0079-4572-2838972e4e7b" testName="DbConstraint_DoubleActiveBorrowDetail_ThrowsException" computerName="ADMIN-PC" duration="00:00:00.0145030" startTime="2026-12-20T10:48:56.9209243+07:00" endTime="2026-12-20T10:48:56.9354262+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a9694e91-7310-4abd-ac44-a585783706bc" />
+    <UnitTestResult executionId="f333be8d-8fcf-44a1-ac4b-6d362b6dc369" testId="3a626188-7133-2d37-82b0-88b721412fea" testName="CreateCategory_ValidPayload_ReturnsCreatedAndPersists" computerName="ADMIN-PC" duration="00:00:00.0110300" startTime="2026-12-20T10:48:57.0585654+07:00" endTime="2026-12-20T10:48:57.0695945+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f333be8d-8fcf-44a1-ac4b-6d362b6dc369" />
+    <UnitTestResult executionId="3cd576f4-a7a1-46f7-a992-540cc14e572f" testId="782dad9a-9bf3-834e-43db-ab5b965a1d58" testName="CreateBorrowDetail_NonAvailableEquipment_ReturnsBadRequest(&quot;Borrowed&quot;)" computerName="ADMIN-PC" duration="00:00:00.0150170" startTime="2026-12-20T10:48:56.8902020+07:00" endTime="2026-12-20T10:48:56.9052189+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3cd576f4-a7a1-46f7-a992-540cc14e572f" />
+    <UnitTestResult executionId="f98e2762-e268-440b-b96e-28cbce2bd696" testId="6abd987c-64a0-73f4-06b7-9b86d0ff72c2" testName="DeleteCategory_EmptyList_ReturnsBadRequest" computerName="ADMIN-PC" duration="00:00:00.0042260" startTime="2026-12-20T10:48:57.0696299+07:00" endTime="2026-12-20T10:48:57.0738554+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f98e2762-e268-440b-b96e-28cbce2bd696" />
+    <UnitTestResult executionId="47b4be61-8088-4181-a001-8b53c807680f" testId="438854d5-16e6-fd27-cbf0-e2150401b207" testName="EditEquipment_DuplicateNameOfAnother_Rejected" computerName="ADMIN-PC" duration="00:00:00.0050330" startTime="2026-12-20T10:48:57.3048747+07:00" endTime="2026-12-20T10:48:57.3099079+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="47b4be61-8088-4181-a001-8b53c807680f" />
+    <UnitTestResult executionId="b569b64a-e142-488e-ad2a-c5a9d46fc3fd" testId="8b26a54e-ad9a-b842-a428-b5a7c3dc1176" testName="CreateEquipment_MaxFieldLengths_ReturnsCreated" computerName="ADMIN-PC" duration="00:00:00.0055090" startTime="2026-12-20T10:48:57.1915117+07:00" endTime="2026-12-20T10:48:57.1970201+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b569b64a-e142-488e-ad2a-c5a9d46fc3fd" />
+    <UnitTestResult executionId="e9333197-ac3d-48fa-bd88-fc6490cc4c02" testId="82cd7016-8f32-ecf2-6747-e8dbe4aab690" testName="CreateEquipment_MissingCodeOrName_ReturnsBadRequest(&quot;EQ-BLANK-1&quot;,&quot;&quot;)" computerName="ADMIN-PC" duration="00:00:00.0044799" startTime="2026-12-20T10:48:57.2041252+07:00" endTime="2026-12-20T10:48:57.2086054+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e9333197-ac3d-48fa-bd88-fc6490cc4c02" />
+    <UnitTestResult executionId="2976e119-3cbb-4bd7-a4c2-57df13a0aa7c" testId="47168162-d731-a8fc-c661-7e0c97e13657" testName="EditCategory_WhitespaceOnlyName_ShouldReturnBadRequest" computerName="ADMIN-PC" duration="00:00:00.0036550" startTime="2026-12-20T10:48:57.1237174+07:00" endTime="2026-12-20T10:48:57.1273724+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2976e119-3cbb-4bd7-a4c2-57df13a0aa7c" />
+    <UnitTestResult executionId="555676dd-964c-4c0c-9bd7-5dad44fc4b4d" testId="39b028d5-e130-4cec-90eb-01fe0d29f70d" testName="DeleteBorrowDetail_ActiveDetail_RestoresEquipmentToAvailable" computerName="ADMIN-PC" duration="00:00:00.0444740" startTime="2026-12-20T10:48:56.9354655+07:00" endTime="2026-12-20T10:48:56.9799393+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="555676dd-964c-4c0c-9bd7-5dad44fc4b4d" />
+    <UnitTestResult executionId="4d9c8366-eebf-4a6d-a983-744c0e69b488" testId="e05ebbaa-a800-a5d6-d9f4-6ff1460871f0" testName="FilterEquipment_ByStatus_ReturnsOnlyMatchingStatus(&quot;Maintenance&quot;,[&quot;EQ-OPT-02&quot;])" computerName="ADMIN-PC" duration="00:00:00.0288170" startTime="2026-12-20T10:48:57.9002090+07:00" endTime="2026-12-20T10:48:57.9290262+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4d9c8366-eebf-4a6d-a983-744c0e69b488">
+      <Output>
+        <StdOut>info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT COUNT(*) FROM "sqlite_master" WHERE "type" = 'table' AND "rootpage" IS NOT NULL;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE "Borrowers" (&#xD;
+          "BorrowerId" INTEGER NOT NULL CONSTRAINT "PK_Borrowers" PRIMARY KEY AUTOINCREMENT,&#xD;
+          "FullName" TEXT NOT NULL,&#xD;
+          "Email" TEXT NOT NULL,&#xD;
+          "Phone" TEXT NOT NULL,&#xD;
+          "Department" TEXT NOT NULL&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE "Categories" (&#xD;
+          "CategoryId" INTEGER NOT NULL CONSTRAINT "PK_Categories" PRIMARY KEY AUTOINCREMENT,&#xD;
+          "CategoryName" TEXT NOT NULL,&#xD;
+          "Description" TEXT NULL&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE "BorrowRecords" (&#xD;
+          "BorrowRecordId" INTEGER NOT NULL CONSTRAINT "PK_BorrowRecords" PRIMARY KEY AUTOINCREMENT,&#xD;
+          "BorrowerId" INTEGER NOT NULL,&#xD;
+          "BorrowDate" date NOT NULL,&#xD;
+          "ExpectedReturnDate" date NOT NULL,&#xD;
+          "Notes" TEXT NULL,&#xD;
+          CONSTRAINT "CK_BorrowRecords_ReturnDate" CHECK ([ExpectedReturnDate] &gt;= [BorrowDate]),&#xD;
+          CONSTRAINT "FK_BorrowRecords_Borrowers_BorrowerId" FOREIGN KEY ("BorrowerId") REFERENCES "Borrowers" ("BorrowerId") ON DELETE RESTRICT&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE "Equipment" (&#xD;
+          "EquipmentId" INTEGER NOT NULL CONSTRAINT "PK_Equipment" PRIMARY KEY AUTOINCREMENT,&#xD;
+          "EquipmentCode" TEXT NOT NULL,&#xD;
+          "EquipmentName" TEXT NOT NULL,&#xD;
+          "CategoryId" INTEGER NOT NULL,&#xD;
+          "Status" TEXT NOT NULL,&#xD;
+          "Note" TEXT NULL,&#xD;
+          CONSTRAINT "CK_Equipment_Status" CHECK ([Status] IN ('Available', 'Borrowed', 'Maintenance')),&#xD;
+          CONSTRAINT "FK_Equipment_Categories_CategoryId" FOREIGN KEY ("CategoryId") REFERENCES "Categories" ("CategoryId") ON DELETE RESTRICT&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE "BorrowDetails" (&#xD;
+          "BorrowDetailId" INTEGER NOT NULL CONSTRAINT "PK_BorrowDetails" PRIMARY KEY AUTOINCREMENT,&#xD;
+          "BorrowRecordId" INTEGER NOT NULL,&#xD;
+          "EquipmentId" INTEGER NOT NULL,&#xD;
+          "ActualReturnDate" date NULL,&#xD;
+          "ReturnCondition" TEXT NOT NULL,&#xD;
+          CONSTRAINT "FK_BorrowDetails_BorrowRecords_BorrowRecordId" FOREIGN KEY ("BorrowRecordId") REFERENCES "BorrowRecords" ("BorrowRecordId") ON DELETE RESTRICT,&#xD;
+          CONSTRAINT "FK_BorrowDetails_Equipment_EquipmentId" FOREIGN KEY ("EquipmentId") REFERENCES "Equipment" ("EquipmentId") ON DELETE RESTRICT&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE INDEX "IX_BorrowDetails_BorrowRecordId" ON "BorrowDetails" ("BorrowRecordId");&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE UNIQUE INDEX "IX_BorrowDetails_EquipmentId_Active" ON "BorrowDetails" ("EquipmentId") WHERE [ActualReturnDate] IS NULL;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE INDEX "IX_BorrowRecords_BorrowerId" ON "BorrowRecords" ("BorrowerId");&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE INDEX "IX_Equipment_CategoryId" ON "Equipment" ("CategoryId");&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE UNIQUE INDEX "IX_Equipment_EquipmentCode" ON "Equipment" ("EquipmentCode");&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Testing&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.API&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 6), @p1='?' (Size = 17)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Categories" ("CategoryName", "Description")&#xD;
+      VALUES (@p0, @p1)&#xD;
+      RETURNING "CategoryId";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 11), @p1='?' (Size = 16)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Categories" ("CategoryName", "Description")&#xD;
+      VALUES (@p0, @p1)&#xD;
+      RETURNING "CategoryId";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 9), @p2='?' (Size = 18), @p3='?', @p4='?' (Size = 9)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Equipment" ("CategoryId", "EquipmentCode", "EquipmentName", "Note", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4)&#xD;
+      RETURNING "EquipmentId";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 9), @p2='?' (Size = 18), @p3='?', @p4='?' (Size = 11)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Equipment" ("CategoryId", "EquipmentCode", "EquipmentName", "Note", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4)&#xD;
+      RETURNING "EquipmentId";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 9), @p2='?' (Size = 20), @p3='?', @p4='?' (Size = 9)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Equipment" ("CategoryId", "EquipmentCode", "EquipmentName", "Note", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4)&#xD;
+      RETURNING "EquipmentId";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 9), @p2='?' (Size = 17), @p3='?', @p4='?' (Size = 8)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Equipment" ("CategoryId", "EquipmentCode", "EquipmentName", "Note", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4)&#xD;
+      RETURNING "EquipmentId";&#xD;
+warn: Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware[3]&#xD;
+      Failed to determine the https port for redirect.&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@normalizedStatus='?' (Size = 11)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT "e"."EquipmentId", "e"."CategoryId", "e"."EquipmentCode", "e"."EquipmentName", "e"."Note", "e"."Status"&#xD;
+      FROM "Equipment" AS "e"&#xD;
+      WHERE lower("e"."Status") = @normalizedStatus&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="477766ac-bb4a-4d0e-8a32-95678fc26bfd" testId="98cee625-9db2-9611-7df6-6022c95c8fd9" testName="DeleteEquipment_NonExistentId_ReturnsZeroDeleted" computerName="ADMIN-PC" duration="00:00:00.0040419" startTime="2026-12-20T10:48:57.2465941+07:00" endTime="2026-12-20T10:48:57.2506357+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="477766ac-bb4a-4d0e-8a32-95678fc26bfd" />
+    <UnitTestResult executionId="65d65096-2e28-4187-92a2-bf30012b5211" testId="0aa3b5be-8f35-ddfc-4d16-9ffb544394cf" testName="CreateEquipment_NonExistentCategory_ReturnsBadRequest" computerName="ADMIN-PC" duration="00:00:00.0034820" startTime="2026-12-20T10:48:57.2116430+07:00" endTime="2026-12-20T10:48:57.2151247+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="65d65096-2e28-4187-92a2-bf30012b5211" />
+    <UnitTestResult executionId="b2b0f5de-4f6c-4304-a152-caf022c8009a" testId="4dd112d7-52f7-9adc-be4f-b160e4b14df4" testName="CreateBorrowDetail_AvailableEquipment_SetsStatusToBorrowed" computerName="ADMIN-PC" duration="00:00:01.4492100" startTime="2026-12-20T10:48:55.4399994+07:00" endTime="2026-12-20T10:48:56.8891545+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b2b0f5de-4f6c-4304-a152-caf022c8009a" />
+    <UnitTestResult executionId="95687460-4563-425a-80d8-bb6d44362f54" testId="78aa6a3c-7d9a-d77c-2537-5697d6e1b139" testName="CreateEquipment_EmptyStatus_DefaultsToAvailable" computerName="ADMIN-PC" duration="00:00:00.0045779" startTime="2026-12-20T10:48:57.1720467+07:00" endTime="2026-12-20T10:48:57.1766249+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="95687460-4563-425a-80d8-bb6d44362f54" />
+    <UnitTestResult executionId="f1ec276a-0d0b-4192-bd26-69ad23d68bf1" testId="d8e4ceb7-9b21-b509-d552-bf34edadc156" testName="CreateEquipment_Valid_Available" computerName="ADMIN-PC" duration="00:00:00.0046240" startTime="2026-12-20T10:48:57.2190987+07:00" endTime="2026-12-20T10:48:57.2237225+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f1ec276a-0d0b-4192-bd26-69ad23d68bf1" />
+    <UnitTestResult executionId="228360f2-84c3-417c-af84-babb03adb65d" testId="f27cab5b-e1b6-bf39-cb42-0c7193854dba" testName="GetEquipment_WithData_ReturnsAllItems" computerName="ADMIN-PC" duration="00:00:00.0102570" startTime="2026-12-20T10:48:57.3304618+07:00" endTime="2026-12-20T10:48:57.3407180+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="228360f2-84c3-417c-af84-babb03adb65d" />
+    <UnitTestResult executionId="17f7701c-6235-4908-8eea-625f12bf4051" testId="19cef276-3b01-56b6-f80a-11b657587518" testName="CreateEquipment_DuplicateCode_ExactOrTrimmed_Rejected(&quot;  EQ-001  &quot;)" computerName="ADMIN-PC" duration="00:00:00.0039460" startTime="2026-12-20T10:48:57.1539074+07:00" endTime="2026-12-20T10:48:57.1578529+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="17f7701c-6235-4908-8eea-625f12bf4051" />
+    <UnitTestResult executionId="c1db72f5-6c9d-458e-86b6-39da27f91806" testId="8105b5db-c415-a56f-073b-02562b045932" testName="CreateEquipment_DuplicateName_Rejected(&quot;  DIGITAL OSCILLOSCOPE  &quot;)" computerName="ADMIN-PC" duration="00:00:00.0037760" startTime="2026-12-20T10:48:57.1682493+07:00" endTime="2026-12-20T10:48:57.1720253+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c1db72f5-6c9d-458e-86b6-39da27f91806" />
+    <UnitTestResult executionId="5f6b7cd6-566e-42bd-81cd-430f13be3e1c" testId="a8b665d7-d5c5-7bd4-3701-cc2218867d96" testName="DeleteCategory_WithoutEquipment_DeletesRecord" computerName="ADMIN-PC" duration="00:00:00.0124030" startTime="2026-12-20T10:48:57.0843696+07:00" endTime="2026-12-20T10:48:57.0967721+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="5f6b7cd6-566e-42bd-81cd-430f13be3e1c" />
+    <UnitTestResult executionId="5be3c2ae-8aa4-4078-8353-c4ff8e7730e2" testId="78796cda-f766-af48-365d-c8e99c330e40" testName="DbConstraint_EquipmentInvalidStatus_ThrowsException" computerName="ADMIN-PC" duration="00:00:00.0035780" startTime="2026-12-20T10:48:57.2278423+07:00" endTime="2026-12-20T10:48:57.2314203+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="5be3c2ae-8aa4-4078-8353-c4ff8e7730e2" />
+    <UnitTestResult executionId="476e63eb-57fa-4654-8a04-43526ec854c2" testId="3c92fe51-6c61-1cae-a7c7-5c8f31b6f6e6" testName="DeleteCategory_WithAssignedEquipment_BlockedAndPreserved" computerName="ADMIN-PC" duration="00:00:00.0104689" startTime="2026-12-20T10:48:57.0738742+07:00" endTime="2026-12-20T10:48:57.0843434+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="476e63eb-57fa-4654-8a04-43526ec854c2" />
+    <UnitTestResult executionId="f276917b-66e6-4481-9e1d-75c3d1c4f772" testId="e49ed3bb-8d23-dca1-c34c-b499fd3937dc" testName="CreateEquipment_Valid_Maintenance" computerName="ADMIN-PC" duration="00:00:00.0040830" startTime="2026-12-20T10:48:57.2237351+07:00" endTime="2026-12-20T10:48:57.2278180+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f276917b-66e6-4481-9e1d-75c3d1c4f772" />
+    <UnitTestResult executionId="5537a385-ac01-4cb6-9088-948ca2b9af7b" testId="43d5f7ef-1768-1ee5-f642-2d509cf8218c" testName="EditEquipment_ForceStatusChangeWhileBorrowed_ShouldBeRejected" computerName="ADMIN-PC" duration="00:00:00.0323850" startTime="2026-12-20T10:48:56.9999684+07:00" endTime="2026-12-20T10:48:57.0323532+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="5537a385-ac01-4cb6-9088-948ca2b9af7b" />
+    <UnitTestResult executionId="3ede6e1c-6987-4adc-83cd-c27220b9d628" testId="223fe3ea-f587-0f5b-0993-b833c2935c9c" testName="HttpRoundTrip_CreateGetDeleteEquipment_WorksEndToEnd" computerName="ADMIN-PC" duration="00:00:00.0683820" startTime="2026-12-20T10:48:57.9558084+07:00" endTime="2026-12-20T10:48:58.0241901+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3ede6e1c-6987-4adc-83cd-c27220b9d628">
+      <Output>
+        <StdOut>info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT COUNT(*) FROM "sqlite_master" WHERE "type" = 'table' AND "rootpage" IS NOT NULL;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE "Borrowers" (&#xD;
+          "BorrowerId" INTEGER NOT NULL CONSTRAINT "PK_Borrowers" PRIMARY KEY AUTOINCREMENT,&#xD;
+          "FullName" TEXT NOT NULL,&#xD;
+          "Email" TEXT NOT NULL,&#xD;
+          "Phone" TEXT NOT NULL,&#xD;
+          "Department" TEXT NOT NULL&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE "Categories" (&#xD;
+          "CategoryId" INTEGER NOT NULL CONSTRAINT "PK_Categories" PRIMARY KEY AUTOINCREMENT,&#xD;
+          "CategoryName" TEXT NOT NULL,&#xD;
+          "Description" TEXT NULL&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE "BorrowRecords" (&#xD;
+          "BorrowRecordId" INTEGER NOT NULL CONSTRAINT "PK_BorrowRecords" PRIMARY KEY AUTOINCREMENT,&#xD;
+          "BorrowerId" INTEGER NOT NULL,&#xD;
+          "BorrowDate" date NOT NULL,&#xD;
+          "ExpectedReturnDate" date NOT NULL,&#xD;
+          "Notes" TEXT NULL,&#xD;
+          CONSTRAINT "CK_BorrowRecords_ReturnDate" CHECK ([ExpectedReturnDate] &gt;= [BorrowDate]),&#xD;
+          CONSTRAINT "FK_BorrowRecords_Borrowers_BorrowerId" FOREIGN KEY ("BorrowerId") REFERENCES "Borrowers" ("BorrowerId") ON DELETE RESTRICT&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE "Equipment" (&#xD;
+          "EquipmentId" INTEGER NOT NULL CONSTRAINT "PK_Equipment" PRIMARY KEY AUTOINCREMENT,&#xD;
+          "EquipmentCode" TEXT NOT NULL,&#xD;
+          "EquipmentName" TEXT NOT NULL,&#xD;
+          "CategoryId" INTEGER NOT NULL,&#xD;
+          "Status" TEXT NOT NULL,&#xD;
+          "Note" TEXT NULL,&#xD;
+          CONSTRAINT "CK_Equipment_Status" CHECK ([Status] IN ('Available', 'Borrowed', 'Maintenance')),&#xD;
+          CONSTRAINT "FK_Equipment_Categories_CategoryId" FOREIGN KEY ("CategoryId") REFERENCES "Categories" ("CategoryId") ON DELETE RESTRICT&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE "BorrowDetails" (&#xD;
+          "BorrowDetailId" INTEGER NOT NULL CONSTRAINT "PK_BorrowDetails" PRIMARY KEY AUTOINCREMENT,&#xD;
+          "BorrowRecordId" INTEGER NOT NULL,&#xD;
+          "EquipmentId" INTEGER NOT NULL,&#xD;
+          "ActualReturnDate" date NULL,&#xD;
+          "ReturnCondition" TEXT NOT NULL,&#xD;
+          CONSTRAINT "FK_BorrowDetails_BorrowRecords_BorrowRecordId" FOREIGN KEY ("BorrowRecordId") REFERENCES "BorrowRecords" ("BorrowRecordId") ON DELETE RESTRICT,&#xD;
+          CONSTRAINT "FK_BorrowDetails_Equipment_EquipmentId" FOREIGN KEY ("EquipmentId") REFERENCES "Equipment" ("EquipmentId") ON DELETE RESTRICT&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE INDEX "IX_BorrowDetails_BorrowRecordId" ON "BorrowDetails" ("BorrowRecordId");&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE UNIQUE INDEX "IX_BorrowDetails_EquipmentId_Active" ON "BorrowDetails" ("EquipmentId") WHERE [ActualReturnDate] IS NULL;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE INDEX "IX_BorrowRecords_BorrowerId" ON "BorrowRecords" ("BorrowerId");&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE INDEX "IX_Equipment_CategoryId" ON "Equipment" ("CategoryId");&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE UNIQUE INDEX "IX_Equipment_EquipmentCode" ON "Equipment" ("EquipmentCode");&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Testing&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.API&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 6), @p1='?' (Size = 17)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Categories" ("CategoryName", "Description")&#xD;
+      VALUES (@p0, @p1)&#xD;
+      RETURNING "CategoryId";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 11), @p1='?' (Size = 16)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Categories" ("CategoryName", "Description")&#xD;
+      VALUES (@p0, @p1)&#xD;
+      RETURNING "CategoryId";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 9), @p2='?' (Size = 18), @p3='?', @p4='?' (Size = 9)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Equipment" ("CategoryId", "EquipmentCode", "EquipmentName", "Note", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4)&#xD;
+      RETURNING "EquipmentId";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 9), @p2='?' (Size = 18), @p3='?', @p4='?' (Size = 11)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Equipment" ("CategoryId", "EquipmentCode", "EquipmentName", "Note", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4)&#xD;
+      RETURNING "EquipmentId";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 9), @p2='?' (Size = 20), @p3='?', @p4='?' (Size = 9)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Equipment" ("CategoryId", "EquipmentCode", "EquipmentName", "Note", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4)&#xD;
+      RETURNING "EquipmentId";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 9), @p2='?' (Size = 17), @p3='?', @p4='?' (Size = 8)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Equipment" ("CategoryId", "EquipmentCode", "EquipmentName", "Note", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4)&#xD;
+      RETURNING "EquipmentId";&#xD;
+warn: Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware[3]&#xD;
+      Failed to determine the https port for redirect.&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@normalizedCode='?' (Size = 10)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT EXISTS (&#xD;
+          SELECT 1&#xD;
+          FROM "Equipment" AS "e"&#xD;
+          WHERE lower(trim("e"."EquipmentCode")) = @normalizedCode)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@equipmentDTO_CategoryId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT EXISTS (&#xD;
+          SELECT 1&#xD;
+          FROM "Categories" AS "c"&#xD;
+          WHERE "c"."CategoryId" = @equipmentDTO_CategoryId)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@normalizedName='?' (Size = 21)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT EXISTS (&#xD;
+          SELECT 1&#xD;
+          FROM "Equipment" AS "e"&#xD;
+          WHERE lower(trim("e"."EquipmentName")) = @normalizedName)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 10), @p2='?' (Size = 21), @p3='?' (Size = 22), @p4='?' (Size = 9)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Equipment" ("CategoryId", "EquipmentCode", "EquipmentName", "Note", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4)&#xD;
+      RETURNING "EquipmentId";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT "e"."EquipmentId", "e"."CategoryId", "e"."EquipmentCode", "e"."EquipmentName", "e"."Note", "e"."Status"&#xD;
+      FROM "Equipment" AS "e"&#xD;
+      WHERE "e"."EquipmentId" = @p&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@ids1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT EXISTS (&#xD;
+          SELECT 1&#xD;
+          FROM "BorrowDetails" AS "b"&#xD;
+          WHERE "b"."EquipmentId" = @ids1)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@ids1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      DELETE FROM "Equipment" AS "e"&#xD;
+      WHERE "e"."EquipmentId" = @ids1&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="e21dcd3f-e8c2-404a-823e-ef7a0f100de0" testId="0bc1200f-59e6-ea0d-ab49-09859f32f41b" testName="CreateEquipment_InvalidStatus_ReturnsBadRequest(&quot;available&quot;)" computerName="ADMIN-PC" duration="00:00:00.0035090" startTime="2026-12-20T10:48:57.1879816+07:00" endTime="2026-12-20T10:48:57.1914903+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e21dcd3f-e8c2-404a-823e-ef7a0f100de0" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="EditEquipment_DuplicateNameOfAnother_Rejected" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="438854d5-16e6-fd27-cbf0-e2150401b207">
+      <Execution id="47b4be61-8088-4181-a001-8b53c807680f" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.EquipmentControllerTests" name="EditEquipment_DuplicateNameOfAnother_Rejected" />
+    </UnitTest>
+    <UnitTest name="CreateEquipment_DuplicateName_Rejected(&quot;digital oscilloscope&quot;)" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="0c69d89c-4b23-a338-2512-949b8a75005a">
+      <Execution id="ab36085c-0101-4e84-ae76-5c6363842b2e" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.EquipmentControllerTests" name="CreateEquipment_DuplicateName_Rejected(&quot;digital oscilloscope&quot;)" />
+    </UnitTest>
+    <UnitTest name="CreateCategory_ValidPayload_ReturnsCreatedAndPersists" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="3a626188-7133-2d37-82b0-88b721412fea">
+      <Execution id="f333be8d-8fcf-44a1-ac4b-6d362b6dc369" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.CategoriesControllerTests" name="CreateCategory_ValidPayload_ReturnsCreatedAndPersists" />
+    </UnitTest>
+    <UnitTest name="EditCategory_WhitespaceOnlyName_ShouldReturnBadRequest" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="47168162-d731-a8fc-c661-7e0c97e13657">
+      <Execution id="2976e119-3cbb-4bd7-a4c2-57df13a0aa7c" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.CategoriesControllerTests" name="EditCategory_WhitespaceOnlyName_ShouldReturnBadRequest" />
+    </UnitTest>
+    <UnitTest name="EditEquipment_KeepingSameName_ShouldSucceed" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="17aaddb5-2359-306e-eb33-ee2391ef2642">
+      <Execution id="92485502-4a76-4dfe-8b80-02338f6f2133" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.EquipmentControllerTests" name="EditEquipment_KeepingSameName_ShouldSucceed" />
+    </UnitTest>
+    <UnitTest name="DbConstraint_DoubleActiveBorrowDetail_ThrowsException" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="b844ba87-ff79-0079-4572-2838972e4e7b">
+      <Execution id="a9694e91-7310-4abd-ac44-a585783706bc" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.BorrowWorkflowSyncTests" name="DbConstraint_DoubleActiveBorrowDetail_ThrowsException" />
+    </UnitTest>
+    <UnitTest name="EditEquipment_BlankCodeOrName_ShouldReturnBadRequest(&quot;   &quot;,&quot;Valid Renamed&quot;)" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="51bec0fa-965f-ac50-c917-d88f2e3bf498">
+      <Execution id="0964b202-2c8f-4cc2-8e19-33e4d2cd4a97" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.EquipmentControllerTests" name="EditEquipment_BlankCodeOrName_ShouldReturnBadRequest(&quot;   &quot;,&quot;Valid Renamed&quot;)" />
+    </UnitTest>
+    <UnitTest name="CreateEquipment_InvalidStatus_ReturnsBadRequest(&quot;Retired&quot;)" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="3401f315-7875-e86e-c268-03deec6d24d4">
+      <Execution id="2758f5f6-7fd6-407a-8ce1-2bb369eb8e92" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.EquipmentControllerTests" name="CreateEquipment_InvalidStatus_ReturnsBadRequest(&quot;Retired&quot;)" />
+    </UnitTest>
+    <UnitTest name="EditEquipment_NonExistentId_ReturnsNotFound" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="4214fc8a-eeac-d0ed-035e-e9bc49c77178">
+      <Execution id="e50997fb-fdff-4dbd-9eb3-a4e9d6577ab2" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.EquipmentControllerTests" name="EditEquipment_NonExistentId_ReturnsNotFound" />
+    </UnitTest>
+    <UnitTest name="DeleteEquipment_EmptyList_ReturnsBadRequest" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="f851c7a9-7b28-530e-5d14-eb0ddec287b3">
+      <Execution id="c6ff55e9-d6b7-4c8e-ac10-c2cbcf33e0e9" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.EquipmentControllerTests" name="DeleteEquipment_EmptyList_ReturnsBadRequest" />
+    </UnitTest>
+    <UnitTest name="DeleteEquipment_WithoutBorrowHistory_DeletesRecord" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="c4e26775-b1e0-5cc1-e077-cc58e68fa3f4">
+      <Execution id="ba24cf7c-25de-44bc-a2af-6a6cbe7a1fe5" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.EquipmentControllerTests" name="DeleteEquipment_WithoutBorrowHistory_DeletesRecord" />
+    </UnitTest>
+    <UnitTest name="CreateCategory_DuplicateName_Rejected(&quot;sensors&quot;)" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="e9cfdf07-925c-505c-4f14-bdc1db3a01ee">
+      <Execution id="235c8a14-7ed5-4951-a6e1-0b346470a4ce" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.CategoriesControllerTests" name="CreateCategory_DuplicateName_Rejected(&quot;sensors&quot;)" />
+    </UnitTest>
+    <UnitTest name="DeleteCategory_WithAssignedEquipment_BlockedAndPreserved" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="3c92fe51-6c61-1cae-a7c7-5c8f31b6f6e6">
+      <Execution id="476e63eb-57fa-4654-8a04-43526ec854c2" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.CategoriesControllerTests" name="DeleteCategory_WithAssignedEquipment_BlockedAndPreserved" />
+    </UnitTest>
+    <UnitTest name="EditBorrowDetail_ReturnAsAvailable_SetsEquipmentAvailable" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="b9b2f68f-a2e9-08ea-f5db-2370cc37e086">
+      <Execution id="a9809628-7d69-48ec-a6c1-54229f081320" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.BorrowWorkflowSyncTests" name="EditBorrowDetail_ReturnAsAvailable_SetsEquipmentAvailable" />
+    </UnitTest>
+    <UnitTest name="EditEquipment_ForceStatusChangeWhileBorrowed_ShouldBeRejected" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="43d5f7ef-1768-1ee5-f642-2d509cf8218c">
+      <Execution id="5537a385-ac01-4cb6-9088-948ca2b9af7b" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.BorrowWorkflowSyncTests" name="EditEquipment_ForceStatusChangeWhileBorrowed_ShouldBeRejected" />
+    </UnitTest>
+    <UnitTest name="EditBorrower_DuplicateFullNameOfAnother_ShouldBeRejected" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="53d4a81c-d509-84fe-d558-8474ca7f2dc3">
+      <Execution id="7e2fa1fa-8cd5-4326-84b9-ad87ae310dc7" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.EquipmentControllerTests" name="EditBorrower_DuplicateFullNameOfAnother_ShouldBeRejected" />
+    </UnitTest>
+    <UnitTest name="CreateEquipment_MissingCodeOrName_ReturnsBadRequest(&quot;   &quot;,&quot;Valid Name&quot;)" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="768deb55-ba55-1cd7-9772-31e45eb0e91c">
+      <Execution id="6856c930-a986-49a0-9c8a-65b37c3e44ff" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.EquipmentControllerTests" name="CreateEquipment_MissingCodeOrName_ReturnsBadRequest(&quot;   &quot;,&quot;Valid Name&quot;)" />
+    </UnitTest>
+    <UnitTest name="CreateBorrowDetail_NonAvailableEquipment_ReturnsBadRequest(&quot;Borrowed&quot;)" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="782dad9a-9bf3-834e-43db-ab5b965a1d58">
+      <Execution id="3cd576f4-a7a1-46f7-a992-540cc14e572f" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.BorrowWorkflowSyncTests" name="CreateBorrowDetail_NonAvailableEquipment_ReturnsBadRequest(&quot;Borrowed&quot;)" />
+    </UnitTest>
+    <UnitTest name="SearchAndFilterEquipment_Combined_ReturnsExactMatches" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="5495a4fc-bc62-9c72-d912-1469f1d6ea5b">
+      <Execution id="3f07ac36-dba4-40e3-b0f0-7b9e6b414ddf" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.EquipmentSearchAndFilterTests" name="SearchAndFilterEquipment_Combined_ReturnsExactMatches" />
+    </UnitTest>
+    <UnitTest name="CreateEquipment_Valid_Maintenance" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="e49ed3bb-8d23-dca1-c34c-b499fd3937dc">
+      <Execution id="f276917b-66e6-4481-9e1d-75c3d1c4f772" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.EquipmentControllerTests" name="CreateEquipment_Valid_Maintenance" />
+    </UnitTest>
+    <UnitTest name="SearchEquipment_NoMatches_ReturnsEmptyList" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="74184c5e-a176-5693-7904-e0460f29e416">
+      <Execution id="f1ed2509-2d70-4e20-af79-1db12e8c304c" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.EquipmentSearchAndFilterTests" name="SearchEquipment_NoMatches_ReturnsEmptyList" />
+    </UnitTest>
+    <UnitTest name="FilterEquipment_ByStatus_ReturnsOnlyMatchingStatus(&quot;Borrowed&quot;,[&quot;EQ-ELC-02&quot;])" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="aa1a75cd-cd04-74ce-0010-c9921eb6e560">
+      <Execution id="b80665d8-6a00-4226-84b4-c342775aaf7d" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.EquipmentSearchAndFilterTests" name="FilterEquipment_ByStatus_ReturnsOnlyMatchingStatus(&quot;Borrowed&quot;,[&quot;EQ-ELC-02&quot;])" />
+    </UnitTest>
+    <UnitTest name="CreateEquipment_DuplicateCode_DifferentCase_ShouldBeRejected" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="82e2a469-114e-cc4b-1da7-964a5b852ded">
+      <Execution id="f82b64bb-a91c-4d05-afa8-cefea7f3415f" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.EquipmentControllerTests" name="CreateEquipment_DuplicateCode_DifferentCase_ShouldBeRejected" />
+    </UnitTest>
+    <UnitTest name="SearchEquipment_ByPartialNameCaseInsensitive_ReturnsMatches" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="219c4473-7da8-eb8d-0d15-d942b39cbb60">
+      <Execution id="85c2458d-1ed4-480c-b7fc-572e797795cd" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.EquipmentSearchAndFilterTests" name="SearchEquipment_ByPartialNameCaseInsensitive_ReturnsMatches" />
+    </UnitTest>
+    <UnitTest name="CreateEquipment_Valid_Available" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="d8e4ceb7-9b21-b509-d552-bf34edadc156">
+      <Execution id="f1ec276a-0d0b-4192-bd26-69ad23d68bf1" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.EquipmentControllerTests" name="CreateEquipment_Valid_Available" />
+    </UnitTest>
+    <UnitTest name="DeleteEquipment_NonExistentId_ReturnsZeroDeleted" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="98cee625-9db2-9611-7df6-6022c95c8fd9">
+      <Execution id="477766ac-bb4a-4d0e-8a32-95678fc26bfd" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.EquipmentControllerTests" name="DeleteEquipment_NonExistentId_ReturnsZeroDeleted" />
+    </UnitTest>
+    <UnitTest name="SearchEquipment_ByPartialCodeCaseInsensitive_ReturnsMatches" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="cd659b6f-7571-8e02-b3ad-21a9a6393d3a">
+      <Execution id="b123a20a-8a78-43c9-9fff-8a6e92c60e0c" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.EquipmentSearchAndFilterTests" name="SearchEquipment_ByPartialCodeCaseInsensitive_ReturnsMatches" />
+    </UnitTest>
+    <UnitTest name="CreateEquipment_DuplicateCode_ExactOrTrimmed_Rejected(&quot;EQ-001&quot;)" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="a3842a6f-e9f4-89bf-a868-4f4dac4e2b64">
+      <Execution id="2dae931c-fc14-4eab-950d-60bf952b1d0d" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.EquipmentControllerTests" name="CreateEquipment_DuplicateCode_ExactOrTrimmed_Rejected(&quot;EQ-001&quot;)" />
+    </UnitTest>
+    <UnitTest name="EditEquipment_DuplicateCodeDifferentCase_ShouldBeRejected" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="82fbb0a1-14f1-cc50-faef-3dfc6f53ccef">
+      <Execution id="835555e2-f724-4bd6-85c4-394b822e6f52" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.EquipmentControllerTests" name="EditEquipment_DuplicateCodeDifferentCase_ShouldBeRejected" />
+    </UnitTest>
+    <UnitTest name="CreateEquipment_MaxFieldLengths_ReturnsCreated" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="8b26a54e-ad9a-b842-a428-b5a7c3dc1176">
+      <Execution id="b569b64a-e142-488e-ad2a-c5a9d46fc3fd" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.EquipmentControllerTests" name="CreateEquipment_MaxFieldLengths_ReturnsCreated" />
+    </UnitTest>
+    <UnitTest name="FilterEquipment_ByCategoryId_ReturnsOnlyMatchingCategory" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="c71aaaa9-0648-5608-12be-ce041d6a36d0">
+      <Execution id="7246aa33-657c-4790-b00c-ff7185383abf" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.EquipmentSearchAndFilterTests" name="FilterEquipment_ByCategoryId_ReturnsOnlyMatchingCategory" />
+    </UnitTest>
+    <UnitTest name="DeleteBorrowDetail_ActiveDetail_RestoresEquipmentToAvailable" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="39b028d5-e130-4cec-90eb-01fe0d29f70d">
+      <Execution id="555676dd-964c-4c0c-9bd7-5dad44fc4b4d" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.BorrowWorkflowSyncTests" name="DeleteBorrowDetail_ActiveDetail_RestoresEquipmentToAvailable" />
+    </UnitTest>
+    <UnitTest name="DbConstraint_EquipmentInvalidStatus_ThrowsException" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="78796cda-f766-af48-365d-c8e99c330e40">
+      <Execution id="5be3c2ae-8aa4-4078-8353-c4ff8e7730e2" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.EquipmentControllerTests" name="DbConstraint_EquipmentInvalidStatus_ThrowsException" />
+    </UnitTest>
+    <UnitTest name="CreateEquipment_InvalidStatus_ReturnsBadRequest(&quot;Unknown&quot;)" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="c6af82b3-e0ab-34e9-ccb2-cbb03f8d6dae">
+      <Execution id="055c3725-3d9d-43c1-8563-3e984e439fdc" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.EquipmentControllerTests" name="CreateEquipment_InvalidStatus_ReturnsBadRequest(&quot;Unknown&quot;)" />
+    </UnitTest>
+    <UnitTest name="CreateEquipment_DuplicateCode_ExactOrTrimmed_Rejected(&quot;  EQ-001  &quot;)" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="19cef276-3b01-56b6-f80a-11b657587518">
+      <Execution id="17f7701c-6235-4908-8eea-625f12bf4051" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.EquipmentControllerTests" name="CreateEquipment_DuplicateCode_ExactOrTrimmed_Rejected(&quot;  EQ-001  &quot;)" />
+    </UnitTest>
+    <UnitTest name="EditCategory_ValidNewNameAndDescription_UpdatesDatabase" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="9234dd01-d07e-8207-4021-65786854ee67">
+      <Execution id="4725e9b5-5a16-4357-9ada-bf6b63463475" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.CategoriesControllerTests" name="EditCategory_ValidNewNameAndDescription_UpdatesDatabase" />
+    </UnitTest>
+    <UnitTest name="DeleteCategory_EmptyList_ReturnsBadRequest" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="6abd987c-64a0-73f4-06b7-9b86d0ff72c2">
+      <Execution id="f98e2762-e268-440b-b96e-28cbce2bd696" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.CategoriesControllerTests" name="DeleteCategory_EmptyList_ReturnsBadRequest" />
+    </UnitTest>
+    <UnitTest name="CreateCategory_BlankName_ReturnsBadRequest(&quot;&quot;)" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="37f1402c-6247-2bc8-d1e6-4ced421bcc01">
+      <Execution id="20f33f4c-ae67-426c-9844-73ff9ce70218" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.CategoriesControllerTests" name="CreateCategory_BlankName_ReturnsBadRequest(&quot;&quot;)" />
+    </UnitTest>
+    <UnitTest name="GetEquipment_WithData_ReturnsAllItems" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="f27cab5b-e1b6-bf39-cb42-0c7193854dba">
+      <Execution id="228360f2-84c3-417c-af84-babb03adb65d" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.EquipmentControllerTests" name="GetEquipment_WithData_ReturnsAllItems" />
+    </UnitTest>
+    <UnitTest name="DeleteEquipment_WithBorrowHistory_BlockedAndPreserved" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="8982f242-4ac0-801e-9ac3-3b67d6b4befa">
+      <Execution id="2baf6c20-c9fb-4faf-8ce4-1b628d99a1ac" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.EquipmentControllerTests" name="DeleteEquipment_WithBorrowHistory_BlockedAndPreserved" />
+    </UnitTest>
+    <UnitTest name="CreateBorrower_DuplicateFullName_Rejected" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="5f13e4cc-b3e7-faea-49c2-a2cde1fb4c4a">
+      <Execution id="bf961cbc-9220-42d4-8b2b-6d68f3286ef3" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.EquipmentControllerTests" name="CreateBorrower_DuplicateFullName_Rejected" />
+    </UnitTest>
+    <UnitTest name="EditCategory_KeepingSameName_ShouldSucceed" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="a98c596a-bf21-9c87-1c30-f4b3dbf5bb60">
+      <Execution id="b88b577d-7922-4da2-8e0c-c14509a999e4" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.CategoriesControllerTests" name="EditCategory_KeepingSameName_ShouldSucceed" />
+    </UnitTest>
+    <UnitTest name="EditEquipment_AllFieldsValid_UpdatesDatabase" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="d7f47340-ccdc-e808-0b4b-a1ab02136f6c">
+      <Execution id="8d1e58df-cd02-4b19-9054-281e276bfe5f" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.EquipmentControllerTests" name="EditEquipment_AllFieldsValid_UpdatesDatabase" />
+    </UnitTest>
+    <UnitTest name="CreateBorrowDetail_NonAvailableEquipment_ReturnsBadRequest(&quot;Maintenance&quot;)" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="f254b100-9ee8-cf74-1f98-1a0a39e8c105">
+      <Execution id="1e2ac41f-763e-4f92-9818-4a7f71d3ac35" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.BorrowWorkflowSyncTests" name="CreateBorrowDetail_NonAvailableEquipment_ReturnsBadRequest(&quot;Maintenance&quot;)" />
+    </UnitTest>
+    <UnitTest name="EditEquipment_DuplicateCodeOfAnother_Rejected(&quot;  EQ-001  &quot;)" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="584c2421-ea15-37ab-353f-797481788081">
+      <Execution id="30b2ce83-5b47-44f1-b59d-adf3577f3992" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.EquipmentControllerTests" name="EditEquipment_DuplicateCodeOfAnother_Rejected(&quot;  EQ-001  &quot;)" />
+    </UnitTest>
+    <UnitTest name="FilterEquipment_ByStatus_ReturnsOnlyMatchingStatus(&quot;Available&quot;,[&quot;EQ-OPT-01&quot;, &quot;EQ-ELC-01&quot;])" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="25d96239-d157-94f9-6a96-c363f026bc21">
+      <Execution id="fb2884e0-fd77-4c9e-93df-c780f1c0769c" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.EquipmentSearchAndFilterTests" name="FilterEquipment_ByStatus_ReturnsOnlyMatchingStatus(&quot;Available&quot;,[&quot;EQ-OPT-01&quot;, &quot;EQ-ELC-01&quot;])" />
+    </UnitTest>
+    <UnitTest name="CreateBorrowDetail_AvailableEquipment_SetsStatusToBorrowed" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="4dd112d7-52f7-9adc-be4f-b160e4b14df4">
+      <Execution id="b2b0f5de-4f6c-4304-a152-caf022c8009a" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.BorrowWorkflowSyncTests" name="CreateBorrowDetail_AvailableEquipment_SetsStatusToBorrowed" />
+    </UnitTest>
+    <UnitTest name="EditEquipment_BlankCodeOrName_ShouldReturnBadRequest(&quot;EQ-001&quot;,&quot;   &quot;)" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="639b81cb-3d51-19dc-220d-0af827fa0d00">
+      <Execution id="40d561eb-859b-4aec-93a5-38480d64fe2e" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.EquipmentControllerTests" name="EditEquipment_BlankCodeOrName_ShouldReturnBadRequest(&quot;EQ-001&quot;,&quot;   &quot;)" />
+    </UnitTest>
+    <UnitTest name="EditBorrowDetail_ReturnAsMaintenance_ShouldSetEquipmentMaintenance" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="ed5f03b3-a1a8-6993-546b-ebaf40cac386">
+      <Execution id="dc4866ca-9cae-4b3a-ba86-fe8043124c65" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.BorrowWorkflowSyncTests" name="EditBorrowDetail_ReturnAsMaintenance_ShouldSetEquipmentMaintenance" />
+    </UnitTest>
+    <UnitTest name="GetEquipmentById_ExistingAndNotFound_ReturnsExpected" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="937871cf-4f5e-baac-d497-03b547a31cbd">
+      <Execution id="12783e95-5e69-45c5-9038-4c79bb639380" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.EquipmentControllerTests" name="GetEquipmentById_ExistingAndNotFound_ReturnsExpected" />
+    </UnitTest>
+    <UnitTest name="CreateCategory_BlankName_ReturnsBadRequest(&quot;   &quot;)" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="c9da0afb-31d7-b773-cdc0-16d4a51c3247">
+      <Execution id="1eb8efbf-2ec2-496d-b677-c56bfe4fd14d" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.CategoriesControllerTests" name="CreateCategory_BlankName_ReturnsBadRequest(&quot;   &quot;)" />
+    </UnitTest>
+    <UnitTest name="EditCategory_NonExistentId_ReturnsNotFound" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="0a034dfb-9b90-edde-dbfd-4114abac8f5d">
+      <Execution id="926935fc-79e2-43a7-87e2-526aa7e78976" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.CategoriesControllerTests" name="EditCategory_NonExistentId_ReturnsNotFound" />
+    </UnitTest>
+    <UnitTest name="CreateEquipment_MissingCodeOrName_ReturnsBadRequest(&quot;&quot;,&quot;Valid Name&quot;)" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="334897ad-6943-6921-30fa-82b450fa2c69">
+      <Execution id="8b1f96f8-ca65-4b01-a1b4-e6c714d11e77" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.EquipmentControllerTests" name="CreateEquipment_MissingCodeOrName_ReturnsBadRequest(&quot;&quot;,&quot;Valid Name&quot;)" />
+    </UnitTest>
+    <UnitTest name="CreateCategory_DuplicateName_Rejected(&quot;Sensors&quot;)" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="95922393-bc54-610c-f315-18e1f9b224fe">
+      <Execution id="f922c7a8-dcc0-485a-b30c-66116e0a0b62" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.CategoriesControllerTests" name="CreateCategory_DuplicateName_Rejected(&quot;Sensors&quot;)" />
+    </UnitTest>
+    <UnitTest name="HttpRoundTrip_CreateGetDeleteEquipment_WorksEndToEnd" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="223fe3ea-f587-0f5b-0993-b833c2935c9c">
+      <Execution id="3ede6e1c-6987-4adc-83cd-c27220b9d628" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.EquipmentSearchAndFilterTests" name="HttpRoundTrip_CreateGetDeleteEquipment_WorksEndToEnd" />
+    </UnitTest>
+    <UnitTest name="EditEquipment_DuplicateCodeOfAnother_Rejected(&quot;EQ-001&quot;)" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="59b9541f-2b62-0d34-704a-3363dee5e883">
+      <Execution id="0f441f4a-3065-4396-8ee5-9dceaee078a2" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.EquipmentControllerTests" name="EditEquipment_DuplicateCodeOfAnother_Rejected(&quot;EQ-001&quot;)" />
+    </UnitTest>
+    <UnitTest name="CreateEquipment_DuplicateName_Rejected(&quot;Digital Oscilloscope&quot;)" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="9ea1dc9b-7a06-8991-d75a-c5f1bc32d409">
+      <Execution id="e8629bfb-f74f-479a-9755-c8333b6a6ba2" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.EquipmentControllerTests" name="CreateEquipment_DuplicateName_Rejected(&quot;Digital Oscilloscope&quot;)" />
+    </UnitTest>
+    <UnitTest name="DeleteEquipment_MultipleWithoutHistory_DeletesOnlySelected" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="5c7a5b35-28ac-27e9-209e-5b761e665698">
+      <Execution id="066bbcdb-d6d9-485b-abea-6e2438ce843b" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.EquipmentControllerTests" name="DeleteEquipment_MultipleWithoutHistory_DeletesOnlySelected" />
+    </UnitTest>
+    <UnitTest name="CreateCategory_DuplicateName_Rejected(&quot;  SENSORS  &quot;)" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="70243650-f6b8-1c11-25d1-82df683e6c25">
+      <Execution id="5f78ec33-13c9-4bfd-8470-b63414a66402" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.CategoriesControllerTests" name="CreateCategory_DuplicateName_Rejected(&quot;  SENSORS  &quot;)" />
+    </UnitTest>
+    <UnitTest name="FilterEquipment_ByStatus_ReturnsOnlyMatchingStatus(&quot;Maintenance&quot;,[&quot;EQ-OPT-02&quot;])" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="e05ebbaa-a800-a5d6-d9f4-6ff1460871f0">
+      <Execution id="4d9c8366-eebf-4a6d-a983-744c0e69b488" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.EquipmentSearchAndFilterTests" name="FilterEquipment_ByStatus_ReturnsOnlyMatchingStatus(&quot;Maintenance&quot;,[&quot;EQ-OPT-02&quot;])" />
+    </UnitTest>
+    <UnitTest name="EditCategory_DuplicateNameOfAnother_Rejected(&quot;  sensors  &quot;)" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="3d14b7b8-636a-1587-60f8-6b9e88e94434">
+      <Execution id="18afbb1c-f71a-4042-a5da-98127d96c4cf" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.CategoriesControllerTests" name="EditCategory_DuplicateNameOfAnother_Rejected(&quot;  sensors  &quot;)" />
+    </UnitTest>
+    <UnitTest name="CreateEquipment_EmptyStatus_DefaultsToAvailable" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="78aa6a3c-7d9a-d77c-2537-5697d6e1b139">
+      <Execution id="95687460-4563-425a-80d8-bb6d44362f54" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.EquipmentControllerTests" name="CreateEquipment_EmptyStatus_DefaultsToAvailable" />
+    </UnitTest>
+    <UnitTest name="HttpValidation_CategoryExceedingMaxLength_Returns400ProblemDetails" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="0b39002a-09b6-39b0-79e2-7d89264aaab9">
+      <Execution id="96a90cd8-2f24-451e-8a8f-ce3df0ecdd75" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.EquipmentSearchAndFilterTests" name="HttpValidation_CategoryExceedingMaxLength_Returns400ProblemDetails" />
+    </UnitTest>
+    <UnitTest name="CreateEquipment_InvalidStatus_ReturnsBadRequest(&quot;available&quot;)" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="0bc1200f-59e6-ea0d-ab49-09859f32f41b">
+      <Execution id="e21dcd3f-e8c2-404a-823e-ef7a0f100de0" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.EquipmentControllerTests" name="CreateEquipment_InvalidStatus_ReturnsBadRequest(&quot;available&quot;)" />
+    </UnitTest>
+    <UnitTest name="DeleteCategory_WithoutEquipment_DeletesRecord" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="a8b665d7-d5c5-7bd4-3701-cc2218867d96">
+      <Execution id="5f6b7cd6-566e-42bd-81cd-430f13be3e1c" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.CategoriesControllerTests" name="DeleteCategory_WithoutEquipment_DeletesRecord" />
+    </UnitTest>
+    <UnitTest name="CreateEquipment_TrimsWhitespace_BeforePersisting" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="3dc58fa6-29a9-5f61-9fc3-afd67b5fcb54">
+      <Execution id="5f4d5f14-35e8-4425-916b-21980fe2253e" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.EquipmentControllerTests" name="CreateEquipment_TrimsWhitespace_BeforePersisting" />
+    </UnitTest>
+    <UnitTest name="EditCategory_DuplicateNameOfAnother_Rejected(&quot;Sensors&quot;)" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="c9b1f5ce-dd68-355e-a0ba-1dbba2eeee42">
+      <Execution id="c8af005e-1077-4e8e-8fa4-4bac406dd570" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.CategoriesControllerTests" name="EditCategory_DuplicateNameOfAnother_Rejected(&quot;Sensors&quot;)" />
+    </UnitTest>
+    <UnitTest name="CreateEquipment_NonExistentCategory_ReturnsBadRequest" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="0aa3b5be-8f35-ddfc-4d16-9ffb544394cf">
+      <Execution id="65d65096-2e28-4187-92a2-bf30012b5211" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.EquipmentControllerTests" name="CreateEquipment_NonExistentCategory_ReturnsBadRequest" />
+    </UnitTest>
+    <UnitTest name="CreateEquipment_MissingCodeOrName_ReturnsBadRequest(&quot;EQ-BLANK-2&quot;,&quot;   &quot;)" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="93aab957-eab0-9274-5d77-20487d37db76">
+      <Execution id="0a9ea811-f910-4358-a63f-de4e6086880d" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.EquipmentControllerTests" name="CreateEquipment_MissingCodeOrName_ReturnsBadRequest(&quot;EQ-BLANK-2&quot;,&quot;   &quot;)" />
+    </UnitTest>
+    <UnitTest name="CreateEquipment_DirectlyAsBorrowed_ShouldBeRejectedOrFlagged" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="5edda85b-28bc-1bf1-efa1-a8ef5d301ecc">
+      <Execution id="f1e12ca9-5c20-4ee4-a4db-5e9e7b59e739" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.EquipmentControllerTests" name="CreateEquipment_DirectlyAsBorrowed_ShouldBeRejectedOrFlagged" />
+    </UnitTest>
+    <UnitTest name="CreateEquipment_InvalidStatus_ReturnsBadRequest(&quot;Broken&quot;)" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="8bf1af57-8814-5e6c-b3f7-9e40edf38ab4">
+      <Execution id="94de8aac-9765-4f47-a358-4217d88a4dcc" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.EquipmentControllerTests" name="CreateEquipment_InvalidStatus_ReturnsBadRequest(&quot;Broken&quot;)" />
+    </UnitTest>
+    <UnitTest name="CreateEquipment_DuplicateName_Rejected(&quot;  DIGITAL OSCILLOSCOPE  &quot;)" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="8105b5db-c415-a56f-073b-02562b045932">
+      <Execution id="c1db72f5-6c9d-458e-86b6-39da27f91806" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.EquipmentControllerTests" name="CreateEquipment_DuplicateName_Rejected(&quot;  DIGITAL OSCILLOSCOPE  &quot;)" />
+    </UnitTest>
+    <UnitTest name="CreateEquipment_MissingCodeOrName_ReturnsBadRequest(&quot;EQ-BLANK-1&quot;,&quot;&quot;)" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="82cd7016-8f32-ecf2-6747-e8dbe4aab690">
+      <Execution id="e9333197-ac3d-48fa-bd88-fc6490cc4c02" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.EquipmentControllerTests" name="CreateEquipment_MissingCodeOrName_ReturnsBadRequest(&quot;EQ-BLANK-1&quot;,&quot;&quot;)" />
+    </UnitTest>
+    <UnitTest name="GetEquipment_WhenEmpty_ReturnsEmptyList" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="780a74ec-37ae-0c66-9906-b7fdf8ecec0e">
+      <Execution id="0ae61798-3e5d-44fb-a2db-1cb4822c96c5" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.EquipmentControllerTests" name="GetEquipment_WhenEmpty_ReturnsEmptyList" />
+    </UnitTest>
+    <UnitTest name="EditEquipment_InvalidStatus_ReturnsBadRequest" storage="d:\code\softwareintegration\equipmentmanagement\equipmentmanagement.tests\bin\debug\net10.0\equipmentmanagement.tests.dll" id="574208dd-92be-0acd-5a06-1e9eb0a7bb06">
+      <Execution id="845246be-73e0-495b-976b-2ccb0c4bf303" />
+      <TestMethod codeBase="D:\Code\SoftwareIntegration\EquipmentManagement\EquipmentManagement.Tests\bin\Debug\net10.0\EquipmentManagement.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="EquipmentManagement.Tests.EquipmentControllerTests" name="EditEquipment_InvalidStatus_ReturnsBadRequest" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="9ea1dc9b-7a06-8991-d75a-c5f1bc32d409" executionId="e8629bfb-f74f-479a-9755-c8333b6a6ba2" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8982f242-4ac0-801e-9ac3-3b67d6b4befa" executionId="2baf6c20-c9fb-4faf-8ce4-1b628d99a1ac" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c4e26775-b1e0-5cc1-e077-cc58e68fa3f4" executionId="ba24cf7c-25de-44bc-a2af-6a6cbe7a1fe5" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="95922393-bc54-610c-f315-18e1f9b224fe" executionId="f922c7a8-dcc0-485a-b30c-66116e0a0b62" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="334897ad-6943-6921-30fa-82b450fa2c69" executionId="8b1f96f8-ca65-4b01-a1b4-e6c714d11e77" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="584c2421-ea15-37ab-353f-797481788081" executionId="30b2ce83-5b47-44f1-b59d-adf3577f3992" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="768deb55-ba55-1cd7-9772-31e45eb0e91c" executionId="6856c930-a986-49a0-9c8a-65b37c3e44ff" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="3401f315-7875-e86e-c268-03deec6d24d4" executionId="2758f5f6-7fd6-407a-8ce1-2bb369eb8e92" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c9b1f5ce-dd68-355e-a0ba-1dbba2eeee42" executionId="c8af005e-1077-4e8e-8fa4-4bac406dd570" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="17aaddb5-2359-306e-eb33-ee2391ef2642" executionId="92485502-4a76-4dfe-8b80-02338f6f2133" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ed5f03b3-a1a8-6993-546b-ebaf40cac386" executionId="dc4866ca-9cae-4b3a-ba86-fe8043124c65" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="937871cf-4f5e-baac-d497-03b547a31cbd" executionId="12783e95-5e69-45c5-9038-4c79bb639380" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="cd659b6f-7571-8e02-b3ad-21a9a6393d3a" executionId="b123a20a-8a78-43c9-9fff-8a6e92c60e0c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a98c596a-bf21-9c87-1c30-f4b3dbf5bb60" executionId="b88b577d-7922-4da2-8e0c-c14509a999e4" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="70243650-f6b8-1c11-25d1-82df683e6c25" executionId="5f78ec33-13c9-4bfd-8470-b63414a66402" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9234dd01-d07e-8207-4021-65786854ee67" executionId="4725e9b5-5a16-4357-9ada-bf6b63463475" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="74184c5e-a176-5693-7904-e0460f29e416" executionId="f1ed2509-2d70-4e20-af79-1db12e8c304c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c71aaaa9-0648-5608-12be-ce041d6a36d0" executionId="7246aa33-657c-4790-b00c-ff7185383abf" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="53d4a81c-d509-84fe-d558-8474ca7f2dc3" executionId="7e2fa1fa-8cd5-4326-84b9-ad87ae310dc7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5f13e4cc-b3e7-faea-49c2-a2cde1fb4c4a" executionId="bf961cbc-9220-42d4-8b2b-6d68f3286ef3" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="93aab957-eab0-9274-5d77-20487d37db76" executionId="0a9ea811-f910-4358-a63f-de4e6086880d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5c7a5b35-28ac-27e9-209e-5b761e665698" executionId="066bbcdb-d6d9-485b-abea-6e2438ce843b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="574208dd-92be-0acd-5a06-1e9eb0a7bb06" executionId="845246be-73e0-495b-976b-2ccb0c4bf303" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="0b39002a-09b6-39b0-79e2-7d89264aaab9" executionId="96a90cd8-2f24-451e-8a8f-ce3df0ecdd75" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="82e2a469-114e-cc4b-1da7-964a5b852ded" executionId="f82b64bb-a91c-4d05-afa8-cefea7f3415f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f851c7a9-7b28-530e-5d14-eb0ddec287b3" executionId="c6ff55e9-d6b7-4c8e-ac10-c2cbcf33e0e9" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c9da0afb-31d7-b773-cdc0-16d4a51c3247" executionId="1eb8efbf-2ec2-496d-b677-c56bfe4fd14d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="780a74ec-37ae-0c66-9906-b7fdf8ecec0e" executionId="0ae61798-3e5d-44fb-a2db-1cb4822c96c5" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8bf1af57-8814-5e6c-b3f7-9e40edf38ab4" executionId="94de8aac-9765-4f47-a358-4217d88a4dcc" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5495a4fc-bc62-9c72-d912-1469f1d6ea5b" executionId="3f07ac36-dba4-40e3-b0f0-7b9e6b414ddf" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="51bec0fa-965f-ac50-c917-d88f2e3bf498" executionId="0964b202-2c8f-4cc2-8e19-33e4d2cd4a97" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c6af82b3-e0ab-34e9-ccb2-cbb03f8d6dae" executionId="055c3725-3d9d-43c1-8563-3e984e439fdc" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d7f47340-ccdc-e808-0b4b-a1ab02136f6c" executionId="8d1e58df-cd02-4b19-9054-281e276bfe5f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="0c69d89c-4b23-a338-2512-949b8a75005a" executionId="ab36085c-0101-4e84-ae76-5c6363842b2e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="4214fc8a-eeac-d0ed-035e-e9bc49c77178" executionId="e50997fb-fdff-4dbd-9eb3-a4e9d6577ab2" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="0a034dfb-9b90-edde-dbfd-4114abac8f5d" executionId="926935fc-79e2-43a7-87e2-526aa7e78976" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="aa1a75cd-cd04-74ce-0010-c9921eb6e560" executionId="b80665d8-6a00-4226-84b4-c342775aaf7d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="59b9541f-2b62-0d34-704a-3363dee5e883" executionId="0f441f4a-3065-4396-8ee5-9dceaee078a2" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e9cfdf07-925c-505c-4f14-bdc1db3a01ee" executionId="235c8a14-7ed5-4951-a6e1-0b346470a4ce" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="37f1402c-6247-2bc8-d1e6-4ced421bcc01" executionId="20f33f4c-ae67-426c-9844-73ff9ce70218" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="3dc58fa6-29a9-5f61-9fc3-afd67b5fcb54" executionId="5f4d5f14-35e8-4425-916b-21980fe2253e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b9b2f68f-a2e9-08ea-f5db-2370cc37e086" executionId="a9809628-7d69-48ec-a6c1-54229f081320" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="3d14b7b8-636a-1587-60f8-6b9e88e94434" executionId="18afbb1c-f71a-4042-a5da-98127d96c4cf" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="219c4473-7da8-eb8d-0d15-d942b39cbb60" executionId="85c2458d-1ed4-480c-b7fc-572e797795cd" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="25d96239-d157-94f9-6a96-c363f026bc21" executionId="fb2884e0-fd77-4c9e-93df-c780f1c0769c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f254b100-9ee8-cf74-1f98-1a0a39e8c105" executionId="1e2ac41f-763e-4f92-9818-4a7f71d3ac35" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="82fbb0a1-14f1-cc50-faef-3dfc6f53ccef" executionId="835555e2-f724-4bd6-85c4-394b822e6f52" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5edda85b-28bc-1bf1-efa1-a8ef5d301ecc" executionId="f1e12ca9-5c20-4ee4-a4db-5e9e7b59e739" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a3842a6f-e9f4-89bf-a868-4f4dac4e2b64" executionId="2dae931c-fc14-4eab-950d-60bf952b1d0d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="639b81cb-3d51-19dc-220d-0af827fa0d00" executionId="40d561eb-859b-4aec-93a5-38480d64fe2e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b844ba87-ff79-0079-4572-2838972e4e7b" executionId="a9694e91-7310-4abd-ac44-a585783706bc" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="3a626188-7133-2d37-82b0-88b721412fea" executionId="f333be8d-8fcf-44a1-ac4b-6d362b6dc369" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="782dad9a-9bf3-834e-43db-ab5b965a1d58" executionId="3cd576f4-a7a1-46f7-a992-540cc14e572f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="6abd987c-64a0-73f4-06b7-9b86d0ff72c2" executionId="f98e2762-e268-440b-b96e-28cbce2bd696" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="438854d5-16e6-fd27-cbf0-e2150401b207" executionId="47b4be61-8088-4181-a001-8b53c807680f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8b26a54e-ad9a-b842-a428-b5a7c3dc1176" executionId="b569b64a-e142-488e-ad2a-c5a9d46fc3fd" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="82cd7016-8f32-ecf2-6747-e8dbe4aab690" executionId="e9333197-ac3d-48fa-bd88-fc6490cc4c02" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="47168162-d731-a8fc-c661-7e0c97e13657" executionId="2976e119-3cbb-4bd7-a4c2-57df13a0aa7c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="39b028d5-e130-4cec-90eb-01fe0d29f70d" executionId="555676dd-964c-4c0c-9bd7-5dad44fc4b4d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e05ebbaa-a800-a5d6-d9f4-6ff1460871f0" executionId="4d9c8366-eebf-4a6d-a983-744c0e69b488" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="98cee625-9db2-9611-7df6-6022c95c8fd9" executionId="477766ac-bb4a-4d0e-8a32-95678fc26bfd" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="0aa3b5be-8f35-ddfc-4d16-9ffb544394cf" executionId="65d65096-2e28-4187-92a2-bf30012b5211" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="4dd112d7-52f7-9adc-be4f-b160e4b14df4" executionId="b2b0f5de-4f6c-4304-a152-caf022c8009a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="78aa6a3c-7d9a-d77c-2537-5697d6e1b139" executionId="95687460-4563-425a-80d8-bb6d44362f54" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d8e4ceb7-9b21-b509-d552-bf34edadc156" executionId="f1ec276a-0d0b-4192-bd26-69ad23d68bf1" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f27cab5b-e1b6-bf39-cb42-0c7193854dba" executionId="228360f2-84c3-417c-af84-babb03adb65d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="19cef276-3b01-56b6-f80a-11b657587518" executionId="17f7701c-6235-4908-8eea-625f12bf4051" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8105b5db-c415-a56f-073b-02562b045932" executionId="c1db72f5-6c9d-458e-86b6-39da27f91806" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a8b665d7-d5c5-7bd4-3701-cc2218867d96" executionId="5f6b7cd6-566e-42bd-81cd-430f13be3e1c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="78796cda-f766-af48-365d-c8e99c330e40" executionId="5be3c2ae-8aa4-4078-8353-c4ff8e7730e2" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="3c92fe51-6c61-1cae-a7c7-5c8f31b6f6e6" executionId="476e63eb-57fa-4654-8a04-43526ec854c2" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e49ed3bb-8d23-dca1-c34c-b499fd3937dc" executionId="f276917b-66e6-4481-9e1d-75c3d1c4f772" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="43d5f7ef-1768-1ee5-f642-2d509cf8218c" executionId="5537a385-ac01-4cb6-9088-948ca2b9af7b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="223fe3ea-f587-0f5b-0993-b833c2935c9c" executionId="3ede6e1c-6987-4adc-83cd-c27220b9d628" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="0bc1200f-59e6-ea0d-ab49-09859f32f41b" executionId="e21dcd3f-e8c2-404a-823e-ef7a0f100de0" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="75" executed="75" passed="75" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+  </ResultSummary>
+</TestRun>

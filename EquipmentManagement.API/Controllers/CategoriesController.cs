@@ -62,20 +62,23 @@ namespace EquipmentManagement.API.Controllers
         [HttpPut("{id:int}")]
         public async Task<IActionResult> EditCategory(int id, CategoryDTO categoryDTO)
         {
-            if (categoryDTO.CategoryName.IsNullOrEmpty())
+            var currentCategory = await _context.Categories.FindAsync(id);
+            if (currentCategory == null)
+            {
+                return NotFound();
+            }
+            if (string.IsNullOrWhiteSpace(categoryDTO.CategoryName))
             {
                 return BadRequest("Category name is required and cannot be empty.");
             }
-            if (await _context.Categories.AnyAsync(c=>c.CategoryName.Trim().ToLower().Equals(categoryDTO.CategoryName.Trim().ToLower())))
+            var trimmedName = categoryDTO.CategoryName.Trim();
+            var normalizedName = trimmedName.ToLower();
+            if (await _context.Categories.AnyAsync(c => c.CategoryId != id && c.CategoryName.Trim().ToLower() == normalizedName))
             {
-                return BadRequest($"{categoryDTO.CategoryName} is already existed.");
+                return BadRequest($"{trimmedName} is already existed.");
             }
-            var currentCategory = await _context.Categories.FindAsync(id);
-            if (currentCategory == null) { 
-                return NotFound();
-            }
-            currentCategory.CategoryName=categoryDTO.CategoryName.Trim();
-            currentCategory.Description=categoryDTO.Description?.Trim();
+            currentCategory.CategoryName = trimmedName;
+            currentCategory.Description = categoryDTO.Description?.Trim();
             await _context.SaveChangesAsync();
             return NoContent();
         }

@@ -15,8 +15,43 @@ namespace EquipmentManagement.API.Controllers
             _context = context;
         }
         [HttpGet]
-        public async Task<IActionResult> GetEquipment() {
-            var equipments = await _context.Equipment.ToListAsync();
+        public async Task<IActionResult> GetEquipment(
+            [FromQuery] string? search = null,
+            [FromQuery] int? categoryId = null,
+            [FromQuery] string? status = null,
+            [FromQuery] int? page = null,
+            [FromQuery] int? pageSize = null)
+        {
+            var query = _context.Equipment.AsQueryable();
+
+            if (!string.IsNullOrWhiteSpace(search))
+            {
+                var term = search.Trim().ToLower();
+                query = query.Where(e =>
+                    e.EquipmentCode.ToLower().Contains(term) ||
+                    e.EquipmentName.ToLower().Contains(term));
+            }
+
+            if (categoryId.HasValue)
+            {
+                query = query.Where(e => e.CategoryId == categoryId.Value);
+            }
+
+            if (!string.IsNullOrWhiteSpace(status))
+            {
+                var normalizedStatus = status.Trim().ToLower();
+                query = query.Where(e => e.Status.ToLower() == normalizedStatus);
+            }
+
+            if (page.HasValue && pageSize.HasValue && page.Value > 0 && pageSize.Value > 0)
+            {
+                query = query
+                    .OrderBy(e => e.EquipmentId)
+                    .Skip((page.Value - 1) * pageSize.Value)
+                    .Take(pageSize.Value);
+            }
+
+            var equipments = await query.ToListAsync();
             return Ok(equipments);
         }
 
@@ -34,28 +69,37 @@ namespace EquipmentManagement.API.Controllers
             {
                 return BadRequest("Equipment code and name cannot be empty.");
             }
-            if (await _context.Equipment.AnyAsync(e => e.EquipmentCode == equipmentDTO.EquipmentCode.Trim()))
+            var trimmedCode = equipmentDTO.EquipmentCode.Trim();
+            var normalizedCode = trimmedCode.ToLower();
+            var trimmedName = equipmentDTO.EquipmentName.Trim();
+            var normalizedName = trimmedName.ToLower();
+
+            if (await _context.Equipment.AnyAsync(e => e.EquipmentCode.Trim().ToLower() == normalizedCode))
             {
-                return BadRequest($"Equipment code {equipmentDTO.EquipmentCode} is already existed.");
+                return BadRequest($"Equipment code {trimmedCode} is already existed.");
             }
             if (!await _context.Categories.AnyAsync(c => c.CategoryId == equipmentDTO.CategoryId))
             {
                 return BadRequest("Category not found.");
             }
-            if (await _context.Equipment.AnyAsync(e=>e.EquipmentName.Trim().ToLower().Equals(equipmentDTO.EquipmentName.Trim().ToLower())))
+            if (await _context.Equipment.AnyAsync(e => e.EquipmentName.Trim().ToLower() == normalizedName))
             {
-                return BadRequest($"{equipmentDTO.EquipmentName} is already existed.");
+                return BadRequest($"{trimmedName} is already existed.");
             }
-            var allowedStatuses = new[] { "Available", "Borrowed", "Maintenance" };
+            var allowedStatuses = new[] { "Available", "Maintenance" };
             var status = string.IsNullOrWhiteSpace(equipmentDTO.Status) ? "Available" : equipmentDTO.Status.Trim();
+            if (status == "Borrowed")
+            {
+                return BadRequest("Equipment cannot be created directly with status 'Borrowed'. Use the borrowing workflow instead.");
+            }
             if (!allowedStatuses.Contains(status))
             {
                 return BadRequest("Invalid status (Available, Borrowed, Maintenance).");
             }
             Equipment newEquipment = new Equipment
             {
-                EquipmentCode = equipmentDTO.EquipmentCode.Trim(),
-                EquipmentName = equipmentDTO.EquipmentName.Trim(),
+                EquipmentCode = trimmedCode,
+                EquipmentName = trimmedName,
                 CategoryId = equipmentDTO.CategoryId,
                 Status = status,
                 Note = equipmentDTO.Note?.Trim()
@@ -74,32 +118,54 @@ namespace EquipmentManagement.API.Controllers
             if (current == null) {
                 return NotFound("Equipment not found");
             }
-            var code = equipmentDTO.EquipmentCode.Trim();
-            if (await _context.Equipment.AnyAsync(e => e.EquipmentId != id && e.EquipmentCode == code))
+            if (string.IsNullOrWhiteSpace(equipmentDTO.EquipmentCode) || string.IsNullOrWhiteSpace(equipmentDTO.EquipmentName))
             {
-                return BadRequest($"Equipment code {equipmentDTO.EquipmentCode} is already existed.");
+                return BadRequest("Equipment code and name cannot be empty.");
+            }
+            var trimmedCode = equipmentDTO.EquipmentCode.Trim();
+            var normalizedCode = trimmedCode.ToLower();
+            var trimmedName = equipmentDTO.EquipmentName.Trim();
+            var normalizedName = trimmedName.ToLower();
+
+            if (await _context.Equipment.AnyAsync(e => e.EquipmentId != id && e.EquipmentCode.Trim().ToLower() == normalizedCode))
+            {
+                return BadRequest($"Equipment code {trimmedCode} is already existed.");
             }
             if (!await _context.Categories.AnyAsync(c => c.CategoryId == equipmentDTO.CategoryId))
             {
                 return BadRequest("Category not found.");
             }
-            if (await _context.Equipment.AnyAsync(e => e.EquipmentName.Trim().ToLower().Equals(equipmentDTO.EquipmentName.Trim().ToLower())))
+            if (await _context.Equipment.AnyAsync(e => e.EquipmentId != id && e.EquipmentName.Trim().ToLower() == normalizedName))
             {
-                return BadRequest($"{equipmentDTO.EquipmentName} is already existed.");
+                return BadRequest($"{trimmedName} is already existed.");
             }
-            current.CategoryId = equipmentDTO.CategoryId;
-            current.Note = equipmentDTO.Note?.Trim();
-            current.EquipmentCode = code;
-            current.EquipmentName = equipmentDTO.EquipmentName.Trim();
             if (!string.IsNullOrWhiteSpace(equipmentDTO.Status))
             {
+                var targetStatus = equipmentDTO.Status.Trim();
                 var allowedStatuses = new[] { "Available", "Borrowed", "Maintenance" };
-                if (!allowedStatuses.Contains(equipmentDTO.Status.Trim()))
+                if (!allowedStatuses.Contains(targetStatus))
                 {
                     return BadRequest("Invalid status (Available, Borrowed, Maintenance).");
                 }
-                current.Status = equipmentDTO.Status.Trim();
+
+                bool hasActiveBorrow = await _context.BorrowDetails
+                    .AnyAsync(d => d.EquipmentId == id && d.ActualReturnDate == null);
+
+                if (hasActiveBorrow && targetStatus != "Borrowed")
+                {
+                    return BadRequest("Cannot change equipment status while it has an active borrow record.");
+                }
+                if (!hasActiveBorrow && targetStatus == "Borrowed")
+                {
+                    return BadRequest("Cannot manually set status to 'Borrowed' without an active borrow record.");
+                }
+
+                current.Status = targetStatus;
             }
+            current.CategoryId = equipmentDTO.CategoryId;
+            current.Note = equipmentDTO.Note?.Trim();
+            current.EquipmentCode = trimmedCode;
+            current.EquipmentName = trimmedName;
             await _context.SaveChangesAsync();
             return Ok(current);
         }

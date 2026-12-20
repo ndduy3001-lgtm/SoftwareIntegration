@@ -56,7 +56,17 @@ namespace EquipmentManagement.API.Controllers
         public async Task<IActionResult> EditBorrower(int id, BorrowerDTO borrowerDTO) {
             var borrower = await _context.Borrowers.FindAsync(id);
             if (borrower == null) return NotFound();
-            borrower.FullName = borrowerDTO.FullName.Trim();
+            if (string.IsNullOrWhiteSpace(borrowerDTO.FullName))
+            {
+                return BadRequest("Full name is required.");
+            }
+            var trimmedName = borrowerDTO.FullName.Trim();
+            var normalizedName = trimmedName.ToLower();
+            if (await _context.Borrowers.AnyAsync(b => b.BorrowerId != id && b.FullName.Trim().ToLower() == normalizedName))
+            {
+                return BadRequest($"{trimmedName} is already existed!");
+            }
+            borrower.FullName = trimmedName;
             borrower.Email = borrowerDTO.Email.Trim();
             borrower.Phone = borrowerDTO.Phone.Trim();
             borrower.Department = borrowerDTO.Department.Trim();
