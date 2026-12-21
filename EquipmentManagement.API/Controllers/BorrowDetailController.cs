@@ -47,7 +47,7 @@ namespace EquipmentManagement.API.Controllers
             {
                 return BadRequest("This equipment is currently borrowed and has not been returned.");
             }
-            if (equipment.Status == "Maintenance" && borrowDetailDTO.ActualReturnDate == null)
+            if (equipment.Status == "Maintenance")
             {
                 return BadRequest("This equipment is currently under maintenance.");
             }
