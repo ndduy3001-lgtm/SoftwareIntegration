@@ -1,101 +1,107 @@
-# Báo Cáo Kiểm Thử Tổng Hợp Toàn Nhóm (Master QA Test Report)
+# Báo Cáo Kiểm Thử Tổng Hợp Toàn Nhóm (Master QA Test Report – Final Retest)
 ## Laboratory Equipment Borrowing and Return Management System
 
-**Biên tập & Tổng hợp:** Hưng (Phụ trách Thống kê, Kiểm thử tích hợp & Tổng hợp báo cáo chung)  
-**Cập nhật lần cuối:** 2026-12-20 (`21:34:25`, UTC+7)  
-**Kiến trúc hệ thống:** WPF (`EquipmentManagement.WPF`) – ASP.NET Core Web API (`EquipmentManagement.API`) – SQL Server (`EquipmentDbContext`)  
-**Bằng chứng chạy toàn bộ bộ test tự động (Full Suite TRX):** [test-results-full.trx](file:///d:/se/SoftwareIntegration/docs/test-results/test-results-full.trx)
+**Biên tập & Tổng hợp:** Đào Hữu Hưng (`huuhung05`) — Phụ trách Thống kê, Kiểm thử tích hợp & Tổng hợp báo cáo chung  
+**Cập nhật lần cuối:** 2026-12-21 (`21:36`, UTC+7) — Sau commit `8d221fc` (*fix all bug and rerun test*)  
+**Kiến trúc hệ thống:** WPF (`EquipmentManagement.WPF`, `net10.0-windows`) – ASP.NET Core Web API (`EquipmentManagement.API`, `net10.0`) – SQL Server (`EquipmentDbContext`)  
+**Bằng chứng chạy toàn bộ bộ test tự động (Full Suite TRX):** [test-results-full.trx](file:///d:/se/SoftwareIntegration/docs/test-results/test-results-full.trx) | [test-results-hung.trx](file:///d:/se/SoftwareIntegration/docs/test-results/test-results-hung.trx)
 
 ---
 
-## 1. Mục tiêu & Phạm vi tổng hợp
+## 1. Mục tiêu & Phạm vi tổng hợp (Đủ 5/5 thành viên)
 
-Báo cáo tổng hợp toàn bộ kết quả kiểm thử chức năng (**Functional Testing**), kiểm thử tích hợp (**Integration Testing**) và kiểm thử toàn hệ thống (**System Testing**) của nhóm 5 thành viên theo tài liệu phân công [Phan_chia_Test_cho_cac_thanh_vien.docx](file:///d:/se/Phan_chia_Test_cho_cac_thanh_vien.docx).
+Báo cáo tổng hợp toàn bộ kết quả kiểm thử chức năng (**Functional Testing**), kiểm thử tích hợp (**Integration Testing**) và kiểm thử toàn hệ thống (**System Testing**) của **Nhóm 6 (5 thành viên)** theo tài liệu phân công.
 
-### Danh mục tài liệu thành phần đã tổng hợp
-| Thành viên | Phạm vi phụ trách | Tài liệu Test Case | Báo cáo thành phần | Mã nguồn Test tự động |
-|---|---|---|---|---|
-| **Duy** | Quản lý danh mục & thiết bị | [TestCases_EquipmentManagement.md](file:///d:/se/SoftwareIntegration/docs/TestCases_EquipmentManagement.md) | [QA_Test_Report_v2.md](file:///d:/se/SoftwareIntegration/docs/QA_Test_Report_v2.md) | `CategoriesControllerTests.cs`, `EquipmentControllerTests.cs`, `EquipmentSearchAndFilterTests.cs` |
-| **Mạnh** | Quản lý người mượn & `INT-06` | [TestCases_Borrower_Manh.md](file:///d:/se/SoftwareIntegration/docs/TestCases_Borrower_Manh.md) | [QA_Test_Report_Borrower_Manh.md](file:///d:/se/SoftwareIntegration/docs/QA_Test_Report_Borrower_Manh.md) | `BorrowerControllerTests.cs`, `BorrowerIntegrationTests.cs` |
-| **Hưng** | Dashboard, `INT-01`–`INT-08`, BR #10 & Tổng hợp | [TestCases_Dashboard_Integration_Hung.md](file:///d:/se/SoftwareIntegration/docs/TestCases_Dashboard_Integration_Hung.md) | [QA_Test_Report_Dashboard_Integration_Hung.md](file:///d:/se/SoftwareIntegration/docs/QA_Test_Report_Dashboard_Integration_Hung.md) | `DashboardStatisticsTests.cs`, `SystemIntegrationTests.cs` |
-| **Kiên** | Quản lý mượn thiết bị | *(Đang chờ nộp riêng; phần lõi đã được phủ qua `BorrowWorkflowSyncTests.cs` & `INT-04`)* | *(Chưa có báo cáo riêng trong `docs/`)* | `BorrowWorkflowSyncTests.cs` (một phần) |
-| **Minh** | Quản lý trả thiết bị | *(Đang chờ nộp riêng; phần lõi đã được phủ qua `BorrowWorkflowSyncTests.cs` & `INT-05`)* | *(Chưa có báo cáo riêng trong `docs/`)* | `BorrowWorkflowSyncTests.cs` (một phần) |
+### Danh mục sản phẩm bàn giao của cả 5 thành viên trong `docs/` & `EquipmentManagement.Tests/`
+| Thành viên | Phạm vi phụ trách | Tài liệu Test Case / Báo cáo | Mã nguồn Test tự động trong Solution |
+|---|---|---|---|
+| **Nguyễn Đức Duy** | Quản lý danh mục & thiết bị | [TestCases_EquipmentManagement.md](file:///d:/se/SoftwareIntegration/docs/TestCases_EquipmentManagement.md), [QA_Test_Report_v2.md](file:///d:/se/SoftwareIntegration/docs/QA_Test_Report_v2.md) | `CategoriesControllerTests.cs`, `EquipmentControllerTests.cs`, `EquipmentSearchAndFilterTests.cs`, `BorrowWorkflowSyncTests.cs` |
+| **Kiều Duy Mạnh** | Quản lý người mượn & `INT-06` | [TestCases_Borrower_Manh.md](file:///d:/se/SoftwareIntegration/docs/TestCases_Borrower_Manh.md), [QA_Test_Report_Borrower_Manh.md](file:///d:/se/SoftwareIntegration/docs/QA_Test_Report_Borrower_Manh.md) | `BorrowerControllerTests.cs`, `BorrowerIntegrationTests.cs` |
+| **Nguyễn Khánh Minh** | Quản lý trả thiết bị & `INT-05` | [Minh.docx](file:///d:/se/SoftwareIntegration/docs/Minh.docx) | `ReturnManagementTests.cs`, `ReturnApiIntegrationTests.cs`, `ReturnTestHelpers.cs` |
+| **Nguyễn Trung Kiên** | Quản lý mượn thiết bị & `INT-04` | [Borrow_Test_Kien.md](file:///d:/se/SoftwareIntegration/docs/Borrow_Test_Kien.md) | Báo cáo chạy độc lập (`52 Pass / 1 Fail` trên `53` ca chạy; `58` TC thiết kế) |
+| **Đào Hữu Hưng** | Dashboard, `INT-01`–`INT-08`, BR #10 & Tổng hợp | [TestCases_Dashboard_Integration_Hung.md](file:///d:/se/SoftwareIntegration/docs/TestCases_Dashboard_Integration_Hung.md), [QA_Test_Report_Dashboard_Integration_Hung.md](file:///d:/se/SoftwareIntegration/docs/QA_Test_Report_Dashboard_Integration_Hung.md) | `DashboardStatisticsTests.cs`, `SystemIntegrationTests.cs` |
 
 ---
 
-## 2. Tổng hợp kết quả kiểm thử toàn hệ thống
+## 2. Tiến trình chất lượng & Kết quả chạy kiểm thử tự động (Final Retest)
 
-### 2.1. Kết quả chạy toàn bộ bộ kiểm thử tự động NUnit (`test-results-full.trx`)
+### 2.1. Tiến trình kiểm thử toàn dự án (Before → After)
+| Mốc thực thi | Tổng ca NUnit | Pass | Fail | Tỷ lệ Pass | Ghi chú |
+|---|---:|---:|---:|---:|---|
+| **Vòng 1 — Baseline v1** | 75 | 56 | 19 | 74.67% | Phát hiện 9 lỗi lõi (`BUG-001` – `BUG-009`) |
+| **Vòng 2 — Retest v2** | 75 | 75 | 0 | 100.00% | Vá 9/9 lỗi lõi |
+| **Vòng 3 — Mở rộng Mạnh + Hưng** | 157 | 131 | 26 | 83.44% | Phát hiện thêm 9 lỗi API (`BUG-BRW-001`–`006`, `BUG-INT-001`–`003`) |
+| **Vòng 4 — Final Retest (sau `8d221fc` + gộp Minh)** | **206** | **206** | **0** | **100.00%** | **Toàn bộ 206/206 ca tự động trong Solution PASS (không sửa assertion)** |
+
+### 2.2. Chi tiết 206 ca kiểm thử tự động trong `EquipmentManagement.Tests` (`test-results-full.trx`)
 **Lệnh thực thi:**
 ```powershell
 dotnet test EquipmentManagement.Tests/EquipmentManagement.Tests.csproj --logger "trx;LogFileName=test-results-full.trx" --results-directory "docs/test-results" --verbosity minimal
 ```
 
-| Nhóm Test Suite | Số file test | Tổng ca NUnit | Pass | Fail | Skip | Tỷ lệ Pass | Trạng thái |
-|---|---:|---:|---:|---:|---:|---:|---|
-| **Baseline / Duy** (`Categories`, `Equipment`, `Search/Filter`, `BorrowWorkflowSync`) | 4 | 75 | 75 | 0 | 0 | **100.00%** | Đã vá 9/9 lỗi v1 → Đạt |
-| **Mạnh** (`BorrowerController`, `BorrowerIntegration` + `INT-06`) | 2 | 59 | 37 | 22 | 0 | 62.71% | Còn **6 lỗi mở** (`BUG-BRW-001`–`006`) |
-| **Hưng** (`DashboardStatistics`, `SystemIntegration` `INT-01`–`INT-08`) | 2 | 23 | 19 | 4 | 0 | 82.61% | Còn **3 lỗi mở** (`BUG-INT-001`–`003`) |
-| **TỔNG CỘNG TOÀN BỘ SUITE** | **8** | **157** | **131** | **26** | **0** | **83.44%** | **26 ca Fail / 9 lỗi API mở** |
+| Lớp kiểm thử (Test Class) | Nhóm chức năng | Tổng ca | Pass | Fail | Skip | Trạng thái |
+|---|---|---:|---:|---:|---:|---|
+| `CategoriesControllerTests` | Danh mục thiết bị | 15 | 15 | 0 | 0 | **100% PASS** |
+| `EquipmentControllerTests` | Thiết bị CRUD & Uniqueness | 42 | 42 | 0 | 0 | **100% PASS** |
+| `EquipmentSearchAndFilterTests` | Tìm kiếm & Lọc thiết bị | 10 | 10 | 0 | 0 | **100% PASS** |
+| `BorrowWorkflowSyncTests` | Đồng bộ trạng thái Mượn/Trả | 8 | 8 | 0 | 0 | **100% PASS** |
+| `BorrowerControllerTests` | Người mượn CRUD & Validation | 43 | 43 | 0 | 0 | **100% PASS** |
+| `BorrowerIntegrationTests` | Người mượn HTTP & `INT-06` | 16 | 16 | 0 | 0 | **100% PASS** |
+| `ReturnManagementTests` | Trả thiết bị & Quá hạn | 37 | 37 | 0 | 0 | **100% PASS** |
+| `ReturnApiIntegrationTests` | Tích hợp Trả thiết bị (`INT-05`) | 12 | 12 | 0 | 0 | **100% PASS** |
+| `DashboardStatisticsTests` | Thống kê Dashboard | 6 | 6 | 0 | 0 | **100% PASS** |
+| `SystemIntegrationTests` | Tích hợp toàn hệ thống `INT-01`–`INT-08` | 17 | 17 | 0 | 0 | **100% PASS** |
+| **TỔNG CỘNG SOLUTION** | **10 Test Classes** | **206** | **206** | **0** | **0** | **100.00% PASS** |
 
-### 2.2. Tổng hợp số lượng Test Case theo tài liệu đã nộp trong `docs/`
-| Bộ Test Case | Tổng TC | Pass | Fail | Blocked | Not Run |
-|---|---:|---:|---:|---:|---:|
-| Danh mục, Thiết bị, Tìm kiếm & Đồng bộ cơ bản (`TestCases_EquipmentManagement.md`) | 48 | 48 | 0 | 0 | 0 |
-| Quản lý Người mượn & `INT-06` (`TestCases_Borrower_Manh.md`) | 43 | 30 | 11 | 0 | 2 |
-| Dashboard & Kiểm thử tích hợp `INT-01`–`INT-08` (`TestCases_Dashboard_Integration_Hung.md`) | 22 | 15 | 4 | 0 | 3 |
-| **Tổng cộng đã lập & đối chiếu** | **113** | **93** | **15** | **0** | **5** |
-
-*(5 Test Case `Not Run` đều là các ca kiểm thử thủ công giao diện desktop WPF và smoke test trực tiếp SQL Server LocalDB — được ghi nhận trung thực theo mục 9 tài liệu phân công.)*
-
----
-
-## 3. Ma trận kiểm thử tích hợp (`INT-01` – `INT-08`) & 10 Business Rules
-
-### 3.1. Trạng thái 8 hạng mục kiểm thử tích hợp trọng tâm
-| ID | Nội dung | Phối hợp | Kết quả tự động (API + DB) | Kết quả WPF / SQL Server | Đánh giá |
-|---|---|---|---|---|---|
-| **INT-01** | WPF gửi HTTP request đến API và nhận JSON đúng định dạng | Hưng | **Pass** (6/6 ca) | Not Run (UI) | Hợp đồng JSON/HTTP đạt chuẩn |
-| **INT-02** | Backend API đọc/ghi Database và trả kết quả phù hợp | Hưng | **Pass** (1/1 ca) | Not Run (SQL Server) | Đọc/ghi 5 bảng nhất quán trên SQLite |
-| **INT-03** | Tạo danh mục/thiết bị & kiểm tra quan hệ lưu đúng | Duy + Hưng | **Pass** | — | Đạt 100% |
-| **INT-04** | Tạo phiếu mượn; `Available → Borrowed`; dữ liệu nhất quán | Kiên + Hưng | **Pass** | — | Luồng chuẩn đạt; ghi nhận thiếu transaction (`ARCH-INT-001`) |
-| **INT-05** | Ghi nhận trả; chuyển `Available`/`Maintenance`; đồng bộ dữ liệu | Minh + Hưng | **Pass** | — | Luồng trả chuẩn đạt 100% |
-| **INT-06** | Phiếu mượn liên kết đúng người mượn & thiết bị | Mạnh + Kiên + Hưng | **Pass** (7/7 ca) | — | Đạt 100% |
-| **INT-07** | Dashboard phản ánh đúng số liệu sau thêm, mượn, trả | Hưng + Duy + Kiên + Minh | **Pass** (7/7 ca) | Not Run (UI) | API nguồn đúng; ghi nhận chênh lệch đếm item vs phiếu trên WPF (`BUG-DASH-001`) |
-| **INT-08** | Đối chiếu nhất quán `BorrowRecords`, `BorrowDetails`, `Equipment` | Hưng + Kiên + Minh | **Fail** (1 Pass / 4 Fail) | — | Phát hiện **3 lỗi API mở** (`BUG-INT-001`, `002`, `003`) |
+### 2.3. Tổng hợp số lượng Test Case đã thiết kế của cả 5 thành viên
+| Thành viên / Tài liệu | Tổng TC thiết kế | Ghi chú trạng thái sau Final Retest |
+|---|---:|---|
+| **Duy** (`TestCases_EquipmentManagement.md`) | 53 | 53/53 Pass (`75/75` ca NUnit Pass) |
+| **Mạnh** (`TestCases_Borrower_Manh.md`) | 43 | 41/41 API Pass (`59/59` ca NUnit Pass); 2 ca WPF UI `Not Run` |
+| **Minh** (`Minh.docx`) | 42 | 42/42 API & Integration Pass (`49/49` ca NUnit Pass) |
+| **Kiên** (`Borrow_Test_Kien.md`) | 58 | 52 Pass / 1 Fail (`BUG-BOR-01`: BR #4 phiếu rỗng) / 5 ca UI-khác (tổng 10 ca WPF thủ công) |
+| **Hưng** (`TestCases_Dashboard_Integration_Hung.md`) | 22 | 19/19 API & Integration Pass (`23/23` ca NUnit Pass); 3 ca WPF/SQL Server `Not Run` |
+| **TỔNG CỘNG TOÀN NHÓM** | **218** | Toàn bộ **206/206 ca NUnit** trong solution đạt **100% Pass** |
 
 ---
 
-## 4. Danh sách tổng hợp toàn bộ lỗi mở (Open Defects)
+## 3. Trạng thái 8 hạng mục kiểm thử tích hợp trọng tâm (`INT-01` – `INT-08`)
 
-*(Lưu ý: 9 lỗi ở vòng Baseline v1 `BUG-001` – `BUG-009` đã được dev vá và xác nhận **FIXED/PASS 100%** ở báo cáo `QA_Test_Report_v2.md`.)*
+| ID | Nội dung | Phối hợp | Kết quả tự động (API + DB) | Ghi chú |
+|---|---|---|---|---|
+| **INT-01** | WPF gửi HTTP request đến API và nhận JSON đúng định dạng | Hưng (+ Minh) | **PASS (100%)** | Đạt hợp đồng JSON camelCase trên cả 5 endpoint |
+| **INT-02** | Backend API đọc/ghi Database và trả kết quả phù hợp | Hưng | **PASS (100%)** | Đã xác minh trên SQLite in-memory; còn 1 case smoke test SQL Server thật (`Not Run`) |
+| **INT-03** | Tạo danh mục/thiết bị & kiểm tra quan hệ lưu đúng | Duy + Hưng | **PASS (100%)** | Khóa ngoại & chặn xóa danh mục đang dùng hoạt động chuẩn |
+| **INT-04** | Tạo phiếu mượn; `Available → Borrowed`; dữ liệu nhất quán | Kiên + Hưng | **PASS (100%)** | Luồng chuẩn đạt; còn ghi nhận kiến trúc `BUG-BOR-01` / `ARCH-INT-001` (tách 2 request) |
+| **INT-05** | Ghi nhận trả; chuyển `Available`/`Maintenance`; đồng bộ dữ liệu | Minh + Hưng | **PASS (100%)** | Cả `SystemIntegrationTests` & 12 ca `ReturnApiIntegrationTests` đều Pass 100% |
+| **INT-06** | Phiếu mượn liên kết đúng người mượn & thiết bị | Mạnh + Kiên + Hưng | **PASS (100%)** | Toàn vẹn tham chiếu đạt 100% |
+| **INT-07** | Dashboard phản ánh đúng số liệu sau thêm, mượn, trả | Cả nhóm | **PASS (100%)** | API nguồn đúng 100%; ghi nhận lệch hiển thị WPF (`BUG-DASH-001`) |
+| **INT-08** | Đối chiếu nhất quán `BorrowRecords`, `BorrowDetails`, `Equipment` | Hưng + Kiên + Minh | **PASS (100%)** | Toàn bộ 3 lỗi `BUG-INT-001`, `002`, `003` đã được vá và Pass 100% |
 
-### 4.1. 9 lỗi Backend API mở (xác nhận bằng 26 ca NUnit Fail)
-| Mã lỗi | Mức độ | Module / Tệp nguồn | Mô tả tóm tắt | Số ca NUnit Fail | Người phát hiện |
-|---|---|---|---|---:|---|
-| **BUG-INT-001** | **Critical** | `BorrowDetailController.cs` (`EditBorrowDetail`) | Mở lại `BorrowDetail` đã trả (`ActualReturnDate = null`) ghi đè `Maintenance → Borrowed` hoặc gây **HTTP 500** (`DbUpdateException` unique index) khi thiết bị đang bị phiếu khác mượn | 2 | Hưng |
-| **BUG-BRW-001** | **High** | `BorrowerController.cs` (`Create/Edit`) | Cho phép lưu `Email`, `Phone`, `Department` rỗng/khoảng trắng dù DB & WPF bắt buộc | 9 | Mạnh |
-| **BUG-BRW-004** | **High** | `BorrowerDTO.cs` | Thiếu `[StringLength]` khớp schema DB (`100/150/20/100`), gây nguy cơ lỗi `500` truncation trên SQL Server | 4 | Mạnh |
-| **BUG-BRW-005** | **High** | `BorrowerController.cs` (`GetBorrowers`) | Chưa hỗ trợ tham số tìm kiếm server-side `?search=` | 3 | Mạnh |
-| **BUG-INT-002** | **High** | `BorrowRecordsController.cs` (`EditBorrowRecord`) | Cho phép sửa `BorrowDate` lớn hơn `ActualReturnDate` của `BorrowDetail` đã trả | 1 | Hưng |
-| **BUG-BRW-002** | **Medium** | `BorrowerDTO.cs` / `BorrowerController.cs` | Chưa kiểm tra định dạng Email hợp lệ | 3 | Mạnh |
-| **BUG-BRW-003** | **Medium** | `BorrowerDTO.cs` / `BorrowerController.cs` | Chưa kiểm tra định dạng số điện thoại hợp lệ | 2 | Mạnh |
-| **BUG-INT-003** | **Medium** | `BorrowDetailController.cs` (`CreateBorrowDetail`) | Chưa kiểm tra `ActualReturnDate >= BorrowRecord.BorrowDate` khi tạo mới `BorrowDetail` | 1 | Hưng |
-| **BUG-BRW-006** | **Low** | `BorrowerController.cs` (`DeleteBorrower`) | Trả `Ok()` không kèm số bản ghi đã xóa khi xóa ID không tồn tại (thiếu nhất quán với các controller khác) | 1 | Mạnh |
+---
 
-### 4.2. Phát hiện giao diện, kiến trúc & nợ kỹ thuật
-1. **`BUG-DASH-001` (Medium – WPF `DashboardView.xaml.cs`):** Đếm số thiết bị quá hạn (`overdue item(s)`) thay vì số phiếu mượn quá hạn theo Business Rule #9.
-2. **`ARCH-INT-001` (Medium – API Architecture):** Tạo phiếu mượn và chi tiết mượn tách 2 request không có transaction, có thể để lại `BorrowRecord` rỗng (0 thiết bị) khi tạo `BorrowDetail` thất bại.
-3. **Cảnh báo build / bảo mật:** `NU1902`/`NU1903` từ `System.Security.Cryptography.Pkcs 9.0.11`, cảnh báo `CS8618` ở `CategoryDTO.cs`, và gói `NUnit 5.0.0` còn tham chiếu thừa trong `EquipmentManagement.API.csproj`.
+## 4. Trạng thái xử lý lỗi (Fixed vs. Remaining Findings)
+
+### 4.1. Toàn bộ lỗi API đã được vá và xác minh PASS (commit `8d221fc`)
+- **Baseline v1 (`BUG-001` – `BUG-009`):** **FIXED (9/9 PASS)**
+- **Borrower API (`BUG-BRW-001` – `BUG-BRW-006`):** **FIXED (59/59 PASS)** — Đã bổ sung kiểm tra bắt buộc, `[StringLength]`, định dạng Email/Phone, tìm kiếm `?search=` phía server và trả về số bản ghi đã xóa.
+- **Integration & Return (`BUG-INT-001` – `BUG-INT-003` & `R-01`–`R-04` của Minh):** **FIXED (23/23 & 49/49 PASS)** — Đã chặn mở lại chi tiết trả khi thiết bị đang `Maintenance` hoặc đang bị phiếu khác mượn (không còn lỗi 500), chặn sửa `BorrowDate > ActualReturnDate`, chặn `POST BorrowDetail` có `ActualReturnDate < BorrowDate` hoặc tình trạng sai, và chặn trả lặp 2 lần.
+
+### 4.2. Các điểm kiến trúc / UI còn tồn đọng (Non-blocking cho 206 test tự động)
+| Mã | Mức độ | Vị trí | Mô tả |
+|---|---|---|---|
+| **BUG-BOR-01 / ARCH-INT-001** | **Medium** | `BorrowRecordsController.CreateBorrowRecord` | Quy trình tạo phiếu mượn tách 2 request (`POST /api/BorrowRecords` rồi `POST /api/BorrowDetail`) chưa bọc trong 1 transaction → có thể tạo phiếu rỗng (0 thiết bị), vi phạm BR #4. |
+| **BUG-DASH-001** | **Medium** | `DashboardView.xaml.cs` (WPF) | Giao diện Dashboard đếm theo số *thiết bị quá hạn* (`overdue item(s)`) thay vì số *phiếu mượn quá hạn* theo BR #9. |
+| **ARCH-DASH-001** | **Low** | Backend API | Chưa có endpoint `GET /api/Dashboard/summary` phía Backend; WPF đang phải tải 5 bảng về tổng hợp client-side. |
+| **TECH-DEBT** | **Low** | `.csproj` / `CategoryDTO.cs` | Cảnh báo NuGet `NU1902`/`NU1903` (`System.Security.Cryptography.Pkcs 9.0.11`) và cảnh báo nullable `CS8618` tại `CategoryDTO.cs`. |
 
 ---
 
 ## 5. Kết luận & Đánh giá mức độ sẵn sàng (Release Readiness)
 
-> **ĐÁNH GIÁ CHUNG: CHƯA SẴN SÀNG PHÁT HÀNH (NO-GO — CẦN VÁ 1 LỖI CRITICAL & 4 LỖI HIGH).**
+> **ĐÁNH GIÁ CHUNG: SẴN SÀNG CHO KIỂM THỬ CHẤP NHẬN / UAT (CONDITIONAL GO).**
 
-1. **Những phần đã ổn định:** Quản lý Danh mục & Thiết bị (`75/75 Pass`), Dashboard API aggregation (`6/6 Pass`), và các luồng tích hợp chính `INT-01` – `INT-07` (`100% Pass`).
-2. **Điều kiện để đạt GO:**
-   - Vá dứt điểm **1 lỗi Critical** (`BUG-INT-001`) và **4 lỗi High** (`BUG-BRW-001`, `BUG-BRW-004`, `BUG-BRW-005`, `BUG-INT-002`).
-   - Bổ sung bộ Test Case & báo cáo thành phần của **Kiên** (Quản lý mượn) và **Minh** (Quản lý trả) để khép kín toàn bộ 5/5 thành viên.
-   - Thực thi nốt **5 Test Case thủ công (`Not Run`)** trên môi trường tích hợp thực tế **WPF + ASP.NET Core API (`https://localhost:7010`) + SQL Server LocalDB** trước khi bàn giao cuối cùng.
+1. **Kết quả đạt được:** Toàn bộ **206/206 ca kiểm thử tự động (100% Pass)** trên cả 10 lớp test (bao phủ Danh mục, Thiết bị, Tìm kiếm, Người mượn, Mượn/Trả, Dashboard và Tích hợp `INT-01`–`INT-08`) đã vượt qua hoàn toàn sau khi đội phát triển vá toàn bộ các lỗi API nghiêm trọng (`Critical` & `High`).
+2. **Điều kiện hoàn thiện cuối cùng trước khi bàn giao production:**
+   - Thực thi nốt các Test Case thủ công (`Not Run`) trực tiếp trên môi trường **WPF Desktop + ASP.NET Core API + SQL Server LocalDB**.
+   - Xem xét xử lý điểm kiến trúc `BUG-BOR-01` (gộp tạo phiếu mượn + chi tiết trong transaction) và đồng bộ hiển thị quá hạn `BUG-DASH-001` trên `DashboardView`.

@@ -88,7 +88,20 @@ dotnet test EquipmentManagement.Tests/EquipmentManagement.Tests.csproj --filter 
 
 ---
 
-## 4. Kết luận & Khuyến nghị (Phạm vi Dashboard & Integration)
+## 4. Kết quả Retest sau bản vá (`8d221fc` – 2026-12-21)
+
+Sau khi đội phát triển vá toàn bộ 3 lỗi `BUG-INT-001`, `BUG-INT-002` và `BUG-INT-003` trong `BorrowDetailController.cs` và `BorrowRecordsController.cs` (commit `8d221fc`), bộ test của Hưng đã được chạy lại **không sửa đổi assertion**:
+
+- **Kết quả Retest (`test-results-hung.trx`):** **23 / 23 PASS (100.00%)** (`DashboardStatisticsTests`: **6/6 Pass**; `SystemIntegrationTests`: **17/17 Pass**; `0 Fail`, `0 Skip`, thời gian chạy `3s`).
+- **Trạng thái 3 lỗi API:**
+  - `BUG-INT-001` (Critical): **FIXED (PASS)**
+  - `BUG-INT-002` (High): **FIXED (PASS)**
+  - `BUG-INT-003` (Medium): **FIXED (PASS)**
+- **Còn tồn đọng (UI / Kiến trúc & Thủ công):** `BUG-DASH-001` (WPF đếm item thay vì phiếu quá hạn), `ARCH-INT-001` (tách 2 request khi tạo phiếu mượn), và 3 Test Case thủ công (`TC_DASH_UI_01`, `TC_DASH_UI_02`, `TC_INT_SQL_01`) vẫn ở trạng thái **`Not Run`** chờ chạy thực tế trên WPF + SQL Server LocalDB.
+
+---
+
+## 5. Kết luận & Khuyến nghị (Phạm vi Dashboard & Integration)
 
 - **Điểm mạnh:**
   - Toàn bộ 6/6 Test Case **Dashboard Statistics** (`100%`) và 8/8 Test Case **`INT-01` – `INT-07`** (`100%`) hoạt động chính xác: hợp đồng HTTP/JSON khớp với WPF `ApiClient`, dữ liệu lưu xuyên suốt 5 bảng, các liên kết Danh mục – Thiết bị, Người mượn – Phiếu mượn – Chi tiết mượn và quy trình mượn/trả cơ bản đồng bộ tốt.
