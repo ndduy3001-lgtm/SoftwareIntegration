@@ -77,6 +77,14 @@ namespace EquipmentManagement.API.Controllers
             {
                 return BadRequest("Expected return date must be on or after borrow date.");
             }
+            bool hasEarlierActualReturn = await _context.BorrowDetails.AnyAsync(d =>
+                d.BorrowRecordId == id &&
+                d.ActualReturnDate.HasValue &&
+                d.ActualReturnDate.Value < borrowRecordDTO.BorrowDate.Date);
+            if (hasEarlierActualReturn)
+            {
+                return BadRequest("Borrow date cannot be later than an existing actual return date.");
+            }
             borrowRecord.BorrowDate = borrowRecordDTO.BorrowDate.Date;
             borrowRecord.BorrowerId = borrowRecordDTO.BorrowerId;
             borrowRecord.ExpectedReturnDate = borrowRecordDTO.ExpectedReturnDate.Date;
